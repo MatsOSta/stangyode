@@ -16,29 +16,29 @@
     }
   },
   "audit": {
-    "asOf": "2026-11-28T07:04:52.409Z",
+    "asOf": "2026-11-29T07:05:07.356Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-28T07:04:52.409Z",
+        "lastAttemptAt": "2026-11-29T07:05:07.356Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 12,
+        "failureStreak": 13,
         "lastFailure": {
-          "at": "2026-11-28T07:04:52.409Z",
+          "at": "2026-11-29T07:05:07.356Z",
           "class": "validation",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-28T07:04:52.409Z",
+        "lastAttemptAt": "2026-11-29T07:05:07.356Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 12,
+        "failureStreak": 13,
         "lastFailure": {
-          "at": "2026-11-28T07:04:52.409Z",
+          "at": "2026-11-29T07:05:07.356Z",
           "class": "validation",
           "resolved": false
         }
@@ -558,6 +558,21 @@
       {
         "sourceId": "authgatebench-paper",
         "checkedAt": "2026-11-28",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "preflight-project",
+        "checkedAt": "2026-11-29",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "skillspector-repo",
+        "checkedAt": "2026-11-29",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "agent-skill-detectors-study",
+        "checkedAt": "2026-11-29",
         "outcome": "relevant"
       }
     ],
@@ -1094,6 +1109,31 @@
           "durable approval state restart sibling implementation Goose Antigravity",
           "automated coding-agent authorization gate benchmark limitations scope escalation"
         ]
+      },
+      {
+        "id": "agent-input-governance-challenge-2026-11-29",
+        "label": {
+          "en": "Agent-input governance first-party and sibling challenge",
+          "ja": "agent input governanceの一次情報・同等実装検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "agent-skills"
+        ],
+        "sourceIds": [
+          "preflight-project",
+          "skillspector-repo",
+          "agent-skill-detectors-study"
+        ],
+        "resultSummary": {
+          "en": "Preflight makes the full agent loadout inspectable before execution, while SkillSpector independently scans skill packages with a different analyzer stack. An independent six-detector study reports material false positives and false negatives, so inventory and scanning can raise the review floor but cannot authorize execution. Twenty-two mentions arrived after the injected briefings without Stage 2 accounting; no Radar decision, score, status, implementation, or Core Atlas change is published.",
+          "ja": "Preflightは実行前にagent loadout全体を検査可能にし、SkillSpectorは異なるanalyzer stackでskill packageを独立scanする。6 detectorの独立研究は重大なfalse positive・false negativeを報告するため、inventoryとscanはreviewの下限を上げ得るが実行を認可できない。注入済みbriefing後に22件のmentionが到着しStage 2 accountingがないため、Radar判断、score、status、implementation、Core Atlas変更は公開しない。"
+        },
+        "queries": [
+          "Preflight agent loadout scanner first-party documentation limitations",
+          "agent skill configuration scanner sibling implementation SkillSpector",
+          "agent skill detector false positive false negative independent evaluation"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1205,7 +1245,8 @@
       "radar-daily-2026-11-21",
       "radar-daily-2026-11-22",
       "radar-daily-2026-11-27",
-      "radar-daily-2026-11-28"
+      "radar-daily-2026-11-28",
+      "radar-daily-2026-11-29"
     ],
     "sensors": [
       {

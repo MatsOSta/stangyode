@@ -2166,5 +2166,29 @@
       "en": "Independent authorization-gate study reporting uneven failure modes and unstable decisions across 1,400 policy-guided cases.",
       "ja": "policy付き1,400 caseでfailure modeごとの不均一性と不安定な判断を報告する独立authorization-gate研究。"
     }
+  },
+  "preflight-project": {
+    "title": "Preflight project documentation",
+    "url": "https://deepwissen.com/projects/preflight/",
+    "note": {
+      "en": "First-party documentation for local, read-only inventory and scanning of skills, commands, subagents, hooks, settings, and plugins; it explicitly says a clean scan is not a safety certification.",
+      "ja": "skill、command、subagent、hook、settings、pluginをlocal・read-onlyでinventory・scanする一次documentation。clean scanは安全認証ではないと明示する。"
+    }
+  },
+  "skillspector-repo": {
+    "title": "NVIDIA SkillSpector repository",
+    "url": "https://github.com/NVIDIA/skillspector",
+    "note": {
+      "en": "Independent sibling implementation combining static, AST, taint, YARA, dependency, and optional model-assisted checks; it does not execute scanned skills or contain runtime behavior.",
+      "ja": "static、AST、taint、YARA、dependency、任意のmodel支援checkを組み合わせる独立同等実装。scan対象skillを実行せず、runtime挙動も封じ込めない。"
+    }
+  },
+  "agent-skill-detectors-study": {
+    "title": "Demystifying Detectors Guarding Agent Skill Hubs",
+    "url": "https://arxiv.org/abs/2611.30913",
+    "note": {
+      "en": "Independent six-detector study on 1,147 skills showing material false positives and false negatives even for the best hub-deployed detector; it challenges treating any scanner verdict as authorization.",
+      "ja": "1,147 skill・6 detectorの独立研究。hub配備済み最良detectorにも重大なfalse positive・false negativeがあり、scanner verdictをauthorization扱いすることへ反証を与える。"
+    }
   }
 }

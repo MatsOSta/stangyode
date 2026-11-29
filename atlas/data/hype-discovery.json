@@ -50,6 +50,222 @@
   ],
   "mentions": [
     {
+      "id": "91930ad328b4026b",
+      "sourceId": "hacker-news-ai",
+      "title": "Finish engineering – the half AI doesn't make cheap",
+      "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "publishedAt": "2026-11-29T05:46:39Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "5241dab7461a88af",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "url": "https://calyban.com/",
+      "publishedAt": "2026-11-29T05:27:07Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "3164cc8d71375056",
+      "sourceId": "hacker-news-ai",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "publishedAt": "2026-11-29T05:24:19Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "1a71f0881016bfbc",
+      "sourceId": "hacker-news-ai",
+      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "url": "https://github.com/ccygod/evolving-profile",
+      "publishedAt": "2026-11-29T05:11:13Z",
+      "githubRepositories": [
+        "ccygod/evolving-profile"
+      ],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "41bdf3bc52151bb6",
+      "sourceId": "hacker-news-ai",
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "publishedAt": "2026-11-29T05:08:00Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "ac4832256ccb0b2d",
+      "sourceId": "hacker-news-ai",
+      "title": "Beyond the AI Black Box (AnjouRan)",
+      "url": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+      "publishedAt": "2026-11-29T05:02:30Z",
+      "githubRepositories": [
+        "anjou1975ran-gif/LIHUO-LOCALITY-001"
+      ],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "68c069cb24846687",
+      "sourceId": "hacker-news-ai",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "publishedAt": "2026-11-29T04:54:01Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "586f5c0887a3aeeb",
+      "sourceId": "hacker-news-ai",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "publishedAt": "2026-11-29T04:43:45Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "49bb1dcce4fbd766",
+      "sourceId": "hacker-news-ai",
+      "title": "FLEY AI Web Version",
+      "url": "https://fleyaiweb.netlify.app/",
+      "publishedAt": "2026-11-29T04:40:11Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "1bc9d3527888d490",
+      "sourceId": "hacker-news-ai",
+      "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+      "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+      "publishedAt": "2026-11-29T04:31:31Z",
+      "githubRepositories": [
+        "Aissamohammedi88/narcel-v15-forge"
+      ],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "1849340a363a2f05",
+      "sourceId": "hacker-news-ai",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "publishedAt": "2026-11-29T04:05:39Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "632b0616cdde8d98",
+      "sourceId": "hacker-news-ai",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "publishedAt": "2026-11-29T02:49:46Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "1c82a8cce1b2909e",
+      "sourceId": "hacker-news-ai",
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "publishedAt": "2026-11-29T01:59:35Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "9e58a10378fd7c87",
+      "sourceId": "hacker-news-ai",
+      "title": "Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam",
+      "url": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
+      "publishedAt": "2026-11-28T23:42:25Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "d7279e743aac0588",
+      "sourceId": "hacker-news-ai",
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+      "publishedAt": "2026-11-28T23:19:46Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "3008d7aae93685cc",
+      "sourceId": "hacker-news-ai",
+      "title": "MatchBit: A matchmaking API for your AI agent",
+      "url": "https://www.matchbit.ai/",
+      "publishedAt": "2026-11-28T23:00:43Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "a3ce06ca1b9f9869",
+      "sourceId": "hacker-news-ai",
+      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
+      "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
+      "publishedAt": "2026-11-28T21:54:08Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "3e03f601211adb85",
+      "sourceId": "hacker-news-ai",
+      "title": "Los Angeles schools block Google's AI features, consider dropping products",
+      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "publishedAt": "2026-11-28T21:24:12Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "714114b2809a844b",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "publishedAt": "2026-11-28T21:17:54Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "0958605f40664a9c",
+      "sourceId": "hacker-news-ai",
+      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "url": "https://x.com/i/trending/2126384772712648849",
+      "publishedAt": "2026-11-28T20:42:10Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
+      "id": "7805673ed36fe0e1",
+      "sourceId": "simon-willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "publishedAt": "2026-11-28T17:45:40Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
+    },
+    {
       "id": "43497c959a15db3e",
       "sourceId": "hacker-news-ai",
       "title": "'The taste layer of the internet ': Reddit's COO on why AI needs humans",
@@ -68,6 +284,18 @@
       "githubRepositories": [],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
       "lastSeenAt": "2026-11-28T07:02:04.809Z"
+    },
+    {
+      "id": "b1fbef65b84dc2f5",
+      "sourceId": "simon-willison",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "publishedAt": "2026-11-28T06:28:23Z",
+      "githubRepositories": [
+        "datasette/datasette-charts-pie"
+      ],
+      "firstSeenAt": "2026-11-29T07:01:59.065Z",
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "76b709de652079fc",
@@ -185,7 +413,7 @@
         "thepsypaul/thepsypaul.github.io"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "6bff20d4f7a04c7d",
@@ -277,7 +505,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "5f895cce42f0ce41",
@@ -287,7 +515,7 @@
       "publishedAt": "2026-11-27T22:19:18Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "7d8ccf50ec6f2562",
@@ -491,7 +719,7 @@
         "datasette/datasette-mcp"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "677438a72babd6e3",
@@ -593,7 +821,7 @@
       "publishedAt": "2026-11-26T23:02:48Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "178f04da2828f993",
@@ -613,7 +841,7 @@
       "publishedAt": "2026-11-26T15:09:31Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "ccd551ba4e0d5692",
@@ -623,7 +851,7 @@
       "publishedAt": "2026-11-26T06:08:25Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "fd889c76378dc4f6",
@@ -633,7 +861,7 @@
       "publishedAt": "2026-11-26T05:08:46Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "3db3f78d06435699",
@@ -643,7 +871,7 @@
       "publishedAt": "2026-11-25T23:26:32Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "44502f609736cb3b",
@@ -653,7 +881,7 @@
       "publishedAt": "2026-11-25T22:28:01Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "e277d0e82435860f",
@@ -670,7 +898,7 @@
         "openai/math"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "3dacb8ac63d3e785",
@@ -682,7 +910,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "1156215776901611",
@@ -696,7 +924,7 @@
         "pingdotgg/t3code"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "3e63472baede6ec6",
@@ -706,7 +934,7 @@
       "publishedAt": "2026-11-24T23:02:07Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "553e48136e861152",
@@ -716,7 +944,7 @@
       "publishedAt": "2026-11-24T16:53:59Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "d472fb56c827603d",
@@ -728,7 +956,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "88d68483335aa371",
@@ -740,7 +968,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "10a6b319f3d164a4",
@@ -754,7 +982,7 @@
         "jonpojonpo/llama.cpp"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "c194abbff5013cf7",
@@ -766,7 +994,7 @@
         "datasette/datasette-agent"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "19790a8fa5eb1a91",
@@ -779,7 +1007,7 @@
         "simonw/llm-glm"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "f01716286fded43b",
@@ -792,7 +1020,7 @@
         "harfbuzz/harfbuzz"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "545c4aa6dd366307",
@@ -905,7 +1133,7 @@
         "simonw/datasette-vega"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "b97d6b492127b838",
@@ -1021,7 +1249,7 @@
       "publishedAt": "2026-11-22T19:45:06Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-23T05:01:28.226Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "4e7dba441d76b423",
@@ -1153,7 +1381,7 @@
         "muruhq/muru"
       ],
       "firstSeenAt": "2026-11-22T05:01:17.849Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "b55db2f021c36532",
@@ -1250,7 +1478,7 @@
         "Tencent-Hunyuan/Hy4"
       ],
       "firstSeenAt": "2026-11-22T05:01:17.849Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "4ea875cf93aeafb7",
@@ -1464,7 +1692,7 @@
       "publishedAt": "2026-11-20T21:18:41Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "4981bdaee4b67b5e",
@@ -1474,7 +1702,7 @@
       "publishedAt": "2026-11-20T19:21:49Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "77d2e57cd0418d7b",
@@ -1484,7 +1712,7 @@
       "publishedAt": "2026-11-20T16:30:48Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "9fa342b93fea5ff7",
@@ -1499,7 +1727,7 @@
         "vitaminclaude/voidstruck"
       ],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "e32a38046c0289f9",
@@ -1511,7 +1739,7 @@
         "simonw/llm-gemini"
       ],
       "firstSeenAt": "2026-11-22T05:01:17.849Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "848e767af042b129",
@@ -1521,7 +1749,7 @@
       "publishedAt": "2026-11-20T02:49:57Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "f13f30f3e2cc8b6c",
@@ -1531,7 +1759,7 @@
       "publishedAt": "2026-11-19T23:58:21Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "34ad67950ad62939",
@@ -1541,7 +1769,7 @@
       "publishedAt": "2026-11-19T23:38:57Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "efa6c06a769b9bfb",
@@ -1553,7 +1781,7 @@
         "wikimedia/mediawiki"
       ],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "ef01ffe193eea264",
@@ -1566,7 +1794,7 @@
         "maxmelichov/BlueTTS"
       ],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "e60110a5fc2ef7d8",
@@ -1820,7 +2048,7 @@
         "simonw/llm-gemini"
       ],
       "firstSeenAt": "2026-11-19T07:02:08.532Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "9458976fcc3966ec",
@@ -1832,7 +2060,7 @@
         "datasette/datasette-arrows"
       ],
       "firstSeenAt": "2026-11-19T05:01:19.179Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "0b4f11f5380f6399",
@@ -1842,7 +2070,7 @@
       "publishedAt": "2026-11-18T15:58:27Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-19T05:01:19.179Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "47e275ddafd4bdae",
@@ -1852,7 +2080,7 @@
       "publishedAt": "2026-11-18T14:44:48Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-19T05:01:19.179Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "d5bdb5c0b21cc779",
@@ -1862,7 +2090,7 @@
       "publishedAt": "2026-11-18T10:19:04Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-19T05:01:19.179Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "4f3e11226756b397",
@@ -1879,7 +2107,7 @@
         "prime-radiant-inc/external-sandbox-v86"
       ],
       "firstSeenAt": "2026-11-18T05:01:22.665Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "648e46257039ed56",
@@ -1889,7 +2117,7 @@
       "publishedAt": "2026-11-17T22:38:52Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-18T05:01:22.665Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "e66c77687255a22b",
@@ -1917,7 +2145,7 @@
       "publishedAt": "2026-11-17T15:00:00Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-18T05:01:22.665Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "a95efa7cf304b971",
@@ -1930,7 +2158,7 @@
         "manuelgscom/inside-llm"
       ],
       "firstSeenAt": "2026-11-18T05:01:22.665Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "0cfbb7b9c51054be",
@@ -2162,7 +2390,7 @@
       "publishedAt": "2026-11-16T21:38:03Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-17T05:01:20.268Z",
-      "lastSeenAt": "2026-11-28T07:02:04.809Z"
+      "lastSeenAt": "2026-11-29T07:01:59.065Z"
     },
     {
       "id": "d3a1d8e128d17db7",
@@ -10734,13 +10962,121 @@
   ],
   "repositories": [
     {
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "stars": 3192,
+      "forks": 493,
+      "createdAt": "2026-11-25T07:28:51Z",
+      "pushedAt": "2026-11-28T18:24:45Z",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1653,
+          "forks": 249
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 1716,
+          "forks": 259
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 1716,
+          "forks": 261
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 2361,
+          "forks": 361
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 3192,
+          "forks": 493
+        }
+      ],
+      "metrics": {
+        "ageDays": 3.98,
+        "starsPerDay": 802.01,
+        "starsDelta": 831,
+        "forksDelta": 132,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 1911,
+      "forks": 262,
+      "createdAt": "2026-11-23T11:06:07Z",
+      "pushedAt": "2026-11-28T20:53:45Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 1120,
+          "forks": 146
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1911,
+          "forks": 262
+        }
+      ],
+      "metrics": {
+        "ageDays": 5.83,
+        "starsPerDay": 327.79,
+        "starsDelta": 791,
+        "forksDelta": 116,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": 2470,
-      "forks": 393,
+      "stars": 3100,
+      "forks": 467,
       "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-11-27T21:15:04Z",
+      "pushedAt": "2026-11-29T06:36:18Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -10783,14 +11119,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 2470,
           "forks": 393
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 3100,
+          "forks": 467
         }
       ],
       "metrics": {
-        "ageDays": 2.85,
-        "starsPerDay": 866.67,
-        "starsDelta": 1028,
-        "forksDelta": 147,
-        "elapsedHours": 23.9,
+        "ageDays": 3.85,
+        "starsPerDay": 805.19,
+        "starsDelta": 630,
+        "forksDelta": 74,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -10804,179 +11145,38 @@
       }
     },
     {
-      "fullName": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 2361,
-      "forks": 361,
-      "createdAt": "2026-11-25T07:28:51Z",
-      "pushedAt": "2026-11-27T20:40:20Z",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1653,
-          "forks": 249
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 1716,
-          "forks": 259
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 1716,
-          "forks": 261
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 2361,
-          "forks": 361
-        }
-      ],
-      "metrics": {
-        "ageDays": 2.98,
-        "starsPerDay": 792.28,
-        "starsDelta": 645,
-        "forksDelta": 100,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "RMvdesi/obsidian-prism",
-      "url": "https://github.com/RMvdesi/obsidian-prism",
-      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-      "stars": 3015,
-      "forks": 135,
-      "createdAt": "2026-11-17T02:50:21Z",
-      "pushedAt": "2026-11-27T12:08:29Z",
+      "fullName": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "stars": 2558,
+      "forks": 116,
+      "createdAt": "2026-11-16T21:35:31Z",
+      "pushedAt": "2026-11-29T02:58:04Z",
       "topics": [
         "antigravity",
-        "desktop-customization",
-        "developer-tools",
-        "gplv3",
-        "optical-ui",
-        "spring-animation",
-        "theme",
-        "ui-theme",
-        "webgl2"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 2398,
-          "forks": 99
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 2471,
-          "forks": 107
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 2475,
-          "forks": 107
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 3015,
-          "forks": 135
-        }
-      ],
-      "metrics": {
-        "ageDays": 11.17,
-        "starsPerDay": 269.92,
-        "starsDelta": 540,
-        "forksDelta": 28,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-      "stars": 10887,
-      "forks": 887,
-      "createdAt": "2026-11-16T12:10:36Z",
-      "pushedAt": "2026-11-28T07:00:31Z",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
+        "antigravity-plugin",
         "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rewrite",
-        "ruby",
-        "rust",
-        "typescript"
+        "telemetry",
+        "ui-enhancement"
       ],
       "observations": [
         {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 10335,
-          "forks": 842
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 10394,
-          "forks": 847
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 10399,
-          "forks": 847
-        },
-        {
           "at": "2026-11-28T07:02:04.809Z",
-          "stars": 10887,
-          "forks": 887
+          "stars": 2024,
+          "forks": 81
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 2558,
+          "forks": 116
         }
       ],
       "metrics": {
-        "ageDays": 11.79,
-        "starsPerDay": 923.41,
-        "starsDelta": 488,
-        "forksDelta": 40,
-        "elapsedHours": 23.9,
+        "ageDays": 12.39,
+        "starsPerDay": 206.46,
+        "starsDelta": 534,
+        "forksDelta": 35,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -10992,10 +11192,10 @@
       "fullName": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 2083,
-      "forks": 116,
+      "stars": 2512,
+      "forks": 131,
       "createdAt": "2026-11-19T04:58:46Z",
-      "pushedAt": "2026-11-28T03:50:53Z",
+      "pushedAt": "2026-11-29T06:47:39Z",
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -11038,14 +11238,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 2083,
           "forks": 116
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 2512,
+          "forks": 131
         }
       ],
       "metrics": {
-        "ageDays": 9.09,
-        "starsPerDay": 229.15,
-        "starsDelta": 297,
-        "forksDelta": 17,
-        "elapsedHours": 23.9,
+        "ageDays": 10.09,
+        "starsPerDay": 248.96,
+        "starsDelta": 429,
+        "forksDelta": 15,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11057,13 +11262,150 @@
       }
     },
     {
+      "fullName": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "stars": 11242,
+      "forks": 923,
+      "createdAt": "2026-11-16T12:10:36Z",
+      "pushedAt": "2026-11-29T05:56:12Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 10335,
+          "forks": 842
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 10394,
+          "forks": 847
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 10399,
+          "forks": 847
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 10887,
+          "forks": 887
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 11242,
+          "forks": 923
+        }
+      ],
+      "metrics": {
+        "ageDays": 12.79,
+        "starsPerDay": 878.97,
+        "starsDelta": 355,
+        "forksDelta": 36,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "RMvdesi/obsidian-prism",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "stars": 3233,
+      "forks": 150,
+      "createdAt": "2026-11-17T02:50:21Z",
+      "pushedAt": "2026-11-29T01:19:42Z",
+      "topics": [
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme",
+        "webgl2"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 2398,
+          "forks": 99
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 2471,
+          "forks": 107
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 2475,
+          "forks": 107
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 3015,
+          "forks": 135
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 3233,
+          "forks": 150
+        }
+      ],
+      "metrics": {
+        "ageDays": 12.17,
+        "starsPerDay": 265.65,
+        "starsDelta": 218,
+        "forksDelta": 15,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "qianyiai/KuroCat",
       "url": "https://github.com/qianyiai/KuroCat",
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "stars": 1817,
-      "forks": 257,
+      "stars": 1995,
+      "forks": 281,
       "createdAt": "2026-11-21T15:49:31Z",
-      "pushedAt": "2026-11-28T06:31:37Z",
+      "pushedAt": "2026-11-28T17:23:43Z",
       "topics": [
         "3d",
         "ai-companion",
@@ -11106,19 +11448,146 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 1817,
           "forks": 257
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1995,
+          "forks": 281
         }
       ],
       "metrics": {
-        "ageDays": 6.63,
-        "starsPerDay": 274.06,
-        "starsDelta": 255,
-        "forksDelta": 40,
-        "elapsedHours": 23.9,
+        "ageDays": 7.63,
+        "starsPerDay": 261.47,
+        "starsDelta": 178,
+        "forksDelta": 24,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
       "discoveredBy": {
         "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "crhywun/g1-acq",
+      "url": "https://github.com/crhywun/g1-acq",
+      "description": null,
+      "stars": 1874,
+      "forks": 429,
+      "createdAt": "2026-11-22T10:53:17Z",
+      "pushedAt": "2026-11-26T23:51:35Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1683,
+          "forks": 384
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 1700,
+          "forks": 389
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 1699,
+          "forks": 389
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1874,
+          "forks": 429
+        }
+      ],
+      "metrics": {
+        "ageDays": 6.84,
+        "starsPerDay": 273.98,
+        "starsDelta": 175,
+        "forksDelta": 40,
+        "elapsedHours": 47.9,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "stars": 2744,
+      "forks": 284,
+      "createdAt": "2026-11-16T19:11:44Z",
+      "pushedAt": "2026-11-29T06:04:44Z",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 2534,
+          "forks": 259
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 2542,
+          "forks": 259
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 2542,
+          "forks": 259
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 2642,
+          "forks": 271
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 2744,
+          "forks": 284
+        }
+      ],
+      "metrics": {
+        "ageDays": 12.49,
+        "starsPerDay": 219.7,
+        "starsDelta": 102,
+        "forksDelta": 13,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
           "broad-ai-agents"
         ],
         "sources": []
@@ -11128,8 +11597,8 @@
       "fullName": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
       "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-      "stars": 2950,
-      "forks": 195,
+      "stars": 3038,
+      "forks": 207,
       "createdAt": "2026-11-19T10:00:43Z",
       "pushedAt": "2026-11-24T13:27:46Z",
       "topics": [
@@ -11175,14 +11644,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 2950,
           "forks": 195
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 3038,
+          "forks": 207
         }
       ],
       "metrics": {
-        "ageDays": 8.88,
-        "starsPerDay": 332.21,
-        "starsDelta": 161,
-        "forksDelta": 19,
-        "elapsedHours": 23.9,
+        "ageDays": 9.88,
+        "starsPerDay": 307.49,
+        "starsDelta": 88,
+        "forksDelta": 12,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11196,157 +11670,13 @@
       }
     },
     {
-      "fullName": "pierridotite/mobile-agent-testers",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "stars": 2642,
-      "forks": 271,
-      "createdAt": "2026-11-16T19:11:44Z",
-      "pushedAt": "2026-11-28T03:06:01Z",
-      "topics": [
-        "accessibility-testing",
-        "ai-agents",
-        "ai-testing",
-        "android",
-        "android-emulator",
-        "claude",
-        "claude-code",
-        "e2e-testing",
-        "exploratory-testing",
-        "expo",
-        "flutter",
-        "github-actions",
-        "ios",
-        "ios-simulator",
-        "llm",
-        "mobile-testing",
-        "qa",
-        "react-native",
-        "test-automation",
-        "ui-testing"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 2534,
-          "forks": 259
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 2542,
-          "forks": 259
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 2542,
-          "forks": 259
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 2642,
-          "forks": 271
-        }
-      ],
-      "metrics": {
-        "ageDays": 11.49,
-        "starsPerDay": 229.94,
-        "starsDelta": 100,
-        "forksDelta": 12,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "CzzzzzzJ/mdldm-maitian",
-      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
-      "stars": 2371,
-      "forks": 604,
-      "createdAt": "2026-11-14T03:59:22Z",
-      "pushedAt": "2026-11-28T00:14:03Z",
-      "topics": [
-        "automation",
-        "chrome-extension",
-        "creator-tools",
-        "dashboard",
-        "feishu",
-        "social-media"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-18T05:01:22.665Z",
-          "stars": 1108,
-          "forks": 363
-        },
-        {
-          "at": "2026-11-19T05:01:19.179Z",
-          "stars": 1379,
-          "forks": 431
-        },
-        {
-          "at": "2026-11-19T07:02:08.532Z",
-          "stars": 1434,
-          "forks": 442
-        },
-        {
-          "at": "2026-11-22T05:01:17.849Z",
-          "stars": 1804,
-          "forks": 523
-        },
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 2292,
-          "forks": 597
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 2297,
-          "forks": 598
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 2297,
-          "forks": 598
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 2371,
-          "forks": 604
-        }
-      ],
-      "metrics": {
-        "ageDays": 14.13,
-        "starsPerDay": 167.8,
-        "starsDelta": 74,
-        "forksDelta": 6,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
       "fullName": "sybil-solutions/inference-optimisation-skill",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "stars": 2891,
-      "forks": 266,
+      "stars": 2933,
+      "forks": 269,
       "createdAt": "2026-11-16T18:40:04Z",
-      "pushedAt": "2026-11-16T18:40:08Z",
+      "pushedAt": "2026-11-28T14:44:33Z",
       "topics": [
         "agent-skill",
         "benchmarking",
@@ -11395,14 +11725,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 2891,
           "forks": 266
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 2933,
+          "forks": 269
         }
       ],
       "metrics": {
-        "ageDays": 11.52,
-        "starsPerDay": 250.95,
-        "starsDelta": 53,
-        "forksDelta": 6,
-        "elapsedHours": 23.9,
+        "ageDays": 12.52,
+        "starsPerDay": 234.27,
+        "starsDelta": 42,
+        "forksDelta": 3,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11419,8 +11754,8 @@
       "fullName": "ThreatDefence/agentic-attack-detections",
       "url": "https://github.com/ThreatDefence/agentic-attack-detections",
       "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-      "stars": 800,
-      "forks": 167,
+      "stars": 823,
+      "forks": 173,
       "createdAt": "2026-11-20T00:06:24Z",
       "pushedAt": "2026-11-26T11:52:00Z",
       "topics": [
@@ -11465,14 +11800,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 800,
           "forks": 167
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 823,
+          "forks": 173
         }
       ],
       "metrics": {
-        "ageDays": 8.29,
-        "starsPerDay": 96.5,
-        "starsDelta": 44,
-        "forksDelta": 11,
-        "elapsedHours": 23.9,
+        "ageDays": 9.29,
+        "starsPerDay": 88.59,
+        "starsDelta": 23,
+        "forksDelta": 6,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11487,10 +11827,10 @@
       "fullName": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
       "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "stars": 840,
-      "forks": 96,
+      "stars": 859,
+      "forks": 102,
       "createdAt": "2026-11-22T16:44:10Z",
-      "pushedAt": "2026-11-27T18:29:53Z",
+      "pushedAt": "2026-11-28T21:21:44Z",
       "topics": [
         "ai-agents",
         "claude-code",
@@ -11533,14 +11873,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 840,
           "forks": 96
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 859,
+          "forks": 102
         }
       ],
       "metrics": {
-        "ageDays": 5.6,
-        "starsPerDay": 150,
-        "starsDelta": 39,
-        "forksDelta": 8,
-        "elapsedHours": 23.9,
+        "ageDays": 6.6,
+        "starsPerDay": 130.15,
+        "starsDelta": 19,
+        "forksDelta": 6,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11552,105 +11897,11 @@
       }
     },
     {
-      "fullName": "haziqahmedqasmi/PeakCut",
-      "url": "https://github.com/haziqahmedqasmi/PeakCut",
-      "description": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
-      "stars": 1996,
-      "forks": 602,
-      "createdAt": "2026-11-14T07:38:20Z",
-      "pushedAt": "2026-11-26T17:45:07Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1971,
-          "forks": 596
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 1974,
-          "forks": 596
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 1974,
-          "forks": 596
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 1996,
-          "forks": 602
-        }
-      ],
-      "metrics": {
-        "ageDays": 13.97,
-        "starsPerDay": 142.88,
-        "starsDelta": 22,
-        "forksDelta": 6,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "duwqijlk/muse-protocol",
-      "url": "https://github.com/duwqijlk/muse-protocol",
-      "description": "muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）",
-      "stars": 1854,
-      "forks": 698,
-      "createdAt": "2026-11-14T01:24:58Z",
-      "pushedAt": "2026-11-23T07:36:07Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1846,
-          "forks": 695
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 1846,
-          "forks": 695
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 1846,
-          "forks": 695
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 1854,
-          "forks": 698
-        }
-      ],
-      "metrics": {
-        "ageDays": 14.23,
-        "starsPerDay": 130.29,
-        "starsDelta": 8,
-        "forksDelta": 3,
-        "elapsedHours": 23.9,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
       "fullName": "chuanqisun/spaceship",
       "url": "https://github.com/chuanqisun/spaceship",
       "description": "Steer ideas like a space pilot!",
-      "stars": 1128,
-      "forks": 127,
+      "stars": 1140,
+      "forks": 129,
       "createdAt": "2026-11-16T14:43:45Z",
       "pushedAt": "2026-11-23T08:11:47Z",
       "topics": [],
@@ -11694,14 +11945,66 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 1128,
           "forks": 127
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1140,
+          "forks": 129
         }
       ],
       "metrics": {
-        "ageDays": 11.68,
-        "starsPerDay": 96.58,
-        "starsDelta": 7,
+        "ageDays": 12.68,
+        "starsPerDay": 89.91,
+        "starsDelta": 12,
         "forksDelta": 2,
-        "elapsedHours": 23.9,
+        "elapsedHours": 24,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "waw666waw666/RegisterHub",
+      "url": "https://github.com/waw666waw666/RegisterHub",
+      "description": "万能注册机模板 | Universal Auto-Registration Template",
+      "stars": 419,
+      "forks": 318,
+      "createdAt": "2026-11-16T07:10:32Z",
+      "pushedAt": "2026-11-28T05:01:55Z",
+      "topics": [
+        "ai-agent",
+        "anti-bot",
+        "automation",
+        "playwright",
+        "python",
+        "registration",
+        "scaffolding",
+        "stealth",
+        "web-automation"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 414,
+          "forks": 314
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 419,
+          "forks": 318
+        }
+      ],
+      "metrics": {
+        "ageDays": 12.99,
+        "starsPerDay": 32.26,
+        "starsDelta": 5,
+        "forksDelta": 4,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11752,14 +12055,19 @@
           "at": "2026-11-28T07:02:04.809Z",
           "stars": 447,
           "forks": 0
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 447,
+          "forks": 0
         }
       ],
       "metrics": {
-        "ageDays": 11.89,
-        "starsPerDay": 37.59,
+        "ageDays": 12.89,
+        "starsPerDay": 34.68,
         "starsDelta": 0,
         "forksDelta": 0,
-        "elapsedHours": 23.9,
+        "elapsedHours": 24,
         "sourceMentions": 0,
         "active": true
       },
@@ -11771,31 +12079,39 @@
       }
     },
     {
-      "fullName": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 1120,
-      "forks": 146,
-      "createdAt": "2026-11-23T11:06:07Z",
-      "pushedAt": "2026-11-28T00:34:22Z",
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 1478,
+      "forks": 161,
+      "createdAt": "2026-11-26T17:53:07Z",
+      "pushedAt": "2026-11-29T02:21:31Z",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
       ],
       "observations": [
         {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 1120,
-          "forks": 146
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1478,
+          "forks": 161
         }
       ],
       "metrics": {
-        "ageDays": 4.83,
-        "starsPerDay": 231.88,
+        "ageDays": 2.55,
+        "starsPerDay": 579.61,
         "starsDelta": null,
         "forksDelta": null,
         "elapsedHours": null,
@@ -11805,87 +12121,6 @@
       "discoveredBy": {
         "queries": [
           "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "WhiteBr1ck/agy-powertools",
-      "url": "https://github.com/WhiteBr1ck/agy-powertools",
-      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 2024,
-      "forks": 81,
-      "createdAt": "2026-11-16T21:35:31Z",
-      "pushedAt": "2026-11-28T01:03:10Z",
-      "topics": [
-        "antigravity",
-        "antigravity-plugin",
-        "codex",
-        "telemetry",
-        "ui-enhancement"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 2024,
-          "forks": 81
-        }
-      ],
-      "metrics": {
-        "ageDays": 11.39,
-        "starsPerDay": 177.7,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "waw666waw666/RegisterHub",
-      "url": "https://github.com/waw666waw666/RegisterHub",
-      "description": "万能注册机模板 | Universal Auto-Registration Template",
-      "stars": 414,
-      "forks": 314,
-      "createdAt": "2026-11-16T07:10:32Z",
-      "pushedAt": "2026-11-28T05:01:55Z",
-      "topics": [
-        "ai-agent",
-        "anti-bot",
-        "automation",
-        "playwright",
-        "python",
-        "registration",
-        "scaffolding",
-        "stealth",
-        "web-automation"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 414,
-          "forks": 314
-        }
-      ],
-      "metrics": {
-        "ageDays": 11.99,
-        "starsPerDay": 34.53,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
         ],
         "sources": []
       }
@@ -16359,6 +16594,81 @@
       }
     },
     {
+      "fullName": "CzzzzzzJ/mdldm-maitian",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "stars": 2371,
+      "forks": 604,
+      "createdAt": "2026-11-14T03:59:22Z",
+      "pushedAt": "2026-11-28T00:14:03Z",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu",
+        "social-media"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-18T05:01:22.665Z",
+          "stars": 1108,
+          "forks": 363
+        },
+        {
+          "at": "2026-11-19T05:01:19.179Z",
+          "stars": 1379,
+          "forks": 431
+        },
+        {
+          "at": "2026-11-19T07:02:08.532Z",
+          "stars": 1434,
+          "forks": 442
+        },
+        {
+          "at": "2026-11-22T05:01:17.849Z",
+          "stars": 1804,
+          "forks": 523
+        },
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 2292,
+          "forks": 597
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 2297,
+          "forks": 598
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 2297,
+          "forks": 598
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 2371,
+          "forks": 604
+        }
+      ],
+      "metrics": {
+        "ageDays": 14.13,
+        "starsPerDay": 167.8,
+        "starsDelta": 74,
+        "forksDelta": 6,
+        "elapsedHours": 23.9,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "Tencent-Hunyuan/Hy-Memory",
       "url": "https://github.com/Tencent-Hunyuan/Hy-Memory",
       "description": null,
@@ -18495,6 +18805,53 @@
       }
     },
     {
+      "fullName": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "description": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
+      "stars": 1996,
+      "forks": 602,
+      "createdAt": "2026-11-14T07:38:20Z",
+      "pushedAt": "2026-11-26T17:45:07Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1971,
+          "forks": 596
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 1974,
+          "forks": 596
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 1974,
+          "forks": 596
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 1996,
+          "forks": 602
+        }
+      ],
+      "metrics": {
+        "ageDays": 13.97,
+        "starsPerDay": 142.88,
+        "starsDelta": 22,
+        "forksDelta": 6,
+        "elapsedHours": 23.9,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "anonnerdfrenzy/survival-llm",
       "url": "https://github.com/anonnerdfrenzy/survival-llm",
       "description": "A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.",
@@ -19634,6 +19991,53 @@
       "discoveredBy": {
         "queries": [
           "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "duwqijlk/muse-protocol",
+      "url": "https://github.com/duwqijlk/muse-protocol",
+      "description": "muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）",
+      "stars": 1854,
+      "forks": 698,
+      "createdAt": "2026-11-14T01:24:58Z",
+      "pushedAt": "2026-11-23T07:36:07Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1846,
+          "forks": 695
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 1846,
+          "forks": 695
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 1846,
+          "forks": 695
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 1854,
+          "forks": 698
+        }
+      ],
+      "metrics": {
+        "ageDays": 14.23,
+        "starsPerDay": 130.29,
+        "starsDelta": 8,
+        "forksDelta": 3,
+        "elapsedHours": 23.9,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
         ],
         "sources": []
       }
@@ -21283,48 +21687,6 @@
       }
     },
     {
-      "fullName": "crhywun/g1-acq",
-      "url": "https://github.com/crhywun/g1-acq",
-      "description": null,
-      "stars": 1699,
-      "forks": 389,
-      "createdAt": "2026-11-22T10:53:17Z",
-      "pushedAt": "2026-11-26T23:51:35Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1683,
-          "forks": 384
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 1700,
-          "forks": 389
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 1699,
-          "forks": 389
-        }
-      ],
-      "metrics": {
-        "ageDays": 4.84,
-        "starsPerDay": 351.03,
-        "starsDelta": -1,
-        "forksDelta": 0,
-        "elapsedHours": 0.1,
-        "sourceMentions": 0,
-        "active": false
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
       "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
       "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
@@ -21912,9 +22274,9 @@
   ],
   "lastRun": {
     "status": "success",
-    "attemptedAt": "2026-11-28T07:02:04.809Z",
-    "completedAt": "2026-11-28T07:02:04.809Z",
-    "windowStart": "2026-11-14T00:00:00Z",
+    "attemptedAt": "2026-11-29T07:01:59.065Z",
+    "completedAt": "2026-11-29T07:01:59.065Z",
+    "windowStart": "2026-11-15T00:00:00Z",
     "sourceCount": 3,
     "successfulSources": 3,
     "githubQueryCount": 3,
@@ -21923,7 +22285,7 @@
     "rateLimit": {
       "limit": 10,
       "remaining": 7,
-      "resetAt": "2026-11-28T07:03:17Z"
+      "resetAt": "2026-11-29T07:03:09Z"
     }
   }
 }
