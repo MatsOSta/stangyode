@@ -2190,5 +2190,29 @@
       "en": "Independent six-detector study on 1,147 skills showing material false positives and false negatives even for the best hub-deployed detector; it challenges treating any scanner verdict as authorization.",
       "ja": "1,147 skill・6 detectorの独立研究。hub配備済み最良detectorにも重大なfalse positive・false negativeがあり、scanner verdictをauthorization扱いすることへ反証を与える。"
     }
+  },
+  "qm-repo": {
+    "title": "QM multiplayer agent harness repository",
+    "url": "https://github.com/yc-software/qm",
+    "note": {
+      "en": "First-party repository documenting personal and shared scopes, durable sandboxes, Slack and web access, background work, shared skills, and organization-level controls.",
+      "ja": "personal・shared scope、durable sandbox、Slack・web access、background work、shared skill、organization-level controlを記述する一次repository。"
+    }
+  },
+  "qm-security-policy": {
+    "title": "QM security policy and threat model",
+    "url": "https://github.com/yc-software/qm/blob/main/SECURITY.md",
+    "note": {
+      "en": "First-party threat model that calls QM early experimental software, rejects hardened public or multi-tenant boundary claims, and lists command-policy, gateway, governance, and credential limitations.",
+      "ja": "QMをearly experimental softwareと位置付け、hardened public・multi-tenant boundary主張を否定し、command policy、gateway、governance、credentialの制限を列挙する一次threat model。"
+    }
+  },
+  "centaur-multiplayer-agents": {
+    "title": "Paradigm Centaur multiplayer agent runtime",
+    "url": "https://www.paradigm.xyz/writing/open-sourcing-centaur-multiplayer-self-hosted-secure-agents",
+    "note": {
+      "en": "Independent first-party sibling implementation of a self-hosted Slack-facing multiplayer agent runtime with isolated sessions, durable work, and brokered credentials.",
+      "ja": "isolated session、durable work、brokered credentialを備えるself-hosted・Slack-facing multiplayer agent runtimeの独立一次同等実装。"
+    }
   }
 }

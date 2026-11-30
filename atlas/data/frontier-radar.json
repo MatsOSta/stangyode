@@ -16,29 +16,29 @@
     }
   },
   "audit": {
-    "asOf": "2026-11-29T07:05:07.356Z",
+    "asOf": "2026-11-30T07:04:46.144Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-29T07:05:07.356Z",
+        "lastAttemptAt": "2026-11-30T07:04:46.144Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 13,
+        "failureStreak": 14,
         "lastFailure": {
-          "at": "2026-11-29T07:05:07.356Z",
+          "at": "2026-11-30T07:04:46.144Z",
           "class": "validation",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-29T07:05:07.356Z",
+        "lastAttemptAt": "2026-11-30T07:04:46.144Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 13,
+        "failureStreak": 14,
         "lastFailure": {
-          "at": "2026-11-29T07:05:07.356Z",
+          "at": "2026-11-30T07:04:46.144Z",
           "class": "validation",
           "resolved": false
         }
@@ -573,6 +573,21 @@
       {
         "sourceId": "agent-skill-detectors-study",
         "checkedAt": "2026-11-29",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "qm-repo",
+        "checkedAt": "2026-11-30",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "qm-security-policy",
+        "checkedAt": "2026-11-30",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "centaur-multiplayer-agents",
+        "checkedAt": "2026-11-30",
         "outcome": "relevant"
       }
     ],
@@ -1134,6 +1149,32 @@
           "agent skill configuration scanner sibling implementation SkillSpector",
           "agent skill detector false positive false negative independent evaluation"
         ]
+      },
+      {
+        "id": "organizational-agent-harness-challenge-2026-11-30",
+        "label": {
+          "en": "Organizational agent harness first-party and sibling challenge",
+          "ja": "organizational agent harnessの一次情報・同等実装検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "harness-owned-long-horizon-state",
+          "policy-enforced-agent-execution"
+        ],
+        "sourceIds": [
+          "qm-repo",
+          "qm-security-policy",
+          "centaur-multiplayer-agents"
+        ],
+        "resultSummary": {
+          "en": "QM makes multiplayer organizational scopes, durable computers, shared projects, background work, and organization policy concrete; Centaur independently confirms the self-hosted multiplayer runtime direction. QM explicitly remains early experimental software rather than a hardened public or multi-tenant boundary, and neither source supplies comparative task-success, cost, or review-burden evidence. Twenty-three mentions arrived after the injected briefings without Stage 2 accounting, so no Radar decision, score, status, implementation, or Core Atlas change is published.",
+          "ja": "QMはmultiplayer organizational scope、durable computer、shared project、background work、organization policyを具体化し、Centaurはself-hosted multiplayer runtimeの方向を独立に補強する。QMはhardened public・multi-tenant boundaryではなくearly experimental softwareであると明示し、いずれのsourceもtask success、cost、review burdenの比較証拠を示さない。注入済みbriefing後に23件のmentionが到着しStage 2 accountingがないため、Radar判断、score、status、implementation、Core Atlas変更は公開しない。"
+        },
+        "queries": [
+          "QM multiplayer agent harness first-party repository security limitations",
+          "self-hosted multiplayer organizational agent sibling implementation Centaur",
+          "persistent multi-user organizational AI agent self-hosted shared workspace alternatives"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1246,7 +1287,8 @@
       "radar-daily-2026-11-22",
       "radar-daily-2026-11-27",
       "radar-daily-2026-11-28",
-      "radar-daily-2026-11-29"
+      "radar-daily-2026-11-29",
+      "radar-daily-2026-11-30"
     ],
     "sensors": [
       {
