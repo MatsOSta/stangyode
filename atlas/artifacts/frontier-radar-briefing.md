@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-11-30T07:04:46.144Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-01T07:05:51.884Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 14; last failure validation at 2026-11-30T07:04:46.144Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 14; last failure validation at 2026-11-30T07:04:46.144Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 15; last failure rate_limit at 2026-12-01T07:05:51.884Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 15; last failure rate_limit at 2026-12-01T07:05:51.884Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query fetch failed after six of seven queries when the typed-decision query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current. / 固定query fetchは7件中6件成功後、typed-decision queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -130,6 +130,14 @@ As of / 基準時刻: 2026-11-30T07:04:46.144Z; cadence / 頻度: daily; data / 
 - [QM multiplayer agent harness repository](https://github.com/yc-software/qm): relevant; checked 2026-11-30; source qm-repo
 - [QM security policy and threat model](https://github.com/yc-software/qm/blob/main/SECURITY.md): relevant; checked 2026-11-30; source qm-security-policy
 - [Paradigm Centaur multiplayer agent runtime](https://www.paradigm.xyz/writing/open-sourcing-centaur-multiplayer-self-hosted-secure-agents): relevant; checked 2026-11-30; source centaur-multiplayer-agents
+- [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): relevant; checked 2026-12-01; source warp-factories-how-it-works
+- [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/): relevant; checked 2026-12-01; source strands-factory-launch
+- [Does an open-source software factory beat one coding agent? (ASF-1)](https://programmingtheloop.com/experiments/software-factory): relevant; checked 2026-12-01; source machinist-factory-controlled-trial
+- [NVIDIA AutoFA repository](https://github.com/NVIDIA/AutoFA): relevant; checked 2026-12-01; source nvidia-autofa-repo
+- [AutoFA: Automated Failure Attribution for AI Agents](https://huggingface.co/blog/nvidia/autofa): relevant; checked 2026-12-01; source nvidia-autofa-launch
+- [Microsoft AgentRx repository](https://github.com/microsoft/agentrx): relevant; checked 2026-12-01; source microsoft-agentrx-repo
+- [TRAJDEBUG repository and TrajErrBench](https://github.com/THU-KEG/TrajDebug): relevant; checked 2026-12-01; source trajdebug-repo
+- [MAST: Multi-Agent Systems Failure Taxonomy](https://github.com/multi-agent-systems-failure-taxonomy/MAST): relevant; checked 2026-12-01; source mast-failure-taxonomy-repo
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -354,11 +362,25 @@ Evidence: qm-repo, qm-security-policy, centaur-multiplayer-agents
 - `self-hosted multiplayer organizational agent sibling implementation Centaur`
 - `persistent multi-user organizational AI agent self-hosted shared workspace alternatives`
 
+### Software-factory and executable trace-failure challenge / software factory・実行可能trace failureの一次情報・同等実装検証
+Warp and Strands make code-defined, durable, gated factory workflows concrete, while Machinist provides a controlled warning: its factory pipeline was not significantly more correct than one agent and cost 5.7 times more. AutoFA, AgentRx, TRAJDEBUG, and MAST independently converge on trace-grounded failure attribution, but downstream repair gains and production calibration remain unproven. The Hacker News collector and one fixed GitHub query failed, so pipeline health remains partial. / WarpとStrandsはcode定義・durable・gate付きfactory workflowを具体化する一方、Machinistの対照試験は注意材料となる。factory pipelineは単一agentより有意に正確ではなく費用は5.7倍だった。AutoFA、AgentRx、TRAJDEBUG、MASTはtrace-grounded failure attributionへ独立に収束するが、下流repair効果と本番calibrationは未証明。Hacker News collectorと固定GitHub query 1件が失敗したためpipeline healthはpartial。
+
+Targets: bounded-agentic-delivery, executable-trace-failure-analysis
+
+Evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial, nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
+
+- `Warp Factories official docs benchmarks recorded runs evaluations self improvement proposals`
+- `software factory coding agents sibling implementation accepted PR cost comparison Machinist Attractor Symphony Mastra`
+- `Strands Factory official Rust harness SDK specification decisions benchmark limitations`
+- `AgentRx agent trace failure diagnosis official paper repository`
+- `TRAJDEBUG agent trajectory debugging official paper repository`
+- `MAST multi agent system failure taxonomy official paper repository`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -390,6 +412,9 @@ Evidence: qm-repo, qm-security-policy, centaur-multiplayer-agents
 - material-finding; zthr, co-design-bench, replayable-evaluator-owned-acceptance-artifacts: ZTHR protects declared intent with locked journeys and deterministic evidence, while Co-Design Bench applies hidden criteria and a refutation pass to multimodal repository tasks. Both are concrete, but ZTHR evidence is author-run, Co-Design is only partially public and LLM-judged, and neither establishes independent adoption. / ZTHRはlocked journeyと決定論的evidenceで宣言意図を保護し、Co-Design Benchはmultimodal repository taskへhidden criteriaとrefutation passを適用する。両者とも具体的だが、ZTHR証拠は作者実施、Co-Designは一部公開かつLLM判定で、独立adoptionは確立していない。; evidence: zthr-site, zthr-reference-implementation, co-design-bench-paper, co-design-bench-repo, swe-bench-repo, terminal-bench-repo
 - editorial-decision; zthr, co-design-bench, replayable-evaluator-owned-acceptance-artifacts: Add ZTHR and Co-Design Bench as separate bounded PILOT records, add both as implementations of the existing evaluator-owned acceptance-artifact category without changing its WATCH status or scores, and make no Core Atlas promotion. / ZTHRとCo-Design Benchを別々の限定PILOT記録として追加し、既存の評価者所有受入artifact categoryへ両方を実装として加える。categoryのWATCH状態・scoreは変更せず、Core Atlas昇格もしない。; evidence: zthr-site, zthr-reference-implementation, co-design-bench-paper, co-design-bench-repo
 - material-finding; harness-owned-long-horizon-state: CompAct-Bench makes post-compaction task completion measurable, while sibling studies show that repeated compaction, exact-constraint loss, benchmark selection, and state location can reverse or narrow headline conclusions. The evaluation direction is durable; no benchmark was reproduced and no score, status, implementation, or Core Atlas record changes. / CompAct-Benchは圧縮後task完了を測定可能にし、同等研究は反復圧縮、厳密制約の喪失、benchmark選択、state配置が主要結論を逆転または縮小し得ることを示す。評価方向は持続的だが、benchmarkは再現しておらず、score、status、implementation、Core Atlas記録は変更しない。; evidence: compact-bench-working-context-paper, compact-bench-sibling-paper, benchmarks-compaction-friendly-paper
+- material-finding; bounded-agentic-delivery: Software-factory engineering is now a durable cross-vendor implementation pattern: code-defined workflows, durable work items, isolated workers, deterministic gates, retained traces, evaluation, and review-gated improvement recur across independent systems. The controlled Machinist comparison found no significant correctness gain at 5.7 times cost and eight times wall time, so the category remains a bounded PILOT rather than a default architecture. / software-factory engineeringは持続的なcross-vendor実装patternとなった。code定義workflow、durable work item、隔離worker、決定論的gate、保持trace、評価、review-gated improvementが独立systemで反復する。Machinist対照比較では正確性の有意差がなく、費用5.7倍・時間8倍だったため、categoryはdefault architectureではなく限定PILOTを維持する。; evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial
+- material-finding; executable-trace-failure-analysis: AutoFA, AgentRx, TRAJDEBUG, and MAST establish executable trace-failure analysis as a separate durable category rather than another aggregate benchmark score. They differ in detector discovery, invariant checking, critical-step attribution, and taxonomy, and none yet establishes cost-adjusted production repair benefit on held-out local work. / AutoFA、AgentRx、TRAJDEBUG、MASTにより、実行可能trace-failure分析は別のaggregate benchmark scoreではなく独立した持続categoryとなる。detector探索、invariant check、critical-step attribution、taxonomyで方式は異なり、held-out local workで費用調整済み本番repair効果を証明したものはない。; evidence: nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
+- editorial-decision; bounded-agentic-delivery, executable-trace-failure-analysis: Strengthen bounded agentic delivery with Warp Factories, Strands Factory, and Machinist; add executable trace-failure analysis at PILOT with four independent implementation families. Keep all existing scores and statuses unchanged and make no Core Atlas promotion. / bounded agentic deliveryへWarp Factories、Strands Factory、Machinistを追加して補強し、4件の独立実装群を持つexecutable trace-failure analysisをPILOTで追加する。既存score・statusはすべて維持し、Core Atlasへは昇格しない。; evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial, nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
 
 ## Signals / シグナル
 
@@ -807,10 +832,11 @@ Evidence: qm-repo, qm-security-policy, centaur-multiplayer-agents
 - Compatibility / 互換性: UNKNOWN — No Stangyode workload has yet measured this candidate against its promised outcome, operational boundary, and failure modes. / この候補はStangyodeのワークロードで、期待成果、運用境界、障害モードに対してまだ測定していない。
 - Trade-offs / トレードオフ:
   - The model keeps autonomous execution while moving intent, acceptance, retry limits, and promotion outside the worker loop. / 自律実行を維持しつつ、意図、受入、再試行上限、昇格をワーカーループ外へ移す。
-  - The controls are established individually, but evidence that the complete factory model beats ordinary agent-assisted PR delivery remains anecdotal. / 各制御は個別には確立しているが、工場モデル全体が通常のエージェント支援PR納品を上回る証拠は逸話的。
-- Provenance / 来歴: discovery; partially-verified; 2026-10-17
+  - A controlled Machinist comparison found no significant hidden-test gain over one agent while costing 5.7 times more and taking eight times longer; vendor production claims do not replace workload-matched baselines. / Machinistの対照比較では単一agentに対するhidden-testの有意な改善がなく、費用5.7倍・時間8倍だった。vendorの本番主張はworkload適合baselineの代わりにならない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-01
 - History / 履歴:
   - 2026-10-17: Added at PILOT with a bounded recommendation; attention and public artifacts do not establish local reliability or fit. / PILOTへ限定的推奨付きで追加。注目と公開成果物はローカル信頼性や適合性を証明しない。
+  - 2026-12-01: Cross-vendor factory implementations strengthened the category, while the controlled cost and correctness comparison preserved the bounded PILOT recommendation and existing scores. / cross-vendor factory実装がcategoryを補強した一方、費用・正確性の対照比較により限定PILOT推奨と既存scoreを維持。
 
 ### ESP32 iPhone Agent / ESP32 iPhone Agent
 - Adoption stage / 導入段階: PILOT (58/100)
@@ -1198,13 +1224,25 @@ Evidence: qm-repo, qm-security-policy, centaur-multiplayer-agents
 - History / 履歴:
   - 2026-11-10: Added at bounded PILOT because hidden criteria and refutation make complete-task evaluation concrete, while public coverage and judge reliability remain limited. / hidden criteriaとrefutationでcomplete-task評価が具体的なため限定PILOTへ追加。ただし公開coverageとjudge信頼性には制約が残る。
 
+### Executable trace-failure analysis / 実行可能trace failure分析
+- Adoption stage / 導入段階: PILOT (42/100)
+- Scores / スコア: frontier 90, fit 92, confidence 82
+- Recommendation / 推奨: PILOT one sandboxed failed-trace set: require human-labelled causes, held-out traces, detector precision and coverage, later-checkpoint improvement, review burden, cost, privacy controls, and a no-diagnosis path. / sandbox化したfailed-trace set 1件でPILOT。人手label原因、held-out trace、detector precision・coverage、後続checkpoint改善、review負担、費用、privacy制御、no-diagnosis経路を必須とする。
+- Compatibility / 互換性: UNKNOWN — No Stangyode or Hermes failed-trace set has measured attribution accuracy, privacy, review burden, cost, or whether a diagnosis improves a later checkpoint. / Stangyode・Hermesのfailed-trace setではattribution精度、privacy、review負担、費用、診断による後続checkpoint改善を測定していない。
+- Trade-offs / トレードオフ:
+  - Executable detectors and evidence-linked critical-step attribution can turn recurring failures into versioned evaluation infrastructure instead of leaving them as narrative postmortems. / 実行可能detectorと証拠付きcritical-step attributionは、反復failureを物語的postmortemのままにせずversion管理された評価基盤へ変え得る。
+  - Taxonomy fit, judge calibration, trace privacy, detector overfitting, and false attribution can create persuasive but wrong diagnoses; downstream repair benefit remains largely project-authored. / taxonomy適合、judge calibration、trace privacy、detector overfit、誤attributionは説得的だが誤った診断を生み得る。下流repair効果は主にproject作者報告。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-01
+- History / 履歴:
+  - 2026-12-01: Spawned at PILOT after independent systems converged on evidence-linked, reusable trace-failure attribution; production calibration and downstream repair value remain unsettled. / 独立systemが証拠付き・再利用可能trace-failure attributionへ収束したためPILOTでcategory化。本番calibrationと下流repair価値は未確定。
+
 ## GitHub discovery input / GitHub発見入力
 
 Public observation input only. Living candidates live in discovery-candidates.json. Absence of a repository is not a negative finding. Queries may be phenomenon-based and need not match Core Atlas terms. / 公開観測の入力のみ。生きた候補は discovery-candidates.json にある。リポジトリがないことは否定的発見ではない。クエリは現象ベースでよく、コア・アトラス用語と一致する必要はない。
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
+- typed-decision-models: typed probabilistic decision model System One (failed)
 - agent-skills: topic:agent-skills (collected)
 - mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
@@ -1212,6 +1250,6 @@ Provider / プロバイダー: github; mode / モード: public-api; live fetch 
 - ponytail: ponytail (collected)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
