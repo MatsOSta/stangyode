@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-11-30T07:04:46.144Z",
+    "asOf": "2026-12-01T07:05:51.884Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-30T07:04:46.144Z",
+        "lastAttemptAt": "2026-12-01T07:05:51.884Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 14,
+        "failureStreak": 15,
         "lastFailure": {
-          "at": "2026-11-30T07:04:46.144Z",
-          "class": "validation",
+          "at": "2026-12-01T07:05:51.884Z",
+          "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-11-30T07:04:46.144Z",
+        "lastAttemptAt": "2026-12-01T07:05:51.884Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 14,
+        "failureStreak": 15,
         "lastFailure": {
-          "at": "2026-11-30T07:04:46.144Z",
-          "class": "validation",
+          "at": "2026-12-01T07:05:51.884Z",
+          "class": "rate_limit",
           "resolved": false
         }
       }
@@ -588,6 +588,46 @@
       {
         "sourceId": "centaur-multiplayer-agents",
         "checkedAt": "2026-11-30",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "warp-factories-how-it-works",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "strands-factory-launch",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "machinist-factory-controlled-trial",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "nvidia-autofa-repo",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "nvidia-autofa-launch",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "microsoft-agentrx-repo",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "trajdebug-repo",
+        "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "mast-failure-taxonomy-repo",
+        "checkedAt": "2026-12-01",
         "outcome": "relevant"
       }
     ],
@@ -1175,6 +1215,40 @@
           "self-hosted multiplayer organizational agent sibling implementation Centaur",
           "persistent multi-user organizational AI agent self-hosted shared workspace alternatives"
         ]
+      },
+      {
+        "id": "software-factory-and-trace-failure-challenge-2026-12-01",
+        "label": {
+          "en": "Software-factory and executable trace-failure challenge",
+          "ja": "software factory・実行可能trace failureの一次情報・同等実装検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "bounded-agentic-delivery",
+          "executable-trace-failure-analysis"
+        ],
+        "sourceIds": [
+          "warp-factories-how-it-works",
+          "strands-factory-launch",
+          "machinist-factory-controlled-trial",
+          "nvidia-autofa-repo",
+          "nvidia-autofa-launch",
+          "microsoft-agentrx-repo",
+          "trajdebug-repo",
+          "mast-failure-taxonomy-repo"
+        ],
+        "resultSummary": {
+          "en": "Warp and Strands make code-defined, durable, gated factory workflows concrete, while Machinist provides a controlled warning: its factory pipeline was not significantly more correct than one agent and cost 5.7 times more. AutoFA, AgentRx, TRAJDEBUG, and MAST independently converge on trace-grounded failure attribution, but downstream repair gains and production calibration remain unproven. The Hacker News collector and one fixed GitHub query failed, so pipeline health remains partial.",
+          "ja": "WarpとStrandsはcode定義・durable・gate付きfactory workflowを具体化する一方、Machinistの対照試験は注意材料となる。factory pipelineは単一agentより有意に正確ではなく費用は5.7倍だった。AutoFA、AgentRx、TRAJDEBUG、MASTはtrace-grounded failure attributionへ独立に収束するが、下流repair効果と本番calibrationは未証明。Hacker News collectorと固定GitHub query 1件が失敗したためpipeline healthはpartial。"
+        },
+        "queries": [
+          "Warp Factories official docs benchmarks recorded runs evaluations self improvement proposals",
+          "software factory coding agents sibling implementation accepted PR cost comparison Machinist Attractor Symphony Mastra",
+          "Strands Factory official Rust harness SDK specification decisions benchmark limitations",
+          "AgentRx agent trace failure diagnosis official paper repository",
+          "TRAJDEBUG agent trajectory debugging official paper repository",
+          "MAST multi agent system failure taxonomy official paper repository"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1239,7 +1313,8 @@
       "lunar-airlock",
       "governed-agent-fleet-authority",
       "zthr",
-      "co-design-bench"
+      "co-design-bench",
+      "executable-trace-failure-analysis"
     ],
     "changelogEntriesChecked": [
       "v0",
@@ -1288,7 +1363,8 @@
       "radar-daily-2026-11-27",
       "radar-daily-2026-11-28",
       "radar-daily-2026-11-29",
-      "radar-daily-2026-11-30"
+      "radar-daily-2026-11-30",
+      "radar-daily-2026-12-01"
     ],
     "sensors": [
       {
@@ -1301,7 +1377,11 @@
       },
       {
         "id": "github-public",
-        "state": "checked"
+        "state": "failed",
+        "reason": {
+          "en": "The fixed-query fetch failed after six of seven queries when the typed-decision query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current.",
+          "ja": "固定query fetchは7件中6件成功後、typed-decision queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。"
+        }
       },
       {
         "id": "preprint",
@@ -1812,6 +1892,59 @@
           "en": "CompAct-Bench makes post-compaction task completion measurable, while sibling studies show that repeated compaction, exact-constraint loss, benchmark selection, and state location can reverse or narrow headline conclusions. The evaluation direction is durable; no benchmark was reproduced and no score, status, implementation, or Core Atlas record changes.",
           "ja": "CompAct-Benchは圧縮後task完了を測定可能にし、同等研究は反復圧縮、厳密制約の喪失、benchmark選択、state配置が主要結論を逆転または縮小し得ることを示す。評価方向は持続的だが、benchmarkは再現しておらず、score、status、implementation、Core Atlas記録は変更しない。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "bounded-agentic-delivery"
+        ],
+        "sourceIds": [
+          "warp-factories-how-it-works",
+          "strands-factory-launch",
+          "machinist-factory-controlled-trial"
+        ],
+        "summary": {
+          "en": "Software-factory engineering is now a durable cross-vendor implementation pattern: code-defined workflows, durable work items, isolated workers, deterministic gates, retained traces, evaluation, and review-gated improvement recur across independent systems. The controlled Machinist comparison found no significant correctness gain at 5.7 times cost and eight times wall time, so the category remains a bounded PILOT rather than a default architecture.",
+          "ja": "software-factory engineeringは持続的なcross-vendor実装patternとなった。code定義workflow、durable work item、隔離worker、決定論的gate、保持trace、評価、review-gated improvementが独立systemで反復する。Machinist対照比較では正確性の有意差がなく、費用5.7倍・時間8倍だったため、categoryはdefault architectureではなく限定PILOTを維持する。"
+        }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "executable-trace-failure-analysis"
+        ],
+        "sourceIds": [
+          "nvidia-autofa-repo",
+          "nvidia-autofa-launch",
+          "microsoft-agentrx-repo",
+          "trajdebug-repo",
+          "mast-failure-taxonomy-repo"
+        ],
+        "summary": {
+          "en": "AutoFA, AgentRx, TRAJDEBUG, and MAST establish executable trace-failure analysis as a separate durable category rather than another aggregate benchmark score. They differ in detector discovery, invariant checking, critical-step attribution, and taxonomy, and none yet establishes cost-adjusted production repair benefit on held-out local work.",
+          "ja": "AutoFA、AgentRx、TRAJDEBUG、MASTにより、実行可能trace-failure分析は別のaggregate benchmark scoreではなく独立した持続categoryとなる。detector探索、invariant check、critical-step attribution、taxonomyで方式は異なり、held-out local workで費用調整済み本番repair効果を証明したものはない。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "bounded-agentic-delivery",
+          "executable-trace-failure-analysis"
+        ],
+        "sourceIds": [
+          "warp-factories-how-it-works",
+          "strands-factory-launch",
+          "machinist-factory-controlled-trial",
+          "nvidia-autofa-repo",
+          "nvidia-autofa-launch",
+          "microsoft-agentrx-repo",
+          "trajdebug-repo",
+          "mast-failure-taxonomy-repo"
+        ],
+        "summary": {
+          "en": "Strengthen bounded agentic delivery with Warp Factories, Strands Factory, and Machinist; add executable trace-failure analysis at PILOT with four independent implementation families. Keep all existing scores and statuses unchanged and make no Core Atlas promotion.",
+          "ja": "bounded agentic deliveryへWarp Factories、Strands Factory、Machinistを追加して補強し、4件の独立実装群を持つexecutable trace-failure analysisをPILOTで追加する。既存score・statusはすべて維持し、Core Atlasへは昇格しない。"
+        }
       }
     ]
   },
@@ -2214,6 +2347,12 @@
       "signalId": "co-design-bench",
       "stage": "pilot",
       "score": 26,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "executable-trace-failure-analysis",
+      "stage": "pilot",
+      "score": 42,
       "compatibility": "unknown"
     }
   ],
@@ -5128,8 +5267,8 @@
           "ja": "自律実行を維持しつつ、意図、受入、再試行上限、昇格をワーカーループ外へ移す。"
         },
         {
-          "en": "The controls are established individually, but evidence that the complete factory model beats ordinary agent-assisted PR delivery remains anecdotal.",
-          "ja": "各制御は個別には確立しているが、工場モデル全体が通常のエージェント支援PR納品を上回る証拠は逸話的。"
+          "en": "A controlled Machinist comparison found no significant hidden-test gain over one agent while costing 5.7 times more and taking eight times longer; vendor production claims do not replace workload-matched baselines.",
+          "ja": "Machinistの対照比較では単一agentに対するhidden-testの有意な改善がなく、費用5.7倍・時間8倍だった。vendorの本番主張はworkload適合baselineの代わりにならない。"
         }
       ],
       "implementations": [
@@ -5159,6 +5298,33 @@
           "sourceIds": [
             "anthropic-managed-agent-workflows"
           ]
+        },
+        {
+          "name": "Warp Factories",
+          "vendor": "Warp",
+          "organizationId": "warp",
+          "access": "commercial control plane with factory-as-code, hosted runners, Enterprise self-hosting, scorers, benchmarks, and review-gated improvement",
+          "sourceIds": [
+            "warp-factories-how-it-works"
+          ]
+        },
+        {
+          "name": "Strands Factory",
+          "vendor": "Strands Agents / AWS",
+          "organizationId": "strands-agents",
+          "access": "open AWS-oriented factory with durable sessions, isolated sandboxes, scheduled work, and reviewed pull-request delivery",
+          "sourceIds": [
+            "strands-factory-launch"
+          ]
+        },
+        {
+          "name": "Machinist",
+          "vendor": "Machinist contributors",
+          "organizationId": "machinist-contributors",
+          "access": "open triage-build-review-repair pipeline with an independent controlled comparison against one coding agent",
+          "sourceIds": [
+            "machinist-factory-controlled-trial"
+          ]
         }
       ],
       "compatibility": {
@@ -5178,12 +5344,15 @@
           "ai-software-factory-repo",
           "github-agentic-workflows-2026-10-12",
           "anthropic-managed-agent-workflows",
-          "openai-harness"
+          "openai-harness",
+          "warp-factories-how-it-works",
+          "strands-factory-launch",
+          "machinist-factory-controlled-trial"
         ],
-        "collectedAt": "2026-10-17",
+        "collectedAt": "2026-12-01",
         "method": {
-          "en": "Compared two independent practitioner critiques with three operated workflow families and OpenAI harness guidance. No factory workload was run.",
-          "ja": "独立した2件の実務家批判を3つの運用ワークフロー群とOpenAIハーネス指針に比較。工場ワークロードは実行していない。"
+          "en": "Compared first-party Warp and Strands factory architectures with the independent 96-run Machinist controlled trial and the category’s earlier implementations. No factory was deployed locally.",
+          "ja": "Warp・Strandsの一次factory architectureを独立96-run Machinist対照試験および既存category実装と比較。factoryはlocalへ導入していない。"
         }
       },
       "history": [
@@ -5192,6 +5361,19 @@
           "event": {
             "en": "Added at PILOT with a bounded recommendation; attention and public artifacts do not establish local reliability or fit.",
             "ja": "PILOTへ限定的推奨付きで追加。注目と公開成果物はローカル信頼性や適合性を証明しない。"
+          },
+          "scores": {
+            "frontier": 92,
+            "adoption": 66,
+            "fit": 98,
+            "confidence": 90
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "event": {
+            "en": "Cross-vendor factory implementations strengthened the category, while the controlled cost and correctness comparison preserved the bounded PILOT recommendation and existing scores.",
+            "ja": "cross-vendor factory実装がcategoryを補強した一方、費用・正確性の対照比較により限定PILOT推奨と既存scoreを維持。"
           },
           "scores": {
             "frontier": 92,
@@ -7806,6 +7988,117 @@
             "adoption": 26,
             "fit": 94,
             "confidence": 84
+          }
+        }
+      ]
+    },
+    {
+      "id": "executable-trace-failure-analysis",
+      "name": {
+        "en": "Executable trace-failure analysis",
+        "ja": "実行可能trace failure分析"
+      },
+      "kind": "concept",
+      "atlasTermIds": [
+        "agent-observability",
+        "eval-evaluation",
+        "agent-harness"
+      ],
+      "scores": {
+        "frontier": 90,
+        "adoption": 42,
+        "fit": 92,
+        "confidence": 82
+      },
+      "recommendation": {
+        "en": "PILOT one sandboxed failed-trace set: require human-labelled causes, held-out traces, detector precision and coverage, later-checkpoint improvement, review burden, cost, privacy controls, and a no-diagnosis path.",
+        "ja": "sandbox化したfailed-trace set 1件でPILOT。人手label原因、held-out trace、detector precision・coverage、後続checkpoint改善、review負担、費用、privacy制御、no-diagnosis経路を必須とする。"
+      },
+      "tradeoffs": [
+        {
+          "en": "Executable detectors and evidence-linked critical-step attribution can turn recurring failures into versioned evaluation infrastructure instead of leaving them as narrative postmortems.",
+          "ja": "実行可能detectorと証拠付きcritical-step attributionは、反復failureを物語的postmortemのままにせずversion管理された評価基盤へ変え得る。"
+        },
+        {
+          "en": "Taxonomy fit, judge calibration, trace privacy, detector overfitting, and false attribution can create persuasive but wrong diagnoses; downstream repair benefit remains largely project-authored.",
+          "ja": "taxonomy適合、judge calibration、trace privacy、detector overfit、誤attributionは説得的だが誤った診断を生み得る。下流repair効果は主にproject作者報告。"
+        }
+      ],
+      "implementations": [
+        {
+          "name": "NVIDIA AutoFA",
+          "vendor": "NVIDIA",
+          "organizationId": "nvidia",
+          "access": "open v0.1.0 research preview for taxonomy assignment and reusable executable detector discovery",
+          "sourceIds": [
+            "nvidia-autofa-repo",
+            "nvidia-autofa-launch"
+          ]
+        },
+        {
+          "name": "AgentRx",
+          "vendor": "Microsoft Research",
+          "organizationId": "microsoft-research",
+          "access": "open trajectory normalization, invariant checking, judge, and diagnostic-report pipeline",
+          "sourceIds": [
+            "microsoft-agentrx-repo"
+          ]
+        },
+        {
+          "name": "TRAJDEBUG",
+          "vendor": "Tsinghua KEG and collaborators",
+          "organizationId": "thu-keg",
+          "access": "open evidence-grounded critical-error detector, adapters, benchmark data, evaluation tools, and local viewer",
+          "sourceIds": [
+            "trajdebug-repo"
+          ]
+        },
+        {
+          "name": "MAST",
+          "vendor": "UC Berkeley and collaborators",
+          "organizationId": "uc-berkeley-mast",
+          "access": "open failure taxonomy, annotated traces, and LLM-judge annotation pipeline",
+          "sourceIds": [
+            "mast-failure-taxonomy-repo"
+          ]
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode or Hermes failed-trace set has measured attribution accuracy, privacy, review burden, cost, or whether a diagnosis improves a later checkpoint.",
+          "ja": "Stangyode・Hermesのfailed-trace setではattribution精度、privacy、review負担、費用、診断による後続checkpoint改善を測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "nvidia-autofa-repo",
+          "nvidia-autofa-launch",
+          "microsoft-agentrx-repo",
+          "trajdebug-repo",
+          "mast-failure-taxonomy-repo"
+        ],
+        "collectedAt": "2026-12-01",
+        "method": {
+          "en": "Compared four independent executable or operationalized trace-diagnosis families and their published limitations. No detector was installed, no benchmark was rerun, and no production repair outcome was reproduced.",
+          "ja": "4件の独立した実行可能または運用化trace診断群と公表limitを比較。detectorは導入せず、benchmarkも再実行せず、本番repair成果も再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-01",
+          "event": {
+            "en": "Spawned at PILOT after independent systems converged on evidence-linked, reusable trace-failure attribution; production calibration and downstream repair value remain unsettled.",
+            "ja": "独立systemが証拠付き・再利用可能trace-failure attributionへ収束したためPILOTでcategory化。本番calibrationと下流repair価値は未確定。"
+          },
+          "scores": {
+            "frontier": 90,
+            "adoption": 42,
+            "fit": 92,
+            "confidence": 82
           }
         }
       ]

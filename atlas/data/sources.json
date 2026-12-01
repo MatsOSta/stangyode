@@ -2214,5 +2214,69 @@
       "en": "Independent first-party sibling implementation of a self-hosted Slack-facing multiplayer agent runtime with isolated sessions, durable work, and brokered credentials.",
       "ja": "isolated session、durable work、brokered credentialを備えるself-hosted・Slack-facing multiplayer agent runtimeの独立一次同等実装。"
     }
+  },
+  "warp-factories-how-it-works": {
+    "title": "How Warp Factories work",
+    "url": "https://docs.warp.dev/factories/how-factories-work/",
+    "note": {
+      "en": "First-party documentation for code-defined stages, workers, transitions, human checkpoints, scorers, benchmarks, and review-gated self-improvement. It describes product behavior, not comparative outcome evidence.",
+      "ja": "code定義のstage、worker、transition、人間checkpoint、scorer、benchmark、review-gated self-improvementを示す一次資料。製品動作の説明であり、比較成果証拠ではない。"
+    }
+  },
+  "strands-factory-launch": {
+    "title": "Strands Factory: how we build software with autonomous agents",
+    "url": "https://strandsagents.com/blog/introducing-strands-factory/",
+    "note": {
+      "en": "First-party launch and architecture account for the open Strands Factory, its durable sessions, isolated sandboxes, scheduled work, review flow, and claimed production of the Rust harness. Claims remain project-authored.",
+      "ja": "公開Strands Factoryのdurable session、隔離sandbox、scheduled work、review flow、Rust harness生成主張を示す一次launch・architecture資料。主張はproject作者実施。"
+    }
+  },
+  "machinist-factory-controlled-trial": {
+    "title": "Does an open-source software factory beat one coding agent? (ASF-1)",
+    "url": "https://programmingtheloop.com/experiments/software-factory",
+    "note": {
+      "en": "Independent 96-run controlled comparison of Machinist and one Codex agent. The reported six-point hidden-test gain was not significant, while the pipeline cost 5.7 times more and took eight times longer; scope was one model and one Java repository.",
+      "ja": "Machinistと単一Codex agentを比較した独立96-run対照試験。報告されたhidden-testの6 point差は有意でなく、pipelineは5.7倍の費用と8倍の時間を要した。範囲は1 model・1 Java repository。"
+    }
+  },
+  "nvidia-autofa-repo": {
+    "title": "NVIDIA AutoFA repository",
+    "url": "https://github.com/NVIDIA/AutoFA",
+    "note": {
+      "en": "First-party v0.1.0 research-preview implementation for trace-failure attribution and executable detector discovery. It is not a production support boundary and was not run in this review.",
+      "ja": "trace failure attributionと実行可能detector探索の一次v0.1.0 research-preview実装。本番support境界ではなく、本reviewでは実行していない。"
+    }
+  },
+  "nvidia-autofa-launch": {
+    "title": "AutoFA: Automated Failure Attribution for AI Agents",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "note": {
+      "en": "First-party evaluation report covering 4,110 failed attempts and reusable Python detectors. Reported mechanism quality improves over a one-pass baseline, while aggregate geometric mean ties and baseline coverage is higher.",
+      "ja": "4,110件のfailed attemptと再利用可能Python detectorを扱う一次評価報告。mechanism品質はone-pass baselineより改善したと報告する一方、aggregate geometric meanは同率でbaseline coverageの方が高い。"
+    }
+  },
+  "microsoft-agentrx-repo": {
+    "title": "Microsoft AgentRx repository",
+    "url": "https://github.com/microsoft/agentrx",
+    "note": {
+      "en": "Independent open implementation that normalizes execution logs, derives invariants, runs checkers and judges, and emits diagnostic reports for failed agent trajectories.",
+      "ja": "execution logを正規化し、invariantを導出してchecker・judgeを実行し、失敗agent trajectoryのdiagnostic reportを出す独立公開実装。"
+    }
+  },
+  "trajdebug-repo": {
+    "title": "TRAJDEBUG repository and TrajErrBench",
+    "url": "https://github.com/THU-KEG/TrajDebug",
+    "note": {
+      "en": "Independent evidence-grounded implementation for locating earliest decisive errors, with released adapters, evaluation tools, viewer, and 486 manually annotated failed trajectories. The published evaluation was not reproduced here.",
+      "ja": "最初の決定的errorを特定する独立evidence-grounded実装で、adapter、評価tool、viewer、手動注釈済みfailed trajectory 486件を公開。公表評価はここでは再現していない。"
+    }
+  },
+  "mast-failure-taxonomy-repo": {
+    "title": "MAST: Multi-Agent Systems Failure Taxonomy",
+    "url": "https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+    "note": {
+      "en": "Independent failure-taxonomy implementation with an LLM-judge pipeline and public annotated traces across seven multi-agent frameworks. It classifies recurring failures but does not itself prove downstream repair benefit.",
+      "ja": "7件のmulti-agent frameworkにまたがる公開注釈traceとLLM-judge pipelineを持つ独立failure-taxonomy実装。反復failureを分類するが、下流repair効果自体は証明しない。"
+    }
   }
 }
