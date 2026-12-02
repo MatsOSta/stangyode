@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-01T07:05:51.884Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-02T20:26:30.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 15; last failure rate_limit at 2026-12-01T07:05:51.884Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 15; last failure rate_limit at 2026-12-01T07:05:51.884Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 16; last failure rate_limit at 2026-12-02T20:26:30.000Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 16; last failure rate_limit at 2026-12-02T20:26:30.000Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query fetch failed after six of seven queries when the typed-decision query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current. / 固定query fetchは7件中6件成功後、typed-decision queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。
+- github-public: FAILED — The fixed-query fetch failed after four of seven queries when the MCP Apps query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current. / 固定query fetchは7件中4件成功後、MCP Apps queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -130,9 +130,9 @@ As of / 基準時刻: 2026-12-01T07:05:51.884Z; cadence / 頻度: daily; data / 
 - [QM multiplayer agent harness repository](https://github.com/yc-software/qm): relevant; checked 2026-11-30; source qm-repo
 - [QM security policy and threat model](https://github.com/yc-software/qm/blob/main/SECURITY.md): relevant; checked 2026-11-30; source qm-security-policy
 - [Paradigm Centaur multiplayer agent runtime](https://www.paradigm.xyz/writing/open-sourcing-centaur-multiplayer-self-hosted-secure-agents): relevant; checked 2026-11-30; source centaur-multiplayer-agents
-- [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): relevant; checked 2026-12-01; source warp-factories-how-it-works
-- [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/): relevant; checked 2026-12-01; source strands-factory-launch
-- [Does an open-source software factory beat one coding agent? (ASF-1)](https://programmingtheloop.com/experiments/software-factory): relevant; checked 2026-12-01; source machinist-factory-controlled-trial
+- [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): relevant; checked 2026-12-02; source warp-factories-how-it-works
+- [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/): relevant; checked 2026-12-02; source strands-factory-launch
+- [Does an open-source software factory beat one coding agent? (ASF-1)](https://programmingtheloop.com/experiments/software-factory): relevant; checked 2026-12-02; source machinist-factory-controlled-trial
 - [NVIDIA AutoFA repository](https://github.com/NVIDIA/AutoFA): relevant; checked 2026-12-01; source nvidia-autofa-repo
 - [AutoFA: Automated Failure Attribution for AI Agents](https://huggingface.co/blog/nvidia/autofa): relevant; checked 2026-12-01; source nvidia-autofa-launch
 - [Microsoft AgentRx repository](https://github.com/microsoft/agentrx): relevant; checked 2026-12-01; source microsoft-agentrx-repo
@@ -376,11 +376,22 @@ Evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory
 - `TRAJDEBUG agent trajectory debugging official paper repository`
 - `MAST multi agent system failure taxonomy official paper repository`
 
+### Software-factory first-party and sibling health challenge / software factoryの一次情報・同等実装による健全性再検証
+Warp's first-party documentation still exposes code-defined stages, human checkpoints, fixed-task benchmarks, cost, cycle-time, and scorer caveats; Strands remains an experimental sibling with dedicated-account, scoped-identity, branch-protection, and cheap-verification constraints. The independent Machinist trial still supplies the strongest counterweight: no significant correctness gain over one agent at 5.7 times the cost and eight times the wait. The injected Stage 2 briefing accounted exactly once for all 23 injected Stage 1 flows, but 29 mentions and five first-observation repositories arrived in the publication scrape without targeted accounting. No substantive Radar, score, status, implementation, or Core Atlas change is published. / Warpの一次documentationはcode定義stage、人間checkpoint、固定task benchmark、cost、cycle time、scorerの留保を引き続き明示する。Strandsはdedicated account、限定identity、branch protection、低コスト検証を前提とするexperimentalな同等実装である。独立Machinist試験は最も強い反証を維持し、単一agentに対する正確性の有意改善なしで費用5.7倍・待ち時間8倍だった。注入済みStage 2 briefingは注入済みStage 1 flow 23件をすべて重複なくaccountingしたが、公開用scrapeでmention 29件とfirst-observation repository 5件が追加されtargeted accounting未実施。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。
+
+Targets: bounded-agentic-delivery
+
+Evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial
+
+- `Warp Factories official docs evaluations benchmarks self improvement factory as code`
+- `software factory coding agents independent implementation accepted work cost comparison single agent Symphony Attractor Mastra Machinist`
+- `Strands Factory official GitHub software factory limitations benchmark`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1242,12 +1253,12 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (failed)
+- typed-decision-models: typed probabilistic decision model System One (not-collected)
 - agent-skills: topic:agent-skills (collected)
-- mcp-apps: topic:mcp-apps (collected)
+- mcp-apps: topic:mcp-apps (failed)
 - a2a: topic:agent-to-agent (collected)
 - agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (collected)
+- ponytail: ponytail (not-collected)
 - caveman: caveman (collected)
 
 Collected signals / 収集済みシグナル: 0
