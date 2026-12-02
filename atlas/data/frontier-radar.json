@@ -16,29 +16,29 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-01T07:05:51.884Z",
+    "asOf": "2026-12-02T20:26:30.000Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-01T07:05:51.884Z",
+        "lastAttemptAt": "2026-12-02T20:26:30.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 15,
+        "failureStreak": 16,
         "lastFailure": {
-          "at": "2026-12-01T07:05:51.884Z",
+          "at": "2026-12-02T20:26:30.000Z",
           "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-01T07:05:51.884Z",
+        "lastAttemptAt": "2026-12-02T20:26:30.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 15,
+        "failureStreak": 16,
         "lastFailure": {
-          "at": "2026-12-01T07:05:51.884Z",
+          "at": "2026-12-02T20:26:30.000Z",
           "class": "rate_limit",
           "resolved": false
         }
@@ -592,17 +592,17 @@
       },
       {
         "sourceId": "warp-factories-how-it-works",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "outcome": "relevant"
       },
       {
         "sourceId": "strands-factory-launch",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "outcome": "relevant"
       },
       {
         "sourceId": "machinist-factory-controlled-trial",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-02",
         "outcome": "relevant"
       },
       {
@@ -1249,6 +1249,31 @@
           "TRAJDEBUG agent trajectory debugging official paper repository",
           "MAST multi agent system failure taxonomy official paper repository"
         ]
+      },
+      {
+        "id": "software-factory-health-challenge-2026-12-02",
+        "label": {
+          "en": "Software-factory first-party and sibling health challenge",
+          "ja": "software factoryの一次情報・同等実装による健全性再検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "bounded-agentic-delivery"
+        ],
+        "sourceIds": [
+          "warp-factories-how-it-works",
+          "strands-factory-launch",
+          "machinist-factory-controlled-trial"
+        ],
+        "resultSummary": {
+          "en": "Warp's first-party documentation still exposes code-defined stages, human checkpoints, fixed-task benchmarks, cost, cycle-time, and scorer caveats; Strands remains an experimental sibling with dedicated-account, scoped-identity, branch-protection, and cheap-verification constraints. The independent Machinist trial still supplies the strongest counterweight: no significant correctness gain over one agent at 5.7 times the cost and eight times the wait. The injected Stage 2 briefing accounted exactly once for all 23 injected Stage 1 flows, but 29 mentions and five first-observation repositories arrived in the publication scrape without targeted accounting. No substantive Radar, score, status, implementation, or Core Atlas change is published.",
+          "ja": "Warpの一次documentationはcode定義stage、人間checkpoint、固定task benchmark、cost、cycle time、scorerの留保を引き続き明示する。Strandsはdedicated account、限定identity、branch protection、低コスト検証を前提とするexperimentalな同等実装である。独立Machinist試験は最も強い反証を維持し、単一agentに対する正確性の有意改善なしで費用5.7倍・待ち時間8倍だった。注入済みStage 2 briefingは注入済みStage 1 flow 23件をすべて重複なくaccountingしたが、公開用scrapeでmention 29件とfirst-observation repository 5件が追加されtargeted accounting未実施。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。"
+        },
+        "queries": [
+          "Warp Factories official docs evaluations benchmarks self improvement factory as code",
+          "software factory coding agents independent implementation accepted work cost comparison single agent Symphony Attractor Mastra Machinist",
+          "Strands Factory official GitHub software factory limitations benchmark"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1364,7 +1389,8 @@
       "radar-daily-2026-11-28",
       "radar-daily-2026-11-29",
       "radar-daily-2026-11-30",
-      "radar-daily-2026-12-01"
+      "radar-daily-2026-12-01",
+      "radar-daily-2026-12-02"
     ],
     "sensors": [
       {
@@ -1379,8 +1405,8 @@
         "id": "github-public",
         "state": "failed",
         "reason": {
-          "en": "The fixed-query fetch failed after six of seven queries when the typed-decision query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current.",
-          "ja": "固定query fetchは7件中6件成功後、typed-decision queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。"
+          "en": "The fixed-query fetch failed after four of seven queries when the MCP Apps query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current.",
+          "ja": "固定query fetchは7件中4件成功後、MCP Apps queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。"
         }
       },
       {
