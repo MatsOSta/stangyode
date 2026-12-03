@@ -2278,5 +2278,21 @@
       "en": "Independent failure-taxonomy implementation with an LLM-judge pipeline and public annotated traces across seven multi-agent frameworks. It classifies recurring failures but does not itself prove downstream repair benefit.",
       "ja": "7件のmulti-agent frameworkにまたがる公開注釈traceとLLM-judge pipelineを持つ独立failure-taxonomy実装。反復failureを分類するが、下流repair効果自体は証明しない。"
     }
+  },
+  "ext-harness-first-party": {
+    "title": "Agent Harnesses Need Their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+    "note": {
+      "en": "First-party ext design and publisher-run evaluation. It documents restricted typed hooks, Z3 verification, safe fallback, 556 audited runs, and task/cost results, while stating that the code is not yet released.",
+      "ja": "extの設計と作者実施評価を示す一次資料。制限付きtyped hook、Z3検証、安全なfallback、監査済み556 run、task・cost結果を記載する一方、codeは未公開と明記する。"
+    }
+  },
+  "agent-control-as-code-paper": {
+    "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+    "url": "https://arxiv.org/abs/2612.03493v1",
+    "note": {
+      "en": "Independent sibling proposal from OpenKedge Research for declarative cross-plane controls, with bounded-state, model-checking, loopback, and retained-log evaluations. It is adjacent governance evidence, not an independent execution of ext.",
+      "ja": "OpenKedge Researchによる宣言的cross-plane controlの独立した同等提案。bounded-state、model checking、loopback、保持log評価を含むが、extの独立実行ではない。"
+    }
   }
 }
