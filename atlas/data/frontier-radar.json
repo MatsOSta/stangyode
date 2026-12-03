@@ -16,29 +16,29 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-02T20:26:30.000Z",
+    "asOf": "2026-12-03T19:13:11.000Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-02T20:26:30.000Z",
+        "lastAttemptAt": "2026-12-03T19:13:11.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 16,
+        "failureStreak": 17,
         "lastFailure": {
-          "at": "2026-12-02T20:26:30.000Z",
+          "at": "2026-12-03T19:13:11.000Z",
           "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-02T20:26:30.000Z",
+        "lastAttemptAt": "2026-12-03T19:13:11.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 16,
+        "failureStreak": 17,
         "lastFailure": {
-          "at": "2026-12-02T20:26:30.000Z",
+          "at": "2026-12-03T19:13:11.000Z",
           "class": "rate_limit",
           "resolved": false
         }
@@ -628,6 +628,16 @@
       {
         "sourceId": "mast-failure-taxonomy-repo",
         "checkedAt": "2026-12-01",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "ext-harness-first-party",
+        "checkedAt": "2026-12-03",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "agent-control-as-code-paper",
+        "checkedAt": "2026-12-03",
         "outcome": "relevant"
       }
     ],
@@ -1274,6 +1284,30 @@
           "software factory coding agents independent implementation accepted work cost comparison single agent Symphony Attractor Mastra Machinist",
           "Strands Factory official GitHub software factory limitations benchmark"
         ]
+      },
+      {
+        "id": "protected-harness-policy-health-challenge-2026-12-03",
+        "label": {
+          "en": "Protected harness-policy first-party and sibling health challenge",
+          "ja": "保護されたharness policyの一次情報・同等実装による健全性検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "policy-enforced-agent-execution"
+        ],
+        "sourceIds": [
+          "ext-harness-first-party",
+          "agent-control-as-code-paper"
+        ],
+        "resultSummary": {
+          "en": "The first-party ext report makes verify-before-load policy hooks concrete and reports 556 audited runs, but its code is unreleased and its task and safety measurements remain publisher-run. Agent Control as Code is an independent sibling proposal with bounded-state, model-checking, loopback, and retained-log evaluations, but it does not independently execute ext. Stage 2 accounted exactly once for all 66 injected Stage 1 items (5 investigate-now, 34 continue-monitoring flows, 8 active repositories, 5 duplicate-coverage items, and 14 outside-practical-AI items); X was unavailable but no material item depended solely on it. The publication scrape then added 25 mentions and one first-observation repository without targeted accounting. No substantive Radar, score, status, implementation, or Core Atlas change is published.",
+          "ja": "一次資料のext報告はverify-before-load policy hookを具体化し監査済み556 runを報告するが、codeは未公開でtask・safety測定は作者実施のままである。Agent Control as Codeはbounded-state、model checking、loopback、保持log評価を持つ独立した同等提案だが、ext自体の独立実行ではない。Stage 2は注入済みStage 1 item 66件をすべて重複なくaccountingした（investigate-now 5件、continue-monitoring flow 34件、active repository 8件、duplicate-coverage 5件、outside-practical-AI 14件）。Xは利用不能だったが、それだけに依存する重要itemはない。その後、公開用scrapeでmention 25件とfirst-observation repository 1件が追加されtargeted accounting未実施。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。"
+        },
+        "queries": [
+          "ext agent harness UT InfraAI first-party design evaluation code release limitations",
+          "verified agent harness policy sibling implementation KedgeSpec Agent Control as Code L3M VERSE",
+          "ext agent harness independent evaluation criticism reproduction"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1390,7 +1424,8 @@
       "radar-daily-2026-11-29",
       "radar-daily-2026-11-30",
       "radar-daily-2026-12-01",
-      "radar-daily-2026-12-02"
+      "radar-daily-2026-12-02",
+      "radar-daily-2026-12-03"
     ],
     "sensors": [
       {

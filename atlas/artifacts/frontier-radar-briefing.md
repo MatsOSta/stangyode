@@ -8,11 +8,11 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-02T20:26:30.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-03T19:13:11.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 16; last failure rate_limit at 2026-12-02T20:26:30.000Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 16; last failure rate_limit at 2026-12-02T20:26:30.000Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 17; last failure rate_limit at 2026-12-03T19:13:11.000Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 17; last failure rate_limit at 2026-12-03T19:13:11.000Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
@@ -138,6 +138,8 @@ As of / 基準時刻: 2026-12-02T20:26:30.000Z; cadence / 頻度: daily; data / 
 - [Microsoft AgentRx repository](https://github.com/microsoft/agentrx): relevant; checked 2026-12-01; source microsoft-agentrx-repo
 - [TRAJDEBUG repository and TrajErrBench](https://github.com/THU-KEG/TrajDebug): relevant; checked 2026-12-01; source trajdebug-repo
 - [MAST: Multi-Agent Systems Failure Taxonomy](https://github.com/multi-agent-systems-failure-taxonomy/MAST): relevant; checked 2026-12-01; source mast-failure-taxonomy-repo
+- [Agent Harnesses Need Their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf): relevant; checked 2026-12-03; source ext-harness-first-party
+- [Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493v1): relevant; checked 2026-12-03; source agent-control-as-code-paper
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -387,11 +389,22 @@ Evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory
 - `software factory coding agents independent implementation accepted work cost comparison single agent Symphony Attractor Mastra Machinist`
 - `Strands Factory official GitHub software factory limitations benchmark`
 
+### Protected harness-policy first-party and sibling health challenge / 保護されたharness policyの一次情報・同等実装による健全性検証
+The first-party ext report makes verify-before-load policy hooks concrete and reports 556 audited runs, but its code is unreleased and its task and safety measurements remain publisher-run. Agent Control as Code is an independent sibling proposal with bounded-state, model-checking, loopback, and retained-log evaluations, but it does not independently execute ext. Stage 2 accounted exactly once for all 66 injected Stage 1 items (5 investigate-now, 34 continue-monitoring flows, 8 active repositories, 5 duplicate-coverage items, and 14 outside-practical-AI items); X was unavailable but no material item depended solely on it. The publication scrape then added 25 mentions and one first-observation repository without targeted accounting. No substantive Radar, score, status, implementation, or Core Atlas change is published. / 一次資料のext報告はverify-before-load policy hookを具体化し監査済み556 runを報告するが、codeは未公開でtask・safety測定は作者実施のままである。Agent Control as Codeはbounded-state、model checking、loopback、保持log評価を持つ独立した同等提案だが、ext自体の独立実行ではない。Stage 2は注入済みStage 1 item 66件をすべて重複なくaccountingした（investigate-now 5件、continue-monitoring flow 34件、active repository 8件、duplicate-coverage 5件、outside-practical-AI 14件）。Xは利用不能だったが、それだけに依存する重要itemはない。その後、公開用scrapeでmention 25件とfirst-observation repository 1件が追加されtargeted accounting未実施。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。
+
+Targets: policy-enforced-agent-execution
+
+Evidence: ext-harness-first-party, agent-control-as-code-paper
+
+- `ext agent harness UT InfraAI first-party design evaluation code release limitations`
+- `verified agent harness policy sibling implementation KedgeSpec Agent Control as Code L3M VERSE`
+- `ext agent harness independent evaluation criticism reproduction`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。

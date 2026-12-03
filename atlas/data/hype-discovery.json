@@ -50,6 +50,260 @@
   ],
   "mentions": [
     {
+      "id": "320ba0f81ff0e101",
+      "sourceId": "hacker-news-ai",
+      "title": "Ask HN: Has AI changed what your team is willing to self-host at work?",
+      "url": "https://news.ycombinator.com/item?id=50750766",
+      "publishedAt": "2026-12-03T19:03:37Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "30353187037b7d04",
+      "sourceId": "hacker-news-ai",
+      "title": "Is AI Positioning for a Bailout?",
+      "url": "https://oshea00.github.io/posts/ai-bailout-positioning/",
+      "publishedAt": "2026-12-03T18:58:16Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "82910a825f9e3b7b",
+      "sourceId": "hacker-news-ai",
+      "title": "'Just Ridiculous': A Famed Philosopher Takes on AI Consciousness",
+      "url": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
+      "publishedAt": "2026-12-03T18:56:42Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "f79c0d1413683a49",
+      "sourceId": "hacker-news-ai",
+      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
+      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
+      "publishedAt": "2026-12-03T18:50:51Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "9b72d79cf1e68f2a",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch",
+      "url": "https://lumiomac.com/",
+      "publishedAt": "2026-12-03T18:33:22Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "bcd8dac86c891ae7",
+      "sourceId": "hacker-news-ai",
+      "title": "OpenRSI-Physics: AI agents find 39 new discoveries and 5 rediscoveries",
+      "url": "https://openrsi.foundation/openrsi-physics/#discoveries",
+      "publishedAt": "2026-12-03T18:31:50Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "48f885cc028c3840",
+      "sourceId": "hacker-news-ai",
+      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "publishedAt": "2026-12-03T18:22:15Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "4c9d9f59458f2c6a",
+      "sourceId": "hacker-news-ai",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "publishedAt": "2026-12-03T18:21:08Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "6a47d573d5ea1de4",
+      "sourceId": "hacker-news-ai",
+      "title": "How to fix AI-generated code and rescue software?",
+      "url": "https://azbigmedia.com/business/how-to-fix-ai-generated-code-and-rescue-software/",
+      "publishedAt": "2026-12-03T18:21:07Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "bf66415ef2301fc1",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana",
+      "url": "https://app.getprovably.com/",
+      "publishedAt": "2026-12-03T18:17:24Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "93f15f2c1c6c9c20",
+      "sourceId": "hacker-news-ai",
+      "title": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+      "url": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793",
+      "publishedAt": "2026-12-03T18:11:23Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "dd4431673fcfc035",
+      "sourceId": "hacker-news-ai",
+      "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+      "url": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+      "publishedAt": "2026-12-03T18:11:10Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "c4bd11394130d9e6",
+      "sourceId": "hacker-news-ai",
+      "title": "Trotta Mail, secure email inboxes for AI agents",
+      "url": "https://trotta.email/docs",
+      "publishedAt": "2026-12-03T18:10:40Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "a0e9710d03222a48",
+      "sourceId": "hacker-news-ai",
+      "title": "F-Office: Rust layout, rendering and editing engine for DOCX built for AI agents",
+      "url": "https://github.com/osolmaz/f-office",
+      "publishedAt": "2026-12-03T18:08:24Z",
+      "githubRepositories": [
+        "osolmaz/f-office"
+      ],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "74845fce318d5f55",
+      "sourceId": "hacker-news-ai",
+      "title": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography",
+      "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+      "publishedAt": "2026-12-03T18:06:46Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "08bdaf758ce73323",
+      "sourceId": "hacker-news-ai",
+      "title": "Advent of AI Slop",
+      "url": "https://advent-of-slop.quesma.com/",
+      "publishedAt": "2026-12-03T18:02:41Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "1eaf6613a5798c31",
+      "sourceId": "hacker-news-ai",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "publishedAt": "2026-12-03T17:59:50Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "51771040ae293111",
+      "sourceId": "hacker-news-ai",
+      "title": "One AI agent does the work, another reviews it, a human signs off",
+      "url": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
+      "publishedAt": "2026-12-03T17:58:50Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "27069ff5184a104e",
+      "sourceId": "hacker-news-ai",
+      "title": "Chinese AI experts reject Anthropic and OpenAI calls to 'pace' frontier research",
+      "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+      "publishedAt": "2026-12-03T17:56:27Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "8b391cbc1e3c154a",
+      "sourceId": "hacker-news-ai",
+      "title": "Ask HN: What would happen if AI companys monetize their math research?",
+      "url": "https://news.ycombinator.com/item?id=50749677",
+      "publishedAt": "2026-12-03T17:50:40Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "5055ffcde6f12e62",
+      "sourceId": "latent-space",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "publishedAt": "2026-12-03T06:03:43Z",
+      "githubRepositories": [
+        "Belluxx/sharp-search",
+        "LucianoCirino/h3-side-by-side-chain",
+        "NVIDIA/kumo-engine",
+        "deepseek-ai/DeepInfer",
+        "kijai/ComfyUI-KJNodes",
+        "kosinkadink/ComfyUI-VideoHelperSuite",
+        "mw00/project-maya",
+        "openai/math",
+        "roycho87/geiru_context_suite",
+        "vrgamegirl19/comfyui-vrgamedevgirl",
+        "zellige-ai/basinkv"
+      ],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "4cd53f45814b3dd4",
+      "sourceId": "simon-willison",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAt": "2026-12-03T05:06:41Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "b089e47ac618c947",
+      "sourceId": "latent-space",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "publishedAt": "2026-12-03T02:15:24Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
+      "id": "b417fe6b44d331f0",
+      "sourceId": "simon-willison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "publishedAt": "2026-12-02T23:59:03Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
+    },
+    {
       "id": "2e8664fb444c8e31",
       "sourceId": "hacker-news-ai",
       "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
@@ -82,6 +336,18 @@
       ],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
       "lastSeenAt": "2026-12-02T20:24:51.134Z"
+    },
+    {
+      "id": "de5fea7a46c071da",
+      "sourceId": "simon-willison",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "publishedAt": "2026-12-02T20:09:05Z",
+      "githubRepositories": [
+        "simonw/datasette"
+      ],
+      "firstSeenAt": "2026-12-03T19:11:10.768Z",
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "7cd913edd95b10c1",
@@ -262,19 +528,13 @@
       "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
       "publishedAt": "2026-12-02T00:02:51Z",
       "githubRepositories": [
-        "QwenLM/qwen-code",
-        "ROCm/aiter",
         "Vinay-Umrethe/heretic",
         "deepseek-ai/DeepInfer",
-        "ggml-org/llama.cpp",
         "jasontitus/loopedqwen",
-        "openvinotoolkit/openvino",
-        "p-e-w/heretic",
-        "rkazants/openvino",
-        "sgl-project/sgl-amd-mono"
+        "p-e-w/heretic"
       ],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "31396a5952d43938",
@@ -284,7 +544,7 @@
       "publishedAt": "2026-12-01T23:59:01Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "9e249c4b1d4e1ad8",
@@ -296,7 +556,7 @@
         "simonw/datasette"
       ],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "a73b1b6dc9d852ae",
@@ -308,7 +568,7 @@
         "astral-sh/ty"
       ],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "a5f77a315aa914d8",
@@ -318,7 +578,7 @@
       "publishedAt": "2026-12-01T20:48:54Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "16452e435713d122",
@@ -328,7 +588,7 @@
       "publishedAt": "2026-12-01T20:18:12Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "1dd0134772cfbcb7",
@@ -338,7 +598,7 @@
       "publishedAt": "2026-12-01T16:10:18Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "c18201f94aba67d5",
@@ -350,7 +610,7 @@
         "simonw/datasette"
       ],
       "firstSeenAt": "2026-12-02T20:24:51.134Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "8bcba1f9f34dd17a",
@@ -375,7 +635,7 @@
         "sgl-project/sgl-amd-mono"
       ],
       "firstSeenAt": "2026-12-01T07:01:50.939Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "221c26fec56da69a",
@@ -385,7 +645,7 @@
       "publishedAt": "2026-11-30T19:57:27Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-01T07:01:50.939Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "368ce7b54a36a372",
@@ -395,7 +655,7 @@
       "publishedAt": "2026-11-30T18:51:36Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-01T07:01:50.939Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "2ae9f86a35ee7723",
@@ -405,7 +665,7 @@
       "publishedAt": "2026-11-30T15:00:00Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-01T07:01:50.939Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "d8050aa0795ed800",
@@ -567,7 +827,7 @@
       "publishedAt": "2026-11-29T23:58:09Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-30T07:02:12.601Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "6ebfe01eb1a9f0ff",
@@ -609,7 +869,7 @@
         "simonw/sqlite-utils"
       ],
       "firstSeenAt": "2026-11-30T07:02:12.601Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "969dea039599a200",
@@ -845,7 +1105,7 @@
       "publishedAt": "2026-11-28T17:45:40Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-29T07:01:59.065Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "43497c959a15db3e",
@@ -877,7 +1137,7 @@
         "datasette/datasette-charts-pie"
       ],
       "firstSeenAt": "2026-11-29T07:01:59.065Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "76b709de652079fc",
@@ -995,7 +1255,7 @@
         "thepsypaul/thepsypaul.github.io"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "6bff20d4f7a04c7d",
@@ -1037,7 +1297,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-30T07:02:12.601Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "284ccf2b648786cc",
@@ -1099,7 +1359,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "5f895cce42f0ce41",
@@ -1109,7 +1369,7 @@
       "publishedAt": "2026-11-27T22:19:18Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "7d8ccf50ec6f2562",
@@ -1313,7 +1573,7 @@
         "datasette/datasette-mcp"
       ],
       "firstSeenAt": "2026-11-28T07:02:04.809Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "677438a72babd6e3",
@@ -1415,7 +1675,7 @@
       "publishedAt": "2026-11-26T23:02:48Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "178f04da2828f993",
@@ -1435,7 +1695,7 @@
       "publishedAt": "2026-11-26T15:09:31Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "ccd551ba4e0d5692",
@@ -1445,7 +1705,7 @@
       "publishedAt": "2026-11-26T06:08:25Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "fd889c76378dc4f6",
@@ -1455,7 +1715,7 @@
       "publishedAt": "2026-11-26T05:08:46Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "3db3f78d06435699",
@@ -1465,7 +1725,7 @@
       "publishedAt": "2026-11-25T23:26:32Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "44502f609736cb3b",
@@ -1475,7 +1735,7 @@
       "publishedAt": "2026-11-25T22:28:01Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "e277d0e82435860f",
@@ -1492,7 +1752,7 @@
         "openai/math"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "3dacb8ac63d3e785",
@@ -1504,7 +1764,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "1156215776901611",
@@ -1518,7 +1778,7 @@
         "pingdotgg/t3code"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "3e63472baede6ec6",
@@ -1528,7 +1788,7 @@
       "publishedAt": "2026-11-24T23:02:07Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "553e48136e861152",
@@ -1538,7 +1798,7 @@
       "publishedAt": "2026-11-24T16:53:59Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "d472fb56c827603d",
@@ -1550,7 +1810,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "88d68483335aa371",
@@ -1562,7 +1822,7 @@
         "datasette/datasette-charts"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "10a6b319f3d164a4",
@@ -1576,7 +1836,7 @@
         "jonpojonpo/llama.cpp"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "c194abbff5013cf7",
@@ -1588,7 +1848,7 @@
         "datasette/datasette-agent"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "19790a8fa5eb1a91",
@@ -1601,7 +1861,7 @@
         "simonw/llm-glm"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "f01716286fded43b",
@@ -1614,7 +1874,7 @@
         "harfbuzz/harfbuzz"
       ],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "0b44eb4189c04355",
@@ -1626,7 +1886,7 @@
         "simonw/llm-glm"
       ],
       "firstSeenAt": "2026-12-01T07:01:50.939Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "545c4aa6dd366307",
@@ -2096,7 +2356,7 @@
         "Tencent-Hunyuan/Hy4"
       ],
       "firstSeenAt": "2026-11-22T05:01:17.849Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "4ea875cf93aeafb7",
@@ -2310,7 +2570,7 @@
       "publishedAt": "2026-11-20T21:18:41Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "4981bdaee4b67b5e",
@@ -2345,7 +2605,7 @@
         "vitaminclaude/voidstruck"
       ],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "e32a38046c0289f9",
@@ -2377,7 +2637,7 @@
       "publishedAt": "2026-11-19T23:58:21Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "34ad67950ad62939",
@@ -2387,7 +2647,7 @@
       "publishedAt": "2026-11-19T23:38:57Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-11-27T05:01:37.996Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "efa6c06a769b9bfb",
@@ -2412,7 +2672,7 @@
         "maxmelichov/BlueTTS"
       ],
       "firstSeenAt": "2026-11-21T05:01:19.450Z",
-      "lastSeenAt": "2026-12-02T20:24:51.134Z"
+      "lastSeenAt": "2026-12-03T19:11:10.768Z"
     },
     {
       "id": "e60110a5fc2ef7d8",
@@ -11580,214 +11840,38 @@
   ],
   "repositories": [
     {
-      "fullName": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 4900,
-      "forks": 736,
-      "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-12-02T18:47:08Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "playable-ads",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
-      ],
+      "fullName": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": null,
+      "stars": 6206,
+      "forks": 808,
+      "createdAt": "2026-11-27T20:42:34Z",
+      "pushedAt": "2026-12-03T19:08:55Z",
+      "topics": [],
       "observations": [
         {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1291,
-          "forks": 215
-        },
-        {
-          "at": "2026-11-27T07:02:00.480Z",
-          "stars": 1434,
-          "forks": 241
-        },
-        {
-          "at": "2026-11-27T07:07:53.799Z",
-          "stars": 1442,
-          "forks": 246
-        },
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 2470,
-          "forks": 393
-        },
-        {
-          "at": "2026-11-29T07:01:59.065Z",
-          "stars": 3100,
-          "forks": 467
-        },
-        {
-          "at": "2026-11-30T07:02:12.601Z",
-          "stars": 3818,
-          "forks": 585
-        },
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 4260,
-          "forks": 656
-        },
-        {
           "at": "2026-12-02T20:24:51.134Z",
-          "stars": 4900,
-          "forks": 736
+          "stars": 5478,
+          "forks": 714
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 6206,
+          "forks": 808
         }
       ],
       "metrics": {
-        "ageDays": 7.41,
-        "starsPerDay": 661.27,
-        "starsDelta": 640,
-        "forksDelta": 80,
-        "elapsedHours": 37.38,
+        "ageDays": 5.94,
+        "starsPerDay": 1044.78,
+        "starsDelta": 728,
+        "forksDelta": 94,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
       "discoveredBy": {
         "queries": [
-          "broad-ai",
-          "broad-ai-agents",
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 4021,
-      "forks": 389,
-      "createdAt": "2026-11-26T17:53:07Z",
-      "pushedAt": "2026-12-02T16:00:25Z",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-29T07:01:59.065Z",
-          "stars": 1478,
-          "forks": 161
-        },
-        {
-          "at": "2026-11-30T07:02:12.601Z",
-          "stars": 2382,
-          "forks": 269
-        },
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 3390,
-          "forks": 344
-        },
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 4021,
-          "forks": 389
-        }
-      ],
-      "metrics": {
-        "ageDays": 6.11,
-        "starsPerDay": 658.1,
-        "starsDelta": 631,
-        "forksDelta": 45,
-        "elapsedHours": 37.38,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 3593,
-      "forks": 378,
-      "createdAt": "2026-11-23T11:06:07Z",
-      "pushedAt": "2026-12-02T14:07:01Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-28T07:02:04.809Z",
-          "stars": 1120,
-          "forks": 146
-        },
-        {
-          "at": "2026-11-29T07:01:59.065Z",
-          "stars": 1911,
-          "forks": 262
-        },
-        {
-          "at": "2026-11-30T07:02:12.601Z",
-          "stars": 2480,
-          "forks": 314
-        },
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 2983,
-          "forks": 347
-        },
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 3593,
-          "forks": 378
-        }
-      ],
-      "metrics": {
-        "ageDays": 9.39,
-        "starsPerDay": 382.64,
-        "starsDelta": 610,
-        "forksDelta": 31,
-        "elapsedHours": 37.38,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
+          "broad-ai"
         ],
         "sources": []
       }
@@ -11796,10 +11880,10 @@
       "fullName": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 4863,
-      "forks": 744,
+      "stars": 5494,
+      "forks": 834,
       "createdAt": "2026-11-25T07:28:51Z",
-      "pushedAt": "2026-12-02T20:15:33Z",
+      "pushedAt": "2026-12-03T15:43:10Z",
       "topics": [
         "assembly",
         "avx2",
@@ -11852,14 +11936,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 4863,
           "forks": 744
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 5494,
+          "forks": 834
         }
       ],
       "metrics": {
-        "ageDays": 7.54,
-        "starsPerDay": 644.96,
-        "starsDelta": 529,
-        "forksDelta": 81,
-        "elapsedHours": 37.38,
+        "ageDays": 8.49,
+        "starsPerDay": 647.11,
+        "starsDelta": 631,
+        "forksDelta": 90,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -11872,11 +11961,76 @@
       }
     },
     {
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 3947,
+      "forks": 392,
+      "createdAt": "2026-11-23T11:06:07Z",
+      "pushedAt": "2026-12-03T19:08:00Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 1120,
+          "forks": 146
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1911,
+          "forks": 262
+        },
+        {
+          "at": "2026-11-30T07:02:12.601Z",
+          "stars": 2480,
+          "forks": 314
+        },
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 2983,
+          "forks": 347
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 3593,
+          "forks": 378
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 3947,
+          "forks": 392
+        }
+      ],
+      "metrics": {
+        "ageDays": 10.34,
+        "starsPerDay": 381.72,
+        "starsDelta": 354,
+        "forksDelta": 14,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 3290,
-      "forks": 156,
+      "stars": 3622,
+      "forks": 180,
       "createdAt": "2026-11-19T04:58:46Z",
       "pushedAt": "2026-12-01T10:05:33Z",
       "topics": [
@@ -11941,14 +12095,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 3290,
           "forks": 156
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 3622,
+          "forks": 180
         }
       ],
       "metrics": {
-        "ageDays": 13.64,
-        "starsPerDay": 241.2,
-        "starsDelta": 312,
-        "forksDelta": 9,
-        "elapsedHours": 37.38,
+        "ageDays": 14.59,
+        "starsPerDay": 248.25,
+        "starsDelta": 332,
+        "forksDelta": 24,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -11960,13 +12119,176 @@
       }
     },
     {
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 5196,
+      "forks": 787,
+      "createdAt": "2026-11-25T10:35:45Z",
+      "pushedAt": "2026-12-03T17:31:02Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1291,
+          "forks": 215
+        },
+        {
+          "at": "2026-11-27T07:02:00.480Z",
+          "stars": 1434,
+          "forks": 241
+        },
+        {
+          "at": "2026-11-27T07:07:53.799Z",
+          "stars": 1442,
+          "forks": 246
+        },
+        {
+          "at": "2026-11-28T07:02:04.809Z",
+          "stars": 2470,
+          "forks": 393
+        },
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 3100,
+          "forks": 467
+        },
+        {
+          "at": "2026-11-30T07:02:12.601Z",
+          "stars": 3818,
+          "forks": 585
+        },
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 4260,
+          "forks": 656
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 4900,
+          "forks": 736
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 5196,
+          "forks": 787
+        }
+      ],
+      "metrics": {
+        "ageDays": 8.36,
+        "starsPerDay": 621.53,
+        "starsDelta": 296,
+        "forksDelta": 51,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents",
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 4315,
+      "forks": 411,
+      "createdAt": "2026-11-26T17:53:07Z",
+      "pushedAt": "2026-12-03T18:50:12Z",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-29T07:01:59.065Z",
+          "stars": 1478,
+          "forks": 161
+        },
+        {
+          "at": "2026-11-30T07:02:12.601Z",
+          "stars": 2382,
+          "forks": 269
+        },
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 3390,
+          "forks": 344
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 4021,
+          "forks": 389
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 4315,
+          "forks": 411
+        }
+      ],
+      "metrics": {
+        "ageDays": 7.05,
+        "starsPerDay": 612.06,
+        "starsDelta": 294,
+        "forksDelta": 22,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "qianyiai/KuroCat",
       "url": "https://github.com/qianyiai/KuroCat",
       "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-      "stars": 2541,
-      "forks": 351,
+      "stars": 2640,
+      "forks": 363,
       "createdAt": "2026-11-21T15:49:31Z",
-      "pushedAt": "2026-12-02T15:54:57Z",
+      "pushedAt": "2026-12-03T08:07:36Z",
       "topics": [
         "3d",
         "ai-companion",
@@ -12029,14 +12351,176 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 2541,
           "forks": 351
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 2640,
+          "forks": 363
         }
       ],
       "metrics": {
-        "ageDays": 11.19,
-        "starsPerDay": 227.08,
-        "starsDelta": 173,
-        "forksDelta": 29,
-        "elapsedHours": 37.38,
+        "ageDays": 12.14,
+        "starsPerDay": 217.46,
+        "starsDelta": 99,
+        "forksDelta": 12,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 794,
+      "forks": 152,
+      "createdAt": "2026-11-26T23:46:06Z",
+      "pushedAt": "2026-12-01T04:20:13Z",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 739,
+          "forks": 149
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 794,
+          "forks": 152
+        }
+      ],
+      "metrics": {
+        "ageDays": 6.81,
+        "starsPerDay": 116.59,
+        "starsDelta": 55,
+        "forksDelta": 3,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "stars": 659,
+      "forks": 97,
+      "createdAt": "2026-11-19T16:28:22Z",
+      "pushedAt": "2026-12-03T19:07:53Z",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude",
+        "codex",
+        "desktop-app",
+        "multi-agent",
+        "open-source"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 612,
+          "forks": 84
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 659,
+          "forks": 97
+        }
+      ],
+      "metrics": {
+        "ageDays": 14.11,
+        "starsPerDay": 46.7,
+        "starsDelta": 47,
+        "forksDelta": 13,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1913,
+      "forks": 4280,
+      "createdAt": "2026-11-22T16:08:49Z",
+      "pushedAt": "2026-12-03T05:58:41Z",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "windows"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 1748,
+          "forks": 4236
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 1870,
+          "forks": 4273
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 1913,
+          "forks": 4280
+        }
+      ],
+      "metrics": {
+        "ageDays": 11.13,
+        "starsPerDay": 171.88,
+        "starsDelta": 43,
+        "forksDelta": 7,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12052,10 +12536,10 @@
       "fullName": "ThreatDefence/agentic-attack-detections",
       "url": "https://github.com/ThreatDefence/agentic-attack-detections",
       "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-      "stars": 1106,
-      "forks": 232,
+      "stars": 1142,
+      "forks": 244,
       "createdAt": "2026-11-20T00:06:24Z",
-      "pushedAt": "2026-12-02T08:01:43Z",
+      "pushedAt": "2026-12-03T18:44:21Z",
       "topics": [
         "agentic-ai",
         "ai-security",
@@ -12118,14 +12602,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 1106,
           "forks": 232
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 1142,
+          "forks": 244
         }
       ],
       "metrics": {
-        "ageDays": 12.85,
-        "starsPerDay": 86.07,
-        "starsDelta": 165,
-        "forksDelta": 32,
-        "elapsedHours": 37.38,
+        "ageDays": 13.79,
+        "starsPerDay": 82.81,
+        "starsDelta": 36,
+        "forksDelta": 12,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12138,163 +12627,11 @@
       }
     },
     {
-      "fullName": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "stars": 1870,
-      "forks": 4273,
-      "createdAt": "2026-11-22T16:08:49Z",
-      "pushedAt": "2026-12-02T13:30:56Z",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "arec",
-        "claude-code",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "windows"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 1748,
-          "forks": 4236
-        },
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 1870,
-          "forks": 4273
-        }
-      ],
-      "metrics": {
-        "ageDays": 10.18,
-        "starsPerDay": 183.69,
-        "starsDelta": 122,
-        "forksDelta": 37,
-        "elapsedHours": 37.38,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-      "stars": 2126,
-      "forks": 218,
-      "createdAt": "2026-11-22T18:50:17Z",
-      "pushedAt": "2026-12-01T15:43:03Z",
-      "topics": [
-        "dearrow",
-        "desktop-app",
-        "gpui",
-        "mpv",
-        "rust",
-        "sponsorblock",
-        "windows",
-        "youtube",
-        "youtube-client"
-      ],
-      "observations": [
-        {
-          "at": "2026-11-27T05:01:37.996Z",
-          "stars": 1542,
-          "forks": 131
-        },
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 2026,
-          "forks": 201
-        },
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 2126,
-          "forks": 218
-        }
-      ],
-      "metrics": {
-        "ageDays": 10.07,
-        "starsPerDay": 211.12,
-        "starsDelta": 100,
-        "forksDelta": 17,
-        "elapsedHours": 37.38,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "Root0ne/gguf-radar",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": 620,
-      "forks": 63,
-      "createdAt": "2026-11-27T16:43:35Z",
-      "pushedAt": "2026-12-02T15:23:17Z",
-      "topics": [
-        "ai-security",
-        "gguf",
-        "llm-security",
-        "malware-analysis",
-        "safetensors",
-        "supply-chain-security",
-        "yara"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-01T07:01:50.939Z",
-          "stars": 539,
-          "forks": 57
-        },
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 620,
-          "forks": 63
-        }
-      ],
-      "metrics": {
-        "ageDays": 5.15,
-        "starsPerDay": 120.39,
-        "starsDelta": 81,
-        "forksDelta": 6,
-        "elapsedHours": 37.38,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
       "fullName": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
       "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-      "stars": 3222,
-      "forks": 225,
+      "stars": 3254,
+      "forks": 229,
       "createdAt": "2026-11-19T10:00:43Z",
       "pushedAt": "2026-11-24T13:27:46Z",
       "topics": [
@@ -12360,14 +12697,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 3222,
           "forks": 225
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 3254,
+          "forks": 229
         }
       ],
       "metrics": {
-        "ageDays": 13.43,
-        "starsPerDay": 239.91,
-        "starsDelta": 63,
-        "forksDelta": 7,
-        "elapsedHours": 37.38,
+        "ageDays": 14.38,
+        "starsPerDay": 226.29,
+        "starsDelta": 32,
+        "forksDelta": 4,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12381,57 +12723,102 @@
       }
     },
     {
-      "fullName": "mocasus/unprompted",
-      "url": "https://github.com/mocasus/unprompted",
-      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": 523,
-      "forks": 6,
-      "createdAt": "2026-11-29T15:09:21Z",
-      "pushedAt": "2026-12-02T16:00:45Z",
+      "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+      "stars": 2156,
+      "forks": 223,
+      "createdAt": "2026-11-22T18:50:17Z",
+      "pushedAt": "2026-12-03T17:33:30Z",
       "topics": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "cursor-rules",
-        "design-system",
-        "design-tokens",
-        "hermes-agent",
-        "mcp-server",
-        "openclaw",
-        "shadcn-ui",
-        "tailwindcss",
-        "ui-design",
-        "wcag",
-        "web-design"
+        "dearrow",
+        "desktop-app",
+        "gpui",
+        "mpv",
+        "rust",
+        "sponsorblock",
+        "windows",
+        "youtube",
+        "youtube-client"
       ],
       "observations": [
         {
-          "at": "2026-11-30T07:02:12.601Z",
-          "stars": 459,
-          "forks": 1
+          "at": "2026-11-27T05:01:37.996Z",
+          "stars": 1542,
+          "forks": 131
         },
         {
           "at": "2026-12-01T07:01:50.939Z",
-          "stars": 470,
-          "forks": 3
+          "stars": 2026,
+          "forks": 201
         },
         {
           "at": "2026-12-02T20:24:51.134Z",
-          "stars": 523,
-          "forks": 6
+          "stars": 2126,
+          "forks": 218
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 2156,
+          "forks": 223
         }
       ],
       "metrics": {
-        "ageDays": 3.22,
-        "starsPerDay": 162.42,
-        "starsDelta": 53,
-        "forksDelta": 3,
-        "elapsedHours": 37.38,
+        "ageDays": 11.01,
+        "starsPerDay": 195.82,
+        "starsDelta": 30,
+        "forksDelta": 5,
+        "elapsedHours": 22.77,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "stars": 644,
+      "forks": 67,
+      "createdAt": "2026-11-27T16:43:35Z",
+      "pushedAt": "2026-12-02T21:11:03Z",
+      "topics": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors",
+        "supply-chain-security",
+        "yara"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 539,
+          "forks": 57
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 620,
+          "forks": 63
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 644,
+          "forks": 67
+        }
+      ],
+      "metrics": {
+        "ageDays": 6.1,
+        "starsPerDay": 105.57,
+        "starsDelta": 24,
+        "forksDelta": 4,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12446,10 +12833,10 @@
       "fullName": "dazacode/vilauncher",
       "url": "https://github.com/dazacode/vilauncher",
       "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "stars": 923,
-      "forks": 95,
+      "stars": 946,
+      "forks": 96,
       "createdAt": "2026-11-27T01:11:31Z",
-      "pushedAt": "2026-12-02T02:11:19Z",
+      "pushedAt": "2026-12-03T05:04:00Z",
       "topics": [
         "game-tools",
         "gta",
@@ -12471,14 +12858,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 923,
           "forks": 95
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 946,
+          "forks": 96
         }
       ],
       "metrics": {
-        "ageDays": 5.8,
-        "starsPerDay": 159.14,
-        "starsDelta": 38,
+        "ageDays": 6.75,
+        "starsPerDay": 140.15,
+        "starsDelta": 23,
         "forksDelta": 1,
-        "elapsedHours": 37.38,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12493,8 +12885,8 @@
       "fullName": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
       "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-      "stars": 969,
-      "forks": 124,
+      "stars": 988,
+      "forks": 126,
       "createdAt": "2026-11-22T16:44:10Z",
       "pushedAt": "2026-12-02T13:32:16Z",
       "topics": [
@@ -12559,14 +12951,19 @@
           "at": "2026-12-02T20:24:51.134Z",
           "stars": 969,
           "forks": 124
+        },
+        {
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 988,
+          "forks": 126
         }
       ],
       "metrics": {
-        "ageDays": 10.15,
-        "starsPerDay": 95.47,
-        "starsDelta": 34,
-        "forksDelta": 9,
-        "elapsedHours": 37.38,
+        "ageDays": 11.1,
+        "starsPerDay": 89.01,
+        "starsDelta": 19,
+        "forksDelta": 2,
+        "elapsedHours": 22.77,
         "sourceMentions": 0,
         "active": true
       },
@@ -12579,65 +12976,33 @@
       }
     },
     {
-      "fullName": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "description": null,
-      "stars": 5478,
-      "forks": 714,
-      "createdAt": "2026-11-27T20:42:34Z",
-      "pushedAt": "2026-12-02T20:15:38Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 5478,
-          "forks": 714
-        }
-      ],
-      "metrics": {
-        "ageDays": 4.99,
-        "starsPerDay": 1097.8,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 1767,
-      "forks": 224,
-      "createdAt": "2026-11-26T17:28:47Z",
-      "pushedAt": "2026-12-02T20:24:07Z",
+      "fullName": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 4209,
+      "forks": 349,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "pushedAt": "2026-12-03T18:31:23Z",
       "topics": [
-        "browser-extension",
-        "downloader",
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
         "mcp",
-        "media-library",
         "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
+        "step"
       ],
       "observations": [
         {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 1767,
-          "forks": 224
+          "at": "2026-12-03T19:11:10.768Z",
+          "stars": 4209,
+          "forks": 349
         }
       ],
       "metrics": {
-        "ageDays": 6.12,
-        "starsPerDay": 288.73,
+        "ageDays": 1.04,
+        "starsPerDay": 4047.12,
         "starsDelta": null,
         "forksDelta": null,
         "elapsedHours": null,
@@ -12646,146 +13011,8 @@
       },
       "discoveredBy": {
         "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "sherwinvishesh/clara",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 739,
-      "forks": 149,
-      "createdAt": "2026-11-26T23:46:06Z",
-      "pushedAt": "2026-12-01T04:20:13Z",
-      "topics": [
-        "agile",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
-        "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 739,
-          "forks": 149
-        }
-      ],
-      "metrics": {
-        "ageDays": 5.86,
-        "starsPerDay": 126.11,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "w01fb0ss/PiBot",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
-      "stars": 801,
-      "forks": 116,
-      "createdAt": "2026-11-21T06:54:24Z",
-      "pushedAt": "2026-12-02T14:37:37Z",
-      "topics": [
-        "acp",
-        "agent-client-protocol",
-        "ai-agent",
-        "ai-team",
-        "antigravity",
-        "browser-automation",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "computer-use",
-        "cursor",
-        "desktop-app",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "obsidian",
-        "ollama",
-        "opencode",
-        "sandbox",
-        "self-hosted"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 801,
-          "forks": 116
-        }
-      ],
-      "metrics": {
-        "ageDays": 11.56,
-        "starsPerDay": 69.29,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "infinitary-labs/infinitary-apps",
-      "url": "https://github.com/infinitary-labs/infinitary-apps",
-      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "stars": 612,
-      "forks": 84,
-      "createdAt": "2026-11-19T16:28:22Z",
-      "pushedAt": "2026-12-02T20:21:55Z",
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "claude",
-        "codex",
-        "desktop-app",
-        "multi-agent",
-        "open-source"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-02T20:24:51.134Z",
-          "stars": 612,
-          "forks": 84
-        }
-      ],
-      "metrics": {
-        "ageDays": 13.16,
-        "starsPerDay": 46.5,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
+          "broad-ai",
+          "broad-ai-agents",
           "broad-llm"
         ],
         "sources": []
@@ -18439,6 +18666,68 @@
       }
     },
     {
+      "fullName": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": 523,
+      "forks": 6,
+      "createdAt": "2026-11-29T15:09:21Z",
+      "pushedAt": "2026-12-02T16:00:45Z",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "observations": [
+        {
+          "at": "2026-11-30T07:02:12.601Z",
+          "stars": 459,
+          "forks": 1
+        },
+        {
+          "at": "2026-12-01T07:01:50.939Z",
+          "stars": 470,
+          "forks": 3
+        },
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 523,
+          "forks": 6
+        }
+      ],
+      "metrics": {
+        "ageDays": 3.22,
+        "starsPerDay": 162.42,
+        "starsDelta": 53,
+        "forksDelta": 3,
+        "elapsedHours": 37.38,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "sarpstar/cinecode",
       "url": "https://github.com/sarpstar/cinecode",
       "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
@@ -23122,6 +23411,47 @@
       }
     },
     {
+      "fullName": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": 1767,
+      "forks": 224,
+      "createdAt": "2026-11-26T17:28:47Z",
+      "pushedAt": "2026-12-02T20:24:07Z",
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 1767,
+          "forks": 224
+        }
+      ],
+      "metrics": {
+        "ageDays": 6.12,
+        "starsPerDay": 288.73,
+        "starsDelta": null,
+        "forksDelta": null,
+        "elapsedHours": null,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "anujasid/blender-ai-mcp-addon",
       "url": "https://github.com/anujasid/blender-ai-mcp-addon",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with OpenAI, ChatGPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon and plugin, copilot for 3D, bpy Python scripting, MCP integration.",
@@ -23508,6 +23838,59 @@
       }
     },
     {
+      "fullName": "w01fb0ss/PiBot",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+      "stars": 801,
+      "forks": 116,
+      "createdAt": "2026-11-21T06:54:24Z",
+      "pushedAt": "2026-12-02T14:37:37Z",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agent",
+        "ai-team",
+        "antigravity",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "computer-use",
+        "cursor",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "obsidian",
+        "ollama",
+        "opencode",
+        "sandbox",
+        "self-hosted"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-02T20:24:51.134Z",
+          "stars": 801,
+          "forks": 116
+        }
+      ],
+      "metrics": {
+        "ageDays": 11.56,
+        "starsPerDay": 69.29,
+        "starsDelta": null,
+        "forksDelta": null,
+        "elapsedHours": null,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
@@ -23682,9 +24065,9 @@
   ],
   "lastRun": {
     "status": "success",
-    "attemptedAt": "2026-12-02T20:24:51.134Z",
-    "completedAt": "2026-12-02T20:24:51.134Z",
-    "windowStart": "2026-11-18T00:00:00Z",
+    "attemptedAt": "2026-12-03T19:11:10.768Z",
+    "completedAt": "2026-12-03T19:11:10.768Z",
+    "windowStart": "2026-11-19T00:00:00Z",
     "sourceCount": 3,
     "successfulSources": 3,
     "githubQueryCount": 3,
@@ -23693,7 +24076,7 @@
     "rateLimit": {
       "limit": 10,
       "remaining": 4,
-      "resetAt": "2026-12-02T20:25:27Z"
+      "resetAt": "2026-12-03T19:11:42Z"
     }
   }
 }
