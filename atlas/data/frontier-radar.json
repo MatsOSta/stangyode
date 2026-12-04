@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-03T19:13:11.000Z",
+    "asOf": "2026-12-04T09:53:30.151Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-03T19:13:11.000Z",
+        "lastAttemptAt": "2026-12-04T09:53:30.151Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 17,
+        "failureStreak": 18,
         "lastFailure": {
-          "at": "2026-12-03T19:13:11.000Z",
-          "class": "rate_limit",
+          "at": "2026-12-04T09:53:30.151Z",
+          "class": "validation",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-03T19:13:11.000Z",
+        "lastAttemptAt": "2026-12-04T09:53:30.151Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 17,
+        "failureStreak": 18,
         "lastFailure": {
-          "at": "2026-12-03T19:13:11.000Z",
-          "class": "rate_limit",
+          "at": "2026-12-04T09:53:30.151Z",
+          "class": "validation",
           "resolved": false
         }
       }
@@ -632,12 +632,12 @@
       },
       {
         "sourceId": "ext-harness-first-party",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "outcome": "relevant"
       },
       {
         "sourceId": "agent-control-as-code-paper",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "outcome": "relevant"
       }
     ],
@@ -1286,7 +1286,7 @@
         ]
       },
       {
-        "id": "protected-harness-policy-health-challenge-2026-12-03",
+        "id": "protected-harness-policy-health-challenge-2026-12-04",
         "label": {
           "en": "Protected harness-policy first-party and sibling health challenge",
           "ja": "保護されたharness policyの一次情報・同等実装による健全性検証"
@@ -1300,12 +1300,12 @@
           "agent-control-as-code-paper"
         ],
         "resultSummary": {
-          "en": "The first-party ext report makes verify-before-load policy hooks concrete and reports 556 audited runs, but its code is unreleased and its task and safety measurements remain publisher-run. Agent Control as Code is an independent sibling proposal with bounded-state, model-checking, loopback, and retained-log evaluations, but it does not independently execute ext. Stage 2 accounted exactly once for all 66 injected Stage 1 items (5 investigate-now, 34 continue-monitoring flows, 8 active repositories, 5 duplicate-coverage items, and 14 outside-practical-AI items); X was unavailable but no material item depended solely on it. The publication scrape then added 25 mentions and one first-observation repository without targeted accounting. No substantive Radar, score, status, implementation, or Core Atlas change is published.",
-          "ja": "一次資料のext報告はverify-before-load policy hookを具体化し監査済み556 runを報告するが、codeは未公開でtask・safety測定は作者実施のままである。Agent Control as Codeはbounded-state、model checking、loopback、保持log評価を持つ独立した同等提案だが、ext自体の独立実行ではない。Stage 2は注入済みStage 1 item 66件をすべて重複なくaccountingした（investigate-now 5件、continue-monitoring flow 34件、active repository 8件、duplicate-coverage 5件、outside-practical-AI 14件）。Xは利用不能だったが、それだけに依存する重要itemはない。その後、公開用scrapeでmention 25件とfirst-observation repository 1件が追加されtargeted accounting未実施。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。"
+          "en": "The first-party ext report still makes verify-before-load policy hooks concrete and reports 556 audited runs, but its code remains unreleased and its task and safety measurements remain publisher-run. Agent Control as Code remains an independent sibling proposal with bounded-state, model-checking, loopback, and retained-log evaluations, but it does not independently execute ext. Stage 2 accounted exactly once for all 66 injected Stage 1 items (5 investigate-now, 34 continue-monitoring flows, 8 active repositories, 5 duplicate-coverage items, and 14 outside-practical-AI items); X was unavailable but no material item depended solely on it. The current publication scrape succeeded across all collectors and broad queries, then retained 30 mentions and three first-observation repositories absent from the injected briefing; those items lack targeted accounting. The fixed GitHub sensor succeeded across all seven queries and retained 35 unverified signals. No substantive Radar, score, status, implementation, or Core Atlas change is published.",
+          "ja": "一次資料のext報告はverify-before-load policy hookを引き続き具体化し監査済み556 runを報告するが、codeは未公開のままでtask・safety測定は作者実施である。Agent Control as Codeはbounded-state、model checking、loopback、保持log評価を持つ独立した同等提案だが、ext自体の独立実行ではない。Stage 2は注入済みStage 1 item 66件をすべて重複なくaccountingした（investigate-now 5件、continue-monitoring flow 34件、active repository 8件、duplicate-coverage 5件、outside-practical-AI 14件）。Xは利用不能だったが、それだけに依存する重要itemはない。今回の公開用scrapeは全collector・広範queryで成功したが、注入済みbriefingにないmention 30件とfirst-observation repository 3件を保持し、これらはtargeted accounting未実施である。固定GitHub sensorは7 queryすべて成功し、未検証signal 35件を保持。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。"
         },
         "queries": [
           "ext agent harness UT InfraAI first-party design evaluation code release limitations",
-          "verified agent harness policy sibling implementation KedgeSpec Agent Control as Code L3M VERSE",
+          "verified agent harness policy sibling implementation KedgeSpec Agent Control as Code",
           "ext agent harness independent evaluation criticism reproduction"
         ]
       }
@@ -1425,7 +1425,8 @@
       "radar-daily-2026-11-30",
       "radar-daily-2026-12-01",
       "radar-daily-2026-12-02",
-      "radar-daily-2026-12-03"
+      "radar-daily-2026-12-03",
+      "radar-daily-2026-12-04"
     ],
     "sensors": [
       {
@@ -1438,11 +1439,7 @@
       },
       {
         "id": "github-public",
-        "state": "failed",
-        "reason": {
-          "en": "The fixed-query fetch failed after four of seven queries when the MCP Apps query hit GitHub public rate limiting; partial signals were discarded and no prior results are presented as current.",
-          "ja": "固定query fetchは7件中4件成功後、MCP Apps queryがGitHub公開rate limitに達して失敗。部分signalは破棄し、過去結果をcurrentとして提示しない。"
-        }
+        "state": "checked"
       },
       {
         "id": "preprint",
