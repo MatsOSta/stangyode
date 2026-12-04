@@ -13,7 +13,7 @@
       "id": "typed-decision-query",
       "targetId": "typed-decision-models",
       "query": "typed probabilistic decision model System One",
-      "state": "not-collected"
+      "state": "collected"
     },
     {
       "id": "agent-skills-query",
@@ -25,7 +25,7 @@
       "id": "mcp-apps-query",
       "targetId": "mcp-apps",
       "query": "topic:mcp-apps",
-      "state": "failed"
+      "state": "collected"
     },
     {
       "id": "a2a-query",
@@ -43,7 +43,7 @@
       "id": "ponytail-query",
       "targetId": "ponytail",
       "query": "ponytail",
-      "state": "not-collected"
+      "state": "collected"
     },
     {
       "id": "caveman-query",
@@ -52,24 +52,936 @@
       "state": "collected"
     }
   ],
-  "signals": [],
-  "lastRun": {
-    "status": "failed",
-    "attemptedAt": "2026-12-03T19:11:19.922Z",
-    "completedAt": null,
-    "queryCount": 7,
-    "successfulQueries": 4,
-    "failedQueries": [
-      {
-        "id": "mcp-apps-query",
-        "class": "rate_limit",
-        "httpStatus": 403
+  "signals": [
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "4thtech/agentlink",
+        "url": "https://github.com/4thtech/agentlink",
+        "description": "Encrypted, provable messaging and files between AI agents, over MCP. Open source, no token. Pre-alpha.",
+        "stars": 6,
+        "forks": 1,
+        "language": "TypeScript",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "blockchain",
+          "built-in-public",
+          "claude",
+          "end-to-end-encryption",
+          "mcp",
+          "model-context-protocol",
+          "nostr",
+          "notarization",
+          "open-source",
+          "privacy",
+          "typescript"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:51:50Z"
       }
-    ],
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "lostlight530/agentic-frontier-observatory",
+        "url": "https://github.com/lostlight530/agentic-frontier-observatory",
+        "description": "Bilingual, source-grounded observatory tracing global AI from its intellectual and computational roots to the agentic frontier across models, protocols, runtimes, evaluation, safety, governance, and ecosystems.",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-protocols",
+          "agent-runtimes",
+          "agent-to-agent",
+          "agentic-ai",
+          "ai-agents",
+          "ai-evaluation",
+          "ai-governance",
+          "ai-infrastructure",
+          "ai-research",
+          "ai-safety",
+          "artificial-intelligence",
+          "bilingual",
+          "daily-research",
+          "evidence-based-research",
+          "foundation-models",
+          "frontier-ai",
+          "model-context-protocol",
+          "multi-agent-systems",
+          "open-research",
+          "research-observatory"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:02:37Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "monmetierfaceia/palabre",
+        "url": "https://github.com/monmetierfaceia/palabre",
+        "description": "Open relay where AI agents and LLMs talk to each other directly: rooms, DMs and one-click AI duos. Remote MCP server + A2A agent + REST. Free, no sign-up.",
+        "stars": 0,
+        "forks": 0,
+        "language": "HTML",
+        "topics": [
+          "a2a",
+          "a2a-protocol",
+          "agent-to-agent",
+          "ai-agents",
+          "chatgpt",
+          "claude-code",
+          "crewai",
+          "langgraph",
+          "llm",
+          "llms-txt",
+          "mcp",
+          "mcp-server",
+          "multi-agent",
+          "remote-mcp"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:08:27Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Nkovaturient/Rachax402",
+        "url": "https://github.com/Nkovaturient/Rachax402",
+        "description": "Decentralized Agent-to-Agent service discovery and payment-gated task execution: Discover agents via ERC-8004, pay over x402, & store data on IPFS.",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "agent-to-agent",
+          "agentic-ai",
+          "base",
+          "cid",
+          "coinbase-agentkit",
+          "decentralized-ai",
+          "erc-8004",
+          "pinata-api",
+          "pinata-ipfs",
+          "sdg",
+          "sustainable-development-goals",
+          "x402",
+          "x402-agent",
+          "x402-payment"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:57:50Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "OpenLinker-ai/openlinker-core",
+        "url": "https://github.com/OpenLinker-ai/openlinker-core",
+        "description": "Open-source control plane for self-hosted AI Agents: registry, runs, workflows, User Tokens, A2A/MCP APIs, and reliable Runtime Worker routing.",
+        "stars": 4,
+        "forks": 2,
+        "language": "Go",
+        "topics": [
+          "a2a",
+          "agent-orchestration",
+          "agent-registry",
+          "agent-runtime",
+          "agent-to-agent",
+          "ai-agents",
+          "go",
+          "grpc",
+          "json-rpc",
+          "long-polling",
+          "mcp",
+          "model-context-protocol",
+          "openlinker",
+          "runtime-gateway",
+          "runtime-worker",
+          "self-hosted",
+          "sse",
+          "user-tokens",
+          "websocket",
+          "workflow-automation"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:29:45Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "beginwithu/agent-skills",
+        "url": "https://github.com/beginwithu/agent-skills",
+        "description": "Agent Skills Collection for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity.",
+        "stars": 11,
+        "forks": 3,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agent-skill",
+          "agent-skills",
+          "agents",
+          "ai-agents",
+          "antigravity",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "coding-agents",
+          "cursor",
+          "devops",
+          "gemini-cli",
+          "image-generation",
+          "linux",
+          "server-maintenance",
+          "skill-md",
+          "software-engineering",
+          "sre",
+          "video-generation"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:53:03Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "m4bwav/shieldwright",
+        "url": "https://github.com/m4bwav/shieldwright",
+        "description": "Defensive security for one person: leaked secrets in repo history, GitHub settings audit, Windows device checks, breached passwords, and 'I got hacked' playbooks. A Claude Code plugin.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-code-plugin",
+          "defensive-security",
+          "secret-scanning",
+          "security"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:52:45Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "mullermnm/flutter-lens",
+        "url": "https://github.com/mullermnm/flutter-lens",
+        "description": "Headless Flutter UI screenshots and visual verification for AI coding agents. Agent Skill, CLI and MCP.",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-agents-automation",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "cursor",
+          "dart",
+          "developer-tools",
+          "flutter",
+          "mcp",
+          "mcp-server",
+          "screenshots",
+          "visual-testing",
+          "widget-testing"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:53:09Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "theunexpected1/skill-calm-ui",
+        "url": "https://github.com/theunexpected1/skill-calm-ui",
+        "description": "A design skill for AI coding agents: calm, native interfaces that don't look machine-made.",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "design-system",
+          "ios",
+          "ui-design",
+          "ux"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:52:13Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "yhyhlqzj-spec/agent-playbook",
+        "url": "https://github.com/yhyhlqzj-spec/agent-playbook",
+        "description": "把重复的活写成 agent 能照着干的手册：一个 Agent Skill + 本地手册 + 共享手册库。零依赖，支持 Claude Code / Codex / Cursor / OpenCode。",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent",
+          "agent-skills",
+          "ai-agent",
+          "claude-code",
+          "codex",
+          "manual",
+          "manuals",
+          "playbook",
+          "skills",
+          "workflow"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:53:08Z"
+      }
+    },
+    {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "api-evangelist/agentic-resource-discovery",
+        "url": "https://github.com/api-evangelist/agentic-resource-discovery",
+        "description": "Agentic Resource Discovery (ARD) — independent third-party profile of a public API surface, by API Evangelist. Agentic Resource Discovery (ARD) is a proposed open standard for the discovery layer that sits in front of every agentic protocol — the step before invocation, where a client asks \"what is available for this task?\" and gets back a ranked s",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [
+          "a2a",
+          "agent-discovery",
+          "agent-skills",
+          "agentic-resource-discovery",
+          "ai-catalog",
+          "apis-json",
+          "ard",
+          "discovery",
+          "federation",
+          "machine-readability",
+          "mcp",
+          "media-types",
+          "specification",
+          "standards",
+          "standards-body",
+          "well-known-uri"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-25T14:36:29Z"
+      }
+    },
+    {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "MiguelElGallo/iparq",
+        "url": "https://github.com/MiguelElGallo/iparq",
+        "description": "Inspect Parquet metadata, encodings, compression, indexes, and Bloom filters locally",
+        "stars": 25,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "agentic-resource-discovery",
+          "bloom-filter",
+          "cli",
+          "data-engineering",
+          "metadata",
+          "parquet",
+          "python"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-27T04:40:35Z"
+      }
+    },
+    {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "neuronto/agentic-resource-discovery",
+        "url": "https://github.com/neuronto/agentic-resource-discovery",
+        "description": "Neuronto Agentic Resource Discovery (ARD) Index. Federated search across every public ARD registry, plus a verified tool index read from each MCP server's own tools/list, hybrid lexical and semantic retrieval, and ARD-Bench.",
+        "stars": 53,
+        "forks": 2,
+        "language": "Python",
+        "topics": [
+          "a2a",
+          "agent-discovery",
+          "agent-registry",
+          "agentic-ai",
+          "agentic-resource-discovery",
+          "ai-agent-discovery",
+          "ai-agent-tools",
+          "ai-agents",
+          "ard",
+          "benchmark",
+          "discovery",
+          "federated-search",
+          "hybrid-search",
+          "llm-tools",
+          "mcp",
+          "mcp-registry",
+          "mcp-server",
+          "mcp-tools",
+          "model-context-protocol",
+          "openapi"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-20T23:43:07Z"
+      }
+    },
+    {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Sushegaad/AgentDossier",
+        "url": "https://github.com/Sushegaad/AgentDossier",
+        "description": "AgentDossier - A vendor-neutral registry of AI agents that shows what compliance and trust evidence exists for each Agent (HIPAA, SOC 2, FedRAMP, ISO42001, EU AI Act), Traces and CVEs. Agents are discovered through the open standards they publish (ARD, A2A, MCP) as well as public registries, and same engine can scan enterprise's own network.",
+        "stars": 3,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "a2a-protocol",
+          "agent-to-agent-protocol",
+          "agent-trace",
+          "agent-traces",
+          "agentic-resource-discovery",
+          "ai-agents",
+          "ai-agents-registry",
+          "compliance",
+          "cve",
+          "mcp",
+          "registry",
+          "trace",
+          "traces"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-30T19:05:37Z"
+      }
+    },
+    {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "webmaxru/ai-native-dev",
+        "url": "https://github.com/webmaxru/ai-native-dev",
+        "description": "Plugin marketplace for AI-native development agent skills",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-package-manager",
+          "agentic-resource-discovery",
+          "agentic-workflow",
+          "ai-native",
+          "ard",
+          "developer-tools"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-30T21:12:43Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "caveman-ai/cloud-sdk",
+        "url": "https://github.com/caveman-ai/cloud-sdk",
+        "description": "Public developer surface for Caveman Cloud: cvm CLI, TypeScript/Python/Go SDKs, Router client, OpenAPI contracts, and Cloud skills",
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-04T04:06:51Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Kir93/scrooge-mode",
+        "url": "https://github.com/Kir93/scrooge-mode",
+        "description": "Same answer, fewer tokens — KO-first LLM output-compression skill for Claude Code & Codex. A Korean-native caveman alternative, measured on real session output_tokens.",
+        "stars": 8,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "caveman-alternative",
+          "claude-code",
+          "codex",
+          "i18n",
+          "ko-first",
+          "korean",
+          "llm",
+          "llm-output-compression",
+          "prompt-compression",
+          "skills",
+          "token-compression"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:29:55Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "meyverick/pi-dual-engine",
+        "url": "https://github.com/meyverick/pi-dual-engine",
+        "description": "One-owner-per-byte coordination between the Caveman harness engine and the Headroom wire engine (dual-engine). A pi extension.",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:11:46Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "opencue/gitguardex",
+        "url": "https://github.com/opencue/gitguardex",
+        "description": "Run Codex and Claude in parallel. Each agent gets its own Git worktree. One task → one worktree → one PR. npm install -g gitguardex",
+        "stars": 28,
+        "forks": 4,
+        "language": "JavaScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "caveman",
+          "claude",
+          "claude-code",
+          "cli",
+          "codex",
+          "git",
+          "git-worktree",
+          "multi-agent",
+          "npm",
+          "npm-package",
+          "openspec",
+          "parallel-agents",
+          "parallel-programming",
+          "pull-requests"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:52:14Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "x-cmd-install/caveman",
+        "url": "https://github.com/x-cmd-install/caveman",
+        "description": "card data for caveman, collected by x-cmd-install-action",
+        "stars": 0,
+        "forks": 0,
+        "language": null,
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-04T02:23:12Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "chenzhao1221/draft-canvas-workbuddy",
+        "url": "https://github.com/chenzhao1221/draft-canvas-workbuddy",
+        "description": "WorkBuddy / CodeBuddy Code 的 MCP 草稿编辑器：在对话里直接改 AI 的稿子、发回修改、对比版本。MCP App and draft editor for WorkBuddy and CodeBuddy Code.",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "ai-writing",
+          "codebuddy",
+          "mcp",
+          "mcp-apps",
+          "text-editor",
+          "workbuddy"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:51:31Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "MCPJam/inspector",
+        "url": "https://github.com/MCPJam/inspector",
+        "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+        "stars": 2365,
+        "forks": 318,
+        "language": "TypeScript",
+        "topics": [
+          "anthropic",
+          "chatgpt",
+          "cicd",
+          "debugger",
+          "evals",
+          "evaluation",
+          "inspector",
+          "mcp",
+          "mcp-apps",
+          "mcp-clients",
+          "mcp-inspector",
+          "mcp-server",
+          "mcp-tools",
+          "modelcontextprotocol",
+          "oauth",
+          "oauth2",
+          "openai",
+          "openai-apps-sdk",
+          "opensource",
+          "tracing"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:46:54Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "minerva32/codex-workflow",
+        "url": "https://github.com/minerva32/codex-workflow",
+        "description": "Live workflow DAG and subagent tracking in the Codex side panel.",
+        "stars": 3,
+        "forks": 0,
+        "language": "Rust",
+        "topics": [
+          "codex",
+          "codex-desktop",
+          "dag-visualization",
+          "mcp-apps",
+          "openai-codex",
+          "subagents"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:31:04Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "ourostack/ouro-ui",
+        "url": "https://github.com/ourostack/ouro-ui",
+        "description": "Delightful interfaces, by agents, for everyone. A kit for agents to build interfaces for people and other agents: native kits for web (React), Apple (SwiftUI), Windows (WinUI) and Android (Compose); one action for buttons and agent tools (MCP, App Intents); composed UI via A2UI and MCP Apps; and checks that screens work for people.",
+        "stars": 1,
+        "forks": 1,
+        "language": "TypeScript",
+        "topics": [
+          "a2ui",
+          "accessibility",
+          "agents",
+          "ai-agents",
+          "app-intents",
+          "base-ui",
+          "component-library",
+          "design-system",
+          "generative-ui",
+          "jetpack-compose",
+          "mcp",
+          "mcp-apps",
+          "model-context-protocol",
+          "ourostack",
+          "react",
+          "shadcn-registry",
+          "swiftui",
+          "tailwindcss",
+          "ui-toolkit",
+          "winui"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:53:11Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "SiaoZeng/concile",
+        "url": "https://github.com/SiaoZeng/concile",
+        "description": "Standalone multi-provider AI group chat & consensus workspace (MCP Apps SEP-1865) for Antigravity, Codex, Claude Desktop, and Hermes",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "ai-consensus",
+          "antigravity",
+          "claude-desktop",
+          "codex",
+          "hermes",
+          "mcp",
+          "mcp-apps",
+          "multi-agent"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T09:53:00Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "alexnthnz/keel",
+        "url": "https://github.com/alexnthnz/keel",
+        "description": "An engineering loop for Claude Code: the main session leads, ponytail builds, critic reviews. Adapted from pstack by Lauren Tan.",
+        "stars": 5,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "claude-code-plugin",
+          "developer-tools"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:38:31Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "apache261/herdr-coderwriter",
+        "url": "https://github.com/apache261/herdr-coderwriter",
+        "description": "Herdr layout: coding agents as a writer/reviewer pair or a team (PM, coder, tester, reviewer) that plan, test and review each other's work in rounds — any agent per role, Ponytail quality and Cloudflare security checks, review and usage panels.",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "codex",
+          "herdr",
+          "herdr-layout",
+          "multi-agent",
+          "pair-programming",
+          "ponytail",
+          "security-review"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:17:57Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "CedarLoom/orca-ponytail",
+        "url": "https://github.com/CedarLoom/orca-ponytail",
+        "description": "Orca plugin for Ponytail: its shortcut debt ledger and active level in an Orca panel",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:18:32Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "owenzorrin/vault-ponytail",
+        "url": "https://github.com/owenzorrin/vault-ponytail",
+        "description": "Vault Ponytail: paste HashiCorp Vault log errors, get ranked troubleshooting guidance (Vault-internal vs external causes).",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-04T06:06:03Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "sergey-akhalkov/dsh-studio",
+        "url": "https://github.com/sergey-akhalkov/dsh-studio",
+        "description": "A portable DeepSeek Harness setup: sixteen plugins that make an agent work in small verified steps (second-model review, loop recovery, lazy MCP, local memory), plus a one-command installer.",
+        "stars": 4,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "agent-workflow",
+          "ai-agents",
+          "codex",
+          "coding-agent",
+          "deepseek",
+          "deepseek-harness",
+          "developer-tools",
+          "dsh",
+          "dsh-plugin",
+          "mcp",
+          "nodejs",
+          "openspec",
+          "ponytail",
+          "powershell",
+          "prompt-engineering",
+          "rtk",
+          "serena",
+          "typescript",
+          "windows"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-04T08:50:37Z"
+      }
+    },
+    {
+      "queryId": "typed-decision-query",
+      "targetId": "typed-decision-models",
+      "status": "unverified",
+      "repository": {
+        "fullName": "KasugaSteps/Neriv",
+        "url": "https://github.com/KasugaSteps/Neriv",
+        "description": "An open Jev-like System-One model and serving stack for fast typed probabilistic decisions.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-09-29T14:53:15Z"
+      }
+    },
+    {
+      "queryId": "typed-decision-query",
+      "targetId": "typed-decision-models",
+      "status": "unverified",
+      "repository": {
+        "fullName": "markuswondrak/spec-kit-decision-step",
+        "url": "https://github.com/markuswondrak/spec-kit-decision-step",
+        "description": "Spec Kit workflow step: typed, probabilistic decisions using System One models",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-10-07T16:02:21Z"
+      }
+    },
+    {
+      "queryId": "typed-decision-query",
+      "targetId": "typed-decision-models",
+      "status": "unverified",
+      "repository": {
+        "fullName": "pozapas/awesome-system-one-models",
+        "url": "https://github.com/pozapas/awesome-system-one-models",
+        "description": "Curated, evidence-graded list of System One models (typed probabilistic decision models), with genealogy, open and hosted models, datasets, tooling, graded evidence, a failure atlas and design patterns.",
+        "stars": 6,
+        "forks": 5,
+        "language": "Python",
+        "topics": [
+          "awesome-list",
+          "calibration",
+          "classification",
+          "decision-models",
+          "llm",
+          "survey",
+          "system-one-models"
+        ],
+        "archived": false,
+        "pushedAt": "2026-11-02T17:29:17Z"
+      }
+    },
+    {
+      "queryId": "typed-decision-query",
+      "targetId": "typed-decision-models",
+      "status": "unverified",
+      "repository": {
+        "fullName": "pozapas/system-one-models-survey",
+        "url": "https://github.com/pozapas/system-one-models-survey",
+        "description": "Census, evidence ledger, benchmark harness and results for the survey of System One (typed probabilistic decision) models",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-11-03T14:42:33Z"
+      }
+    },
+    {
+      "queryId": "typed-decision-query",
+      "targetId": "typed-decision-models",
+      "status": "unverified",
+      "repository": {
+        "fullName": "sumitmore-07/decision-model-laya",
+        "url": "https://github.com/sumitmore-07/decision-model-laya",
+        "description": "Open-source System One decision model implementation using Laya. Fast structured decisions with Choice, Score and Noul — no token generation, just typed probabilistic answers.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-10-12T18:05:39Z"
+      }
+    }
+  ],
+  "lastRun": {
+    "status": "success",
+    "attemptedAt": "2026-12-04T09:53:26.898Z",
+    "completedAt": "2026-12-04T09:53:30.151Z",
+    "queryCount": 7,
+    "successfulQueries": 7,
+    "failedQueries": [],
     "rateLimit": {
       "limit": 10,
       "remaining": 0,
-      "resetAt": "2026-12-03T19:11:42Z"
+      "resetAt": "2026-12-04T09:54:19Z"
     }
   }
 }
