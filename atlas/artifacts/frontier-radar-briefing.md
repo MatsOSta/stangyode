@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-04T09:53:30.151Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-05T07:02:27.866Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 18; last failure validation at 2026-12-04T09:53:30.151Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 18; last failure validation at 2026-12-04T09:53:30.151Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 19; last failure rate_limit at 2026-12-05T07:02:27.866Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 19; last failure rate_limit at 2026-12-05T07:02:27.866Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query GitHub fetch hit public rate limiting before completing any of seven queries; current signals were cleared and no prior results are presented as current. / 固定GitHub query fetchは7件を1件も完了する前に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -140,6 +140,9 @@ As of / 基準時刻: 2026-12-04T09:53:30.151Z; cadence / 頻度: daily; data / 
 - [MAST: Multi-Agent Systems Failure Taxonomy](https://github.com/multi-agent-systems-failure-taxonomy/MAST): relevant; checked 2026-12-01; source mast-failure-taxonomy-repo
 - [Agent Harnesses Need Their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf): relevant; checked 2026-12-04; source ext-harness-first-party
 - [Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493v1): relevant; checked 2026-12-04; source agent-control-as-code-paper
+- [Codex as a platform: the open agent harness](https://developers.openai.com/blog/codex-as-a-platform): relevant; checked 2026-12-05; source openai-harness
+- [Harness Engineering Demo](https://github.com/coleam00/harness-engineering-demo): relevant; checked 2026-12-05; source harness-engineering-demo-repo
+- [Looprig Harness](https://github.com/looprig/harness): relevant; checked 2026-12-05; source looprig-harness-repo
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -400,11 +403,22 @@ Evidence: ext-harness-first-party, agent-control-as-code-paper
 - `verified agent harness policy sibling implementation KedgeSpec Agent Control as Code`
 - `ext agent harness independent evaluation criticism reproduction`
 
+### Minimal tested harness first-party and sibling health challenge / 最小・test済みharnessの一次情報・同等実装による健全性検証
+OpenAI's first-party harness description confirms that context, tool execution, approvals, sandbox policy, failure handling, and continuation are harness responsibilities. Cole Medin's public demo and Looprig independently implement deterministic checks and mechanical boundaries, but neither provides controlled outcome evidence that minimal harnesses improve reliability or productivity. Stage 2 accounted exactly once for all 51 injected Stage 1 items (13 investigate-now, 15 continue-monitoring, 8 active repositories, 3 duplicate-coverage, 10 outside-practical-AI, and 2 inaccessible). The publication scrape was partial, retained 43 mention IDs absent from the injected briefing, and the fixed GitHub sensor failed before completing a query; no prior signals are current. No substantive Radar, score, status, implementation, or Core Atlas change is published. / OpenAIの一次harness説明はcontext、tool実行、approval、sandbox policy、failure handling、継続をharness責務として確認する。Cole Medinの公開demoとLooprigは決定論的checkと機械的境界を独立実装するが、最小harnessが信頼性や生産性を改善するという対照成果証拠はどちらも提示しない。Stage 2は注入済みStage 1 item 51件をすべて重複なくaccountingした（investigate-now 13件、continue-monitoring 15件、active repository 8件、duplicate-coverage 3件、outside-practical-AI 10件、inaccessible 2件）。公開用scrapeはpartialで、注入済みbriefingにないmention ID 43件を保持し、固定GitHub sensorはquery完了前に失敗したため過去signalをcurrentとして扱わない。実質的Radar、score、status、implementation、Core Atlas変更は公開しない。
+
+Targets: agent-harness-engineering
+
+Evidence: openai-harness, harness-engineering-demo-repo, looprig-harness-repo
+
+- `OpenAI Codex harness first-party responsibilities tests approvals sandbox failure handling`
+- `minimal tested agent harness sibling implementation deterministic boundaries hooks`
+- `harness engineering reliability productivity independent benchmark criticism`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1266,14 +1280,14 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
-- agent-skills: topic:agent-skills (collected)
-- mcp-apps: topic:mcp-apps (collected)
-- a2a: topic:agent-to-agent (collected)
-- agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (collected)
-- caveman: caveman (collected)
+- typed-decision-models: typed probabilistic decision model System One (not-collected)
+- agent-skills: topic:agent-skills (not-collected)
+- mcp-apps: topic:mcp-apps (not-collected)
+- a2a: topic:agent-to-agent (failed)
+- agentic-resource-discovery-ard: topic:agentic-resource-discovery (not-collected)
+- ponytail: ponytail (not-collected)
+- caveman: caveman (not-collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
