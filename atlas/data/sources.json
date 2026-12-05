@@ -2294,5 +2294,21 @@
       "en": "Independent sibling proposal from OpenKedge Research for declarative cross-plane controls, with bounded-state, model-checking, loopback, and retained-log evaluations. It is adjacent governance evidence, not an independent execution of ext.",
       "ja": "OpenKedge Researchによる宣言的cross-plane controlの独立した同等提案。bounded-state、model checking、loopback、保持log評価を含むが、extの独立実行ではない。"
     }
+  },
+  "harness-engineering-demo-repo": {
+    "title": "Harness Engineering Demo",
+    "url": "https://github.com/coleam00/harness-engineering-demo",
+    "note": {
+      "en": "Public Plan-Implement-Validate harness demo with deterministic completion checks and tool guards. It demonstrates a concrete pattern, not independently measured reliability or productivity gains.",
+      "ja": "決定論的な完了checkとtool guardを備えた公開Plan-Implement-Validate harness demo。具体的patternは示すが、信頼性や生産性向上の独立測定ではない。"
+    }
+  },
+  "looprig-harness-repo": {
+    "title": "Looprig Harness",
+    "url": "https://github.com/looprig/harness",
+    "note": {
+      "en": "Independent sibling harness with typed tool requests, fail-closed gates, durable journals, immutable hook registration, and explicit test and static-analysis gates; outcome benchmarks remain absent.",
+      "ja": "typed tool request、fail-closed gate、durable journal、immutable hook登録、明示的test・static analysis gateを持つ独立した同等harness。成果benchmarkは未提示。"
+    }
   }
 }
