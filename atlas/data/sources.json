@@ -2310,5 +2310,37 @@
       "en": "Independent sibling harness with typed tool requests, fail-closed gates, durable journals, immutable hook registration, and explicit test and static-analysis gates; outcome benchmarks remain absent.",
       "ja": "typed tool request、fail-closed gate、durable journal、immutable hook登録、明示的test・static analysis gateを持つ独立した同等harness。成果benchmarkは未提示。"
     }
+  },
+  "aviator-intent-evidence-review": {
+    "title": "How we review 4x more AI code without reading every line",
+    "url": "https://www.aviator.co/blog/how-we-review-4x-more-ai-code-without-reading-every-line/",
+    "note": {
+      "en": "First-party Aviator case study for intent, acceptance criteria, invariants, decisions, and evidence-led review. It reports higher PR throughput, lower merge time, and fewer reverts for one nine-engineer team, but provides no controlled or independently validated causal comparison.",
+      "ja": "意図、受入基準、invariant、判断、evidence中心reviewのAviator一次case study。9人team 1件でPR throughput増加、merge時間短縮、revert減少を報告するが、対照付きまたは独立検証済みの因果比較はない。"
+    }
+  },
+  "braidkit-intent-record": {
+    "title": "Braid intent and decision records",
+    "url": "https://braidkit.io/",
+    "note": {
+      "en": "Independent sibling implementation that records goals, decisions, rejected alternatives, checks, authorship, and code locations beside pull requests. It is explicitly an early release and uses a third-party model on its server to reconstruct intent.",
+      "ja": "goal、判断、却下案、check、作者、code位置をpull request横へ記録する独立同等実装。明示的にearly releaseであり、server上の第三者modelでintentを再構成する。"
+    }
+  },
+  "graft-intent-review-repo": {
+    "title": "Graft intent review and policy layer",
+    "url": "https://github.com/mmornati/graft",
+    "note": {
+      "en": "Independent open implementation of intent cards, diff-grounded claim verification, deterministic risk floors, provenance, and policy checks. It defaults to neutral report mode; public production-pilot outcome evidence remains absent.",
+      "ja": "intent card、diff基準claim検証、決定論的risk floor、provenance、policy checkの独立公開実装。既定はneutral report modeで、公開production pilot成果証拠は未提示。"
+    }
+  },
+  "coderabbit-review-feedback-study": {
+    "title": "Is Agentic Code Review Helpful? Mining Developers’ Feedback to CodeRabbit Reviews in the Wild",
+    "url": "https://arxiv.org/html/2607.03316v2",
+    "note": {
+      "en": "Independent empirical study of 31,073 review-feedback pairs across 10,191 pull requests. It reports 56.3% of agent comments rejected, often for false positives, redundancy, scope, or intent misalignment; it evaluates review comments, not Aviator’s workflow directly.",
+      "ja": "10,191件のpull requestにおけるreview-feedback pair 31,073件の独立実証研究。agent commentの56.3%がfalse positive、重複、scope、intent不整合などで却下されたと報告するが、Aviator workflow自体の評価ではない。"
+    }
   }
 }

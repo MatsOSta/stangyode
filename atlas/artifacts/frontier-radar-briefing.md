@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-05T07:02:27.866Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-06T07:03:19.552Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 19; last failure rate_limit at 2026-12-05T07:02:27.866Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 19; last failure rate_limit at 2026-12-05T07:02:27.866Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 20; last failure validation at 2026-12-06T07:03:19.552Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 20; last failure validation at 2026-12-06T07:03:19.552Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query GitHub fetch hit public rate limiting before completing any of seven queries; current signals were cleared and no prior results are presented as current. / 固定GitHub query fetchは7件を1件も完了する前に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。
+- github-public: CHECKED
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -143,6 +143,10 @@ As of / 基準時刻: 2026-12-05T07:02:27.866Z; cadence / 頻度: daily; data / 
 - [Codex as a platform: the open agent harness](https://developers.openai.com/blog/codex-as-a-platform): relevant; checked 2026-12-05; source openai-harness
 - [Harness Engineering Demo](https://github.com/coleam00/harness-engineering-demo): relevant; checked 2026-12-05; source harness-engineering-demo-repo
 - [Looprig Harness](https://github.com/looprig/harness): relevant; checked 2026-12-05; source looprig-harness-repo
+- [How we review 4x more AI code without reading every line](https://www.aviator.co/blog/how-we-review-4x-more-ai-code-without-reading-every-line/): relevant; checked 2026-12-06; source aviator-intent-evidence-review
+- [Braid intent and decision records](https://braidkit.io/): relevant; checked 2026-12-06; source braidkit-intent-record
+- [Graft intent review and policy layer](https://github.com/mmornati/graft): relevant; checked 2026-12-06; source graft-intent-review-repo
+- [Is Agentic Code Review Helpful? Mining Developers’ Feedback to CodeRabbit Reviews in the Wild](https://arxiv.org/html/2607.03316v2): relevant; checked 2026-12-06; source coderabbit-review-feedback-study
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -414,11 +418,22 @@ Evidence: openai-harness, harness-engineering-demo-repo, looprig-harness-repo
 - `minimal tested agent harness sibling implementation deterministic boundaries hooks`
 - `harness engineering reliability productivity independent benchmark criticism`
 
+### Intent-and-evidence review first-party, sibling, and counterevidence challenge / 意図・evidence reviewの一次情報・同等実装・反証検証
+Aviator makes intent, criteria, invariants, decisions, deterministic checks, and attached evidence concrete and reports a large internal throughput gain, but the claim is an uncontrolled vendor case study. Braid and Graft independently implement intent or policy records, while a large CodeRabbit feedback study shows that agent review comments are often rejected and that intent alignment remains difficult. The pattern supports a bounded shadow-mode pilot, not autonomous approval or a new category. Stage 2 accounted exactly once for all 45 material objects named in its Stage 1 accounting (17 investigate-now, 14 continue-monitoring, 5 duplicate-coverage, 8 outside-practical-AI, and 1 inaccessible). The publication scrape succeeded across all three feeds and three broad GitHub queries, retaining 70 current fetch mentions, 1,170 historical mentions, 75 rolling-72-hour mentions, 199 repository records, and 19 active repositories. It contains 49 mention IDs absent from the injected briefing, so pipeline health remains partial. The fixed GitHub sensor succeeded across all seven queries and retained 35 unverified signals. No named entity, durable category, implementation record, score, status, or Core Atlas record changes. / Aviatorはintent、criteria、invariant、判断、決定論的check、付随evidenceを具体化し大幅な社内throughput向上を報告するが、主張は対照なしのvendor case studyである。BraidとGraftはintentまたはpolicy recordを独立実装し、大規模なCodeRabbit feedback研究はagent review commentが頻繁に却下されintent整合が依然難しいことを示す。このpatternは限定shadow-mode pilotを支持するが、自動approvalや新categoryは支持しない。Stage 2はStage 1 accountingで名前を挙げた重要object 45件をすべて重複なくaccountingした（investigate-now 17件、continue-monitoring 14件、duplicate-coverage 5件、outside-practical-AI 8件、inaccessible 1件）。公開用scrapeは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、historical mention 1,170件、rolling 72時間mention 75件、repository record 199件、active repository 19件を保持した。注入済みbriefingにないmention ID 49件を含むため、pipeline healthはpartialを維持する。固定GitHub sensorは7 queryすべて成功し、未検証signal 35件を保持。名前付きentity、持続category、implementation記録、score、status、Core Atlas記録は変更しない。
+
+Targets: replayable-evaluator-owned-acceptance-artifacts, continuous-behavioral-verification
+
+Evidence: aviator-intent-evidence-review, braidkit-intent-record, graft-intent-review-repo, coderabbit-review-feedback-study
+
+- `Aviator intent evidence code review first-party metrics methodology limitations`
+- `intent decision evidence pull request review sibling implementation Braid Graft`
+- `agentic code review false positives intent alignment independent study`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1280,14 +1295,14 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (not-collected)
-- agent-skills: topic:agent-skills (not-collected)
-- mcp-apps: topic:mcp-apps (not-collected)
-- a2a: topic:agent-to-agent (failed)
-- agentic-resource-discovery-ard: topic:agentic-resource-discovery (not-collected)
-- ponytail: ponytail (not-collected)
-- caveman: caveman (not-collected)
+- typed-decision-models: typed probabilistic decision model System One (collected)
+- agent-skills: topic:agent-skills (collected)
+- mcp-apps: topic:mcp-apps (collected)
+- a2a: topic:agent-to-agent (collected)
+- agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
+- ponytail: ponytail (collected)
+- caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 0
+Collected signals / 収集済みシグナル: 35
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
