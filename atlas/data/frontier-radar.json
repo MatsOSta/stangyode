@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-05T07:02:27.866Z",
+    "asOf": "2026-12-06T07:03:19.552Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-05T07:02:27.866Z",
+        "lastAttemptAt": "2026-12-06T07:03:19.552Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 19,
+        "failureStreak": 20,
         "lastFailure": {
-          "at": "2026-12-05T07:02:27.866Z",
-          "class": "rate_limit",
+          "at": "2026-12-06T07:03:19.552Z",
+          "class": "validation",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-05T07:02:27.866Z",
+        "lastAttemptAt": "2026-12-06T07:03:19.552Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 19,
+        "failureStreak": 20,
         "lastFailure": {
-          "at": "2026-12-05T07:02:27.866Z",
-          "class": "rate_limit",
+          "at": "2026-12-06T07:03:19.552Z",
+          "class": "validation",
           "resolved": false
         }
       }
@@ -653,6 +653,26 @@
       {
         "sourceId": "looprig-harness-repo",
         "checkedAt": "2026-12-05",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "aviator-intent-evidence-review",
+        "checkedAt": "2026-12-06",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "braidkit-intent-record",
+        "checkedAt": "2026-12-06",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "graft-intent-review-repo",
+        "checkedAt": "2026-12-06",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "coderabbit-review-feedback-study",
+        "checkedAt": "2026-12-06",
         "outcome": "relevant"
       }
     ],
@@ -1348,6 +1368,33 @@
           "minimal tested agent harness sibling implementation deterministic boundaries hooks",
           "harness engineering reliability productivity independent benchmark criticism"
         ]
+      },
+      {
+        "id": "intent-evidence-review-health-challenge-2026-12-06",
+        "label": {
+          "en": "Intent-and-evidence review first-party, sibling, and counterevidence challenge",
+          "ja": "意図・evidence reviewの一次情報・同等実装・反証検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "replayable-evaluator-owned-acceptance-artifacts",
+          "continuous-behavioral-verification"
+        ],
+        "sourceIds": [
+          "aviator-intent-evidence-review",
+          "braidkit-intent-record",
+          "graft-intent-review-repo",
+          "coderabbit-review-feedback-study"
+        ],
+        "resultSummary": {
+          "en": "Aviator makes intent, criteria, invariants, decisions, deterministic checks, and attached evidence concrete and reports a large internal throughput gain, but the claim is an uncontrolled vendor case study. Braid and Graft independently implement intent or policy records, while a large CodeRabbit feedback study shows that agent review comments are often rejected and that intent alignment remains difficult. The pattern supports a bounded shadow-mode pilot, not autonomous approval or a new category. Stage 2 accounted exactly once for all 45 material objects named in its Stage 1 accounting (17 investigate-now, 14 continue-monitoring, 5 duplicate-coverage, 8 outside-practical-AI, and 1 inaccessible). The publication scrape succeeded across all three feeds and three broad GitHub queries, retaining 70 current fetch mentions, 1,170 historical mentions, 75 rolling-72-hour mentions, 199 repository records, and 19 active repositories. It contains 49 mention IDs absent from the injected briefing, so pipeline health remains partial. The fixed GitHub sensor succeeded across all seven queries and retained 35 unverified signals. No named entity, durable category, implementation record, score, status, or Core Atlas record changes.",
+          "ja": "Aviatorはintent、criteria、invariant、判断、決定論的check、付随evidenceを具体化し大幅な社内throughput向上を報告するが、主張は対照なしのvendor case studyである。BraidとGraftはintentまたはpolicy recordを独立実装し、大規模なCodeRabbit feedback研究はagent review commentが頻繁に却下されintent整合が依然難しいことを示す。このpatternは限定shadow-mode pilotを支持するが、自動approvalや新categoryは支持しない。Stage 2はStage 1 accountingで名前を挙げた重要object 45件をすべて重複なくaccountingした（investigate-now 17件、continue-monitoring 14件、duplicate-coverage 5件、outside-practical-AI 8件、inaccessible 1件）。公開用scrapeは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、historical mention 1,170件、rolling 72時間mention 75件、repository record 199件、active repository 19件を保持した。注入済みbriefingにないmention ID 49件を含むため、pipeline healthはpartialを維持する。固定GitHub sensorは7 queryすべて成功し、未検証signal 35件を保持。名前付きentity、持続category、implementation記録、score、status、Core Atlas記録は変更しない。"
+        },
+        "queries": [
+          "Aviator intent evidence code review first-party metrics methodology limitations",
+          "intent decision evidence pull request review sibling implementation Braid Graft",
+          "agentic code review false positives intent alignment independent study"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1467,7 +1514,8 @@
       "radar-daily-2026-12-02",
       "radar-daily-2026-12-03",
       "radar-daily-2026-12-04",
-      "radar-daily-2026-12-05"
+      "radar-daily-2026-12-05",
+      "radar-daily-2026-12-06"
     ],
     "sensors": [
       {
@@ -1480,11 +1528,7 @@
       },
       {
         "id": "github-public",
-        "state": "failed",
-        "reason": {
-          "en": "The fixed-query GitHub fetch hit public rate limiting before completing any of seven queries; current signals were cleared and no prior results are presented as current.",
-          "ja": "固定GitHub query fetchは7件を1件も完了する前に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。"
-        }
+        "state": "checked"
       },
       {
         "id": "preprint",
