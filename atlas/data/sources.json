@@ -2342,5 +2342,29 @@
       "en": "Independent empirical study of 31,073 review-feedback pairs across 10,191 pull requests. It reports 56.3% of agent comments rejected, often for false positives, redundancy, scope, or intent misalignment; it evaluates review comments, not Aviator’s workflow directly.",
       "ja": "10,191件のpull requestにおけるreview-feedback pair 31,073件の独立実証研究。agent commentの56.3%がfalse positive、重複、scope、intent不整合などで却下されたと報告するが、Aviator workflow自体の評価ではない。"
     }
+  },
+  "freehand-project": {
+    "title": "Microsoft FreeHand repository and evaluation",
+    "url": "https://github.com/microsoft/FreeHand",
+    "note": {
+      "en": "First-party Freehand project and evaluation report. It describes the shell, editable memory, and budget meter and reports higher score and lower cost across 11 frontier-model settings, while also showing the result reverses for lower-tier models. The measurements are author-run and the public harness has no built-in sandbox or approval prompt.",
+      "ja": "shell、編集可能memory、budget meterを示すFreehandの一次project・評価報告。frontier modelの11設定でscore向上・cost低下を報告する一方、lower-tier modelでは結果が逆転する。測定は作者実施で、公開harnessには組込みsandboxやapproval promptがない。"
+    }
+  },
+  "transharness-paper": {
+    "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+    "url": "https://arxiv.org/html/2611.33757v2",
+    "note": {
+      "en": "Independent sibling harness method that learns evidence-triggered interventions from success/failure contrasts and freezes them before cross-distribution evaluation. It reports strong benchmark scores, but paired gain intervals include zero in reported analyses and no independent reproduction was found.",
+      "ja": "success/failure対比からevidence-triggered interventionを学習し、cross-distribution評価前に固定する独立同等harness手法。強いbenchmark scoreを報告するが、報告分析のpaired gain区間はゼロを含み、独立再現は確認できない。"
+    }
+  },
+  "agentic-harness-engineering-paper": {
+    "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+    "url": "https://arxiv.org/abs/2604.25850v4",
+    "note": {
+      "en": "Independent sibling proposal that starts from a minimal shell harness, adds evidence-driven component edits, records predicted fixes and regressions, and reverts rejected changes. Its reported gains are publisher-run and do not independently reproduce Freehand or TransHarness.",
+      "ja": "最小shell harnessから始め、evidence-drivenなcomponent edit、予測fix・regression記録、却下変更のrevertを行う独立同等提案。報告gainは作者実施で、FreehandやTransHarnessの独立再現ではない。"
+    }
   }
 }
