@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-06T07:03:19.552Z",
+    "asOf": "2026-12-07T07:08:32.000Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-06T07:03:19.552Z",
+        "lastAttemptAt": "2026-12-07T07:08:32.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 20,
+        "failureStreak": 21,
         "lastFailure": {
-          "at": "2026-12-06T07:03:19.552Z",
-          "class": "validation",
+          "at": "2026-12-07T07:08:32.000Z",
+          "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-06T07:03:19.552Z",
+        "lastAttemptAt": "2026-12-07T07:08:32.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 20,
+        "failureStreak": 21,
         "lastFailure": {
-          "at": "2026-12-06T07:03:19.552Z",
-          "class": "validation",
+          "at": "2026-12-07T07:08:32.000Z",
+          "class": "rate_limit",
           "resolved": false
         }
       }
@@ -673,6 +673,21 @@
       {
         "sourceId": "coderabbit-review-feedback-study",
         "checkedAt": "2026-12-06",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "freehand-project",
+        "checkedAt": "2026-12-07",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "transharness-paper",
+        "checkedAt": "2026-12-07",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "agentic-harness-engineering-paper",
+        "checkedAt": "2026-12-07",
         "outcome": "relevant"
       }
     ],
@@ -1395,6 +1410,31 @@
           "intent decision evidence pull request review sibling implementation Braid Graft",
           "agentic code review false positives intent alignment independent study"
         ]
+      },
+      {
+        "id": "harness-policy-health-challenge-2026-12-07",
+        "label": {
+          "en": "Minimal and evidence-triggered harness policy challenge",
+          "ja": "最小・evidence-triggered harness policyの検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "agent-harness-engineering"
+        ],
+        "sourceIds": [
+          "freehand-project",
+          "transharness-paper",
+          "agentic-harness-engineering-paper"
+        ],
+        "resultSummary": {
+          "en": "Freehand's first-party evaluation supports a minimal shell, editable memory, and meter for the tested frontier models, but the result reverses for lower-tier models, remains author-run, and does not supply sandbox or approval boundaries. TransHarness and Agentic Harness Engineering independently implement selective or evidence-driven interventions, yet their gains are also publisher-run and do not independently reproduce Freehand; reported TransHarness paired intervals include zero. The durable decision is to compare minimal, fixed, and evidence-triggered harness policies on one local task family, not to declare a universal winner or spawn a new category. Stage 2 accounted exactly once for all 55 injected Stage 1 items (15 investigate-now, 18 continue-monitoring, 3 duplicate-coverage, 19 outside-practical-AI, and 0 inaccessible). The publication scrape succeeded across all three feeds and three broad GitHub queries, retaining 70 current fetch mentions, 1,194 historical mentions, 124 rolling-72-hour mentions, 203 repository records, and 19 active repositories. It contains 57 mention IDs absent from the injected briefing, so pipeline health remains partial. The fixed GitHub sensor failed on public rate limiting after six of seven queries, cleared current signals, and presents no prior results as current. No named entity, durable category, implementation record, score, status, or Core Atlas record changes.",
+          "ja": "Freehandの一次評価は、検証されたfrontier modelに対する最小shell、編集可能memory、meterを支持するが、lower-tier modelでは結果が逆転し、測定は作者実施で、sandbox・approval境界も提供しない。TransHarnessとAgentic Harness Engineeringはselectiveまたはevidence-driven interventionを独立実装するが、gainはいずれも作者実施でFreehandの独立再現ではなく、報告されたTransHarnessのpaired intervalはゼロを含む。持続的な判断は、1つのlocal task familyで最小・固定・evidence-triggered harness policyを比較することであり、普遍的勝者の宣言や新categoryの作成ではない。Stage 2は注入済みStage 1 item 55件をすべて重複なくaccountingした（investigate-now 15件、continue-monitoring 18件、duplicate-coverage 3件、outside-practical-AI 19件、inaccessible 0件）。公開用scrapeは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、historical mention 1,194件、rolling 72時間mention 124件、repository record 203件、active repository 19件を保持した。注入済みbriefingにないmention ID 57件を含むため、pipeline healthはpartialを維持する。固定GitHub sensorは7 query中6件成功後に公開rate limitで失敗し、現在のsignalを消去して過去結果をcurrentとして提示しない。名前付きentity、持続category、implementation記録、score、status、Core Atlas記録は変更しない。"
+        },
+        "queries": [
+          "Freehand agent harness official Microsoft research minimal harness evaluation limitations 2026",
+          "minimal agent harness sibling implementation fixed learned interventions evidence-triggered harness coding agents 2026",
+          "TransHarness official paper transferable harness evolution paired confidence intervals criticism 2026"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1515,7 +1555,8 @@
       "radar-daily-2026-12-03",
       "radar-daily-2026-12-04",
       "radar-daily-2026-12-05",
-      "radar-daily-2026-12-06"
+      "radar-daily-2026-12-06",
+      "radar-daily-2026-12-07"
     ],
     "sensors": [
       {
@@ -1528,7 +1569,11 @@
       },
       {
         "id": "github-public",
-        "state": "checked"
+        "state": "failed",
+        "reason": {
+          "en": "The fixed-query GitHub fetch hit public rate limiting after completing six of seven queries; current signals were cleared and no prior results are presented as current.",
+          "ja": "固定GitHub query fetchは7件中6件完了後に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。"
+        }
       },
       {
         "id": "preprint",

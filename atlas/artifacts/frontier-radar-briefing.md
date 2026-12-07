@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-06T07:03:19.552Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-07T07:08:32.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 20; last failure validation at 2026-12-06T07:03:19.552Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 20; last failure validation at 2026-12-06T07:03:19.552Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 21; last failure rate_limit at 2026-12-07T07:08:32.000Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 21; last failure rate_limit at 2026-12-07T07:08:32.000Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query GitHub fetch hit public rate limiting after completing six of seven queries; current signals were cleared and no prior results are presented as current. / 固定GitHub query fetchは7件中6件完了後に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -147,6 +147,9 @@ As of / 基準時刻: 2026-12-06T07:03:19.552Z; cadence / 頻度: daily; data / 
 - [Braid intent and decision records](https://braidkit.io/): relevant; checked 2026-12-06; source braidkit-intent-record
 - [Graft intent review and policy layer](https://github.com/mmornati/graft): relevant; checked 2026-12-06; source graft-intent-review-repo
 - [Is Agentic Code Review Helpful? Mining Developers’ Feedback to CodeRabbit Reviews in the Wild](https://arxiv.org/html/2607.03316v2): relevant; checked 2026-12-06; source coderabbit-review-feedback-study
+- [Microsoft FreeHand repository and evaluation](https://github.com/microsoft/FreeHand): relevant; checked 2026-12-07; source freehand-project
+- [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://arxiv.org/html/2611.33757v2): relevant; checked 2026-12-07; source transharness-paper
+- [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850v4): relevant; checked 2026-12-07; source agentic-harness-engineering-paper
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -429,11 +432,22 @@ Evidence: aviator-intent-evidence-review, braidkit-intent-record, graft-intent-r
 - `intent decision evidence pull request review sibling implementation Braid Graft`
 - `agentic code review false positives intent alignment independent study`
 
+### Minimal and evidence-triggered harness policy challenge / 最小・evidence-triggered harness policyの検証
+Freehand's first-party evaluation supports a minimal shell, editable memory, and meter for the tested frontier models, but the result reverses for lower-tier models, remains author-run, and does not supply sandbox or approval boundaries. TransHarness and Agentic Harness Engineering independently implement selective or evidence-driven interventions, yet their gains are also publisher-run and do not independently reproduce Freehand; reported TransHarness paired intervals include zero. The durable decision is to compare minimal, fixed, and evidence-triggered harness policies on one local task family, not to declare a universal winner or spawn a new category. Stage 2 accounted exactly once for all 55 injected Stage 1 items (15 investigate-now, 18 continue-monitoring, 3 duplicate-coverage, 19 outside-practical-AI, and 0 inaccessible). The publication scrape succeeded across all three feeds and three broad GitHub queries, retaining 70 current fetch mentions, 1,194 historical mentions, 124 rolling-72-hour mentions, 203 repository records, and 19 active repositories. It contains 57 mention IDs absent from the injected briefing, so pipeline health remains partial. The fixed GitHub sensor failed on public rate limiting after six of seven queries, cleared current signals, and presents no prior results as current. No named entity, durable category, implementation record, score, status, or Core Atlas record changes. / Freehandの一次評価は、検証されたfrontier modelに対する最小shell、編集可能memory、meterを支持するが、lower-tier modelでは結果が逆転し、測定は作者実施で、sandbox・approval境界も提供しない。TransHarnessとAgentic Harness Engineeringはselectiveまたはevidence-driven interventionを独立実装するが、gainはいずれも作者実施でFreehandの独立再現ではなく、報告されたTransHarnessのpaired intervalはゼロを含む。持続的な判断は、1つのlocal task familyで最小・固定・evidence-triggered harness policyを比較することであり、普遍的勝者の宣言や新categoryの作成ではない。Stage 2は注入済みStage 1 item 55件をすべて重複なくaccountingした（investigate-now 15件、continue-monitoring 18件、duplicate-coverage 3件、outside-practical-AI 19件、inaccessible 0件）。公開用scrapeは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、historical mention 1,194件、rolling 72時間mention 124件、repository record 203件、active repository 19件を保持した。注入済みbriefingにないmention ID 57件を含むため、pipeline healthはpartialを維持する。固定GitHub sensorは7 query中6件成功後に公開rate limitで失敗し、現在のsignalを消去して過去結果をcurrentとして提示しない。名前付きentity、持続category、implementation記録、score、status、Core Atlas記録は変更しない。
+
+Targets: agent-harness-engineering
+
+Evidence: freehand-project, transharness-paper, agentic-harness-engineering-paper
+
+- `Freehand agent harness official Microsoft research minimal harness evaluation limitations 2026`
+- `minimal agent harness sibling implementation fixed learned interventions evidence-triggered harness coding agents 2026`
+- `TransHarness official paper transferable harness evolution paired confidence intervals criticism 2026`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1295,7 +1309,7 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
+- typed-decision-models: typed probabilistic decision model System One (failed)
 - agent-skills: topic:agent-skills (collected)
 - mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
@@ -1303,6 +1317,6 @@ Provider / プロバイダー: github; mode / モード: public-api; live fetch 
 - ponytail: ponytail (collected)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
