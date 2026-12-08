@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-07T07:08:32.000Z",
+    "asOf": "2026-12-08T07:12:36.385Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-07T07:08:32.000Z",
+        "lastAttemptAt": "2026-12-08T07:12:36.385Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 21,
+        "failureStreak": 22,
         "lastFailure": {
-          "at": "2026-12-07T07:08:32.000Z",
-          "class": "rate_limit",
+          "at": "2026-12-08T07:12:36.385Z",
+          "class": "validation",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-07T07:08:32.000Z",
+        "lastAttemptAt": "2026-12-08T07:12:36.385Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 21,
+        "failureStreak": 22,
         "lastFailure": {
-          "at": "2026-12-07T07:08:32.000Z",
-          "class": "rate_limit",
+          "at": "2026-12-08T07:12:36.385Z",
+          "class": "validation",
           "resolved": false
         }
       }
@@ -677,17 +677,22 @@
       },
       {
         "sourceId": "freehand-project",
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-08",
         "outcome": "relevant"
       },
       {
         "sourceId": "transharness-paper",
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-08",
         "outcome": "relevant"
       },
       {
         "sourceId": "agentic-harness-engineering-paper",
         "checkedAt": "2026-12-07",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "huggingface-harness-adapters-for-all",
+        "checkedAt": "2026-12-08",
         "outcome": "relevant"
       }
     ],
@@ -1435,6 +1440,31 @@
           "minimal agent harness sibling implementation fixed learned interventions evidence-triggered harness coding agents 2026",
           "TransHarness official paper transferable harness evolution paired confidence intervals criticism 2026"
         ]
+      },
+      {
+        "id": "harness-adaptation-health-challenge-2026-12-08",
+        "label": {
+          "en": "Harness adaptation and optimization first-party and sibling health challenge",
+          "ja": "harness adaptation・optimizationの一次情報・同等実装による健全性検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "agent-harness-engineering"
+        ],
+        "sourceIds": [
+          "huggingface-harness-adapters-for-all",
+          "freehand-project",
+          "transharness-paper"
+        ],
+        "resultSummary": {
+          "en": "Hugging Face makes model–harness adaptation concrete across six harnesses and reports paired efficiency or bounded-budget gains, but also shows that the base can catch up under longer budgets and that outcomes depend on infrastructure and harness details. Freehand and TransHarness independently pursue minimal and evolved harness policies, yet all headline gains remain publisher-run and model- or workload-dependent. The injected Stage 2 accounting names 20 investigate-now and 26 continue-monitoring items, but its duplicate-of section repeats items already placed in those dispositions, so the exact-once accounting contract cannot be verified. The successful publication scrape also contains 66 mention IDs absent from the injected briefing ledger. Pipeline health is partial; no substantive Radar, score, status, implementation, or Core Atlas change is published.",
+          "ja": "Hugging Faceは6種のharnessでmodel–harness adaptationを具体化し、対比較の効率改善や限定時間内のgainを報告する一方、長時間budgetではbaseが追いつくこと、結果がinfrastructure・harness詳細へ依存することも示す。FreehandとTransHarnessは最小・進化型harness policyを独立に追求するが、主要gainはいずれも作者実施でmodel・workload依存である。注入済みStage 2 accountingはinvestigate-now 20件とcontinue-monitoring 26件を列挙するが、duplicate-of節が既にそれらへ配置したitemを再掲するため、exact-once accounting契約を検証できない。成功した公開用scrapeにも注入済みbriefing ledgerにないmention IDが66件ある。pipeline healthはpartialとし、実質的Radar、score、status、implementation、Core Atlas変更は公開しない。"
+        },
+        "queries": [
+          "Hugging Face harness adapters first-party evaluation time budget infrastructure limitations",
+          "agent harness optimization sibling implementations Freehand TransHarness Strands Harness Optimizer",
+          "model harness adaptation independent reproduction criticism held-out tasks fixed budgets"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1556,7 +1586,8 @@
       "radar-daily-2026-12-04",
       "radar-daily-2026-12-05",
       "radar-daily-2026-12-06",
-      "radar-daily-2026-12-07"
+      "radar-daily-2026-12-07",
+      "radar-daily-2026-12-08"
     ],
     "sensors": [
       {
@@ -1569,11 +1600,7 @@
       },
       {
         "id": "github-public",
-        "state": "failed",
-        "reason": {
-          "en": "The fixed-query GitHub fetch hit public rate limiting after completing six of seven queries; current signals were cleared and no prior results are presented as current.",
-          "ja": "固定GitHub query fetchは7件中6件完了後に公開rate limitへ達した。現在のsignalを消去し、過去結果をcurrentとして提示しない。"
-        }
+        "state": "checked"
       },
       {
         "id": "preprint",
