@@ -2366,5 +2366,13 @@
       "en": "Independent sibling proposal that starts from a minimal shell harness, adds evidence-driven component edits, records predicted fixes and regressions, and reverts rejected changes. Its reported gains are publisher-run and do not independently reproduce Freehand or TransHarness.",
       "ja": "最小shell harnessから始め、evidence-drivenなcomponent edit、予測fix・regression記録、却下変更のrevertを行う独立同等提案。報告gainは作者実施で、FreehandやTransHarnessの独立再現ではない。"
     }
+  },
+  "huggingface-harness-adapters-for-all": {
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "note": {
+      "en": "First-party Hugging Face report and recipes for six Inkling 2 Mini harness adapters; results are publisher-run and explicitly depend on harness, time budget, infrastructure, and model tier.",
+      "ja": "Inkling 2 Mini向け6種のharness adapterについてのHugging Face一次報告・recipe。結果は作者実施で、harness、時間budget、infrastructure、model tierへの依存を明示する。"
+    }
   }
 }
