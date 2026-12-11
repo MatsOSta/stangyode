@@ -529,6 +529,28 @@
       "categoryId": "replayable-evaluator-owned-acceptance-artifacts",
       "competitorSourceId": "zthr-reference-implementation",
       "expectedCategoryStage": "watch"
+    },
+    {
+      "id": "freehand-harness-category-split",
+      "type": "named-category-split",
+      "namedEntityId": "freehand",
+      "categoryId": "agent-harness-engineering",
+      "competitorSourceId": "harness2-paper",
+      "expectedCategoryStage": "pilot"
+    },
+    {
+      "id": "progressive-programmatic-tools-independent-implementations",
+      "type": "category-evidence-threshold",
+      "signalId": "progressive-programmatic-tool-execution",
+      "minimumIndependentOrganizations": 2,
+      "requiredOrganizationIds": [
+        "cloudflare",
+        "vercel"
+      ],
+      "requiredSourceIds": [
+        "cloudflare-code-mode-docs",
+        "vercel-ai-sdk-code-mode"
+      ]
     }
   ]
 }

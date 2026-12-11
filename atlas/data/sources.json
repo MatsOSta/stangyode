@@ -2374,5 +2374,45 @@
       "en": "First-party Hugging Face report and recipes for six Inkling 2 Mini harness adapters; results are publisher-run and explicitly depend on harness, time budget, infrastructure, and model tier.",
       "ja": "Inkling 2 Mini向け6種のharness adapterについてのHugging Face一次報告・recipe。結果は作者実施で、harness、時間budget、infrastructure、model tierへの依存を明示する。"
     }
+  },
+  "freehand-reproducibility-issue": {
+    "title": "FreeHand reproducibility and baseline discrepancy request",
+    "url": "https://github.com/microsoft/FreeHand/issues/203",
+    "note": {
+      "en": "Independent repository issue comparing several public baseline results with the paper and requesting per-task metrics and trajectory exports. It identifies reproducibility questions; it is not an independent benchmark replication.",
+      "ja": "複数の公開baseline結果を論文と比較し、task単位metricとtrajectory exportを求める独立repository issue。再現性の論点を示すが、独立benchmark再現ではない。"
+    }
+  },
+  "cloudflare-code-mode-mcp": {
+    "title": "Code Mode: give agents an entire API in 1,000 tokens",
+    "url": "https://blog.cloudflare.com/code-mode-mcp/",
+    "note": {
+      "en": "Cloudflare first-party implementation report for a two-tool search/execute MCP surface over more than 2,500 API endpoints. The reported 1,000-token surface and 99.9% reduction are publisher measurements; authorization still depends on granted scopes and broker enforcement.",
+      "ja": "2,500超のAPI endpointをsearch・execute 2 toolで扱うCloudflare一次実装報告。約1,000 token・99.9%削減は作者測定で、authorizationは付与scopeとbroker enforcementに依存する。"
+    }
+  },
+  "cloudflare-code-mode-docs": {
+    "title": "Cloudflare Code Mode documentation",
+    "url": "https://developers.cloudflare.com/agents/tools/codemode/",
+    "note": {
+      "en": "First-party documentation for typed tool composition, progressive search/describe discovery, sandbox execution, approvals, replay, and constrained outbound access. It documents architecture and controls, not comparative task success.",
+      "ja": "typed tool composition、search・describeによるprogressive discovery、sandbox実行、approval、replay、outbound制約の一次documentation。architectureとcontrolを示すが比較task successは示さない。"
+    }
+  },
+  "mcp-client-progressive-tools": {
+    "title": "MCP client best practices: progressive discovery and programmatic tool calling",
+    "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices",
+    "note": {
+      "en": "Official MCP guidance separating progressive tool discovery from programmatic tool calling and requiring sandboxing, host-held credentials, per-call authorization, resource limits, and output filtering. Guidance is convergence evidence, not an implementation outcome study.",
+      "ja": "progressive tool discoveryとprogrammatic tool callingを分離し、sandbox、host保持credential、call単位authorization、resource limit、output filterを求めるMCP公式指針。収束証拠だが実装成果研究ではない。"
+    }
+  },
+  "vercel-ai-sdk-code-mode": {
+    "title": "AI SDK Code Mode",
+    "url": "https://ai-sdk.dev/docs/ai-sdk-core/code-mode",
+    "note": {
+      "en": "Vercel AI SDK implementation of generated JavaScript/TypeScript calling host tools inside an isolated QuickJS sandbox, with deferred tool search and execution limits. The API is experimental and nested calls do not currently integrate with approval flows.",
+      "ja": "隔離QuickJS sandbox内の生成JavaScript・TypeScriptからhost toolを呼ぶVercel AI SDK実装。deferred tool searchと実行limitを備えるが、APIはexperimentalでnested callは現時点でapproval flowと統合しない。"
+    }
   }
 }

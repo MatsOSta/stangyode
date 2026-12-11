@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-11-10
+Snapshot / スナップショット: 2026-12-11
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-08T07:12:36.385Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-11T07:08:20.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 22; last failure validation at 2026-12-08T07:12:36.385Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 22; last failure validation at 2026-12-08T07:12:36.385Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 23; last failure rate_limit at 2026-12-11T07:08:20.000Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 23; last failure validation at 2026-12-11T07:08:20.000Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after four of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件中4件後にrate limitへ到達。現在signalを消去し、過去結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -147,10 +147,15 @@ As of / 基準時刻: 2026-12-08T07:12:36.385Z; cadence / 頻度: daily; data / 
 - [Braid intent and decision records](https://braidkit.io/): relevant; checked 2026-12-06; source braidkit-intent-record
 - [Graft intent review and policy layer](https://github.com/mmornati/graft): relevant; checked 2026-12-06; source graft-intent-review-repo
 - [Is Agentic Code Review Helpful? Mining Developers’ Feedback to CodeRabbit Reviews in the Wild](https://arxiv.org/html/2607.03316v2): relevant; checked 2026-12-06; source coderabbit-review-feedback-study
-- [Microsoft FreeHand repository and evaluation](https://github.com/microsoft/FreeHand): relevant; checked 2026-12-08; source freehand-project
-- [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://arxiv.org/html/2611.33757v2): relevant; checked 2026-12-08; source transharness-paper
+- [Microsoft FreeHand repository and evaluation](https://github.com/microsoft/FreeHand): relevant; checked 2026-12-11; source freehand-project
+- [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://arxiv.org/html/2611.33757v2): relevant; checked 2026-12-11; source transharness-paper
 - [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850v4): relevant; checked 2026-12-07; source agentic-harness-engineering-paper
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all): relevant; checked 2026-12-08; source huggingface-harness-adapters-for-all
+- [FreeHand reproducibility and baseline discrepancy request](https://github.com/microsoft/FreeHand/issues/203): relevant; checked 2026-12-11; source freehand-reproducibility-issue
+- [Code Mode: give agents an entire API in 1,000 tokens](https://blog.cloudflare.com/code-mode-mcp/): relevant; checked 2026-12-11; source cloudflare-code-mode-mcp
+- [Cloudflare Code Mode documentation](https://developers.cloudflare.com/agents/tools/codemode/): relevant; checked 2026-12-11; source cloudflare-code-mode-docs
+- [MCP client best practices: progressive discovery and programmatic tool calling](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices): relevant; checked 2026-12-11; source mcp-client-progressive-tools
+- [AI SDK Code Mode](https://ai-sdk.dev/docs/ai-sdk-core/code-mode): relevant; checked 2026-12-11; source vercel-ai-sdk-code-mode
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -455,11 +460,23 @@ Evidence: huggingface-harness-adapters-for-all, freehand-project, transharness-p
 - `agent harness optimization sibling implementations Freehand TransHarness Strands Harness Optimizer`
 - `model harness adaptation independent reproduction criticism held-out tasks fixed budgets`
 
+### FreeHand and progressive programmatic-tool first-party, sibling, and limitation challenge / FreeHandとprogressive programmatic toolの一次情報・同等実装・制約検証
+FreeHand is concrete enough for an isolated paired PILOT, not an unsandboxed default: its gains are author-run and model-dependent, and public baseline discrepancies remain unresolved. Cloudflare and Vercel independently implement progressive discovery plus sandboxed programmatic tool execution, while MCP guidance converges on the same pattern and preserves per-call authorization. Stage 2 accounts exactly once for 38 material Stage 1 objects (5 investigate-now, 20 continue-monitoring, 2 duplicate-coverage flows, 7 outside-practical-AI, and 4 inaccessible). The publication scrape succeeded across three feeds and three broad GitHub queries, retaining 70 current fetch mentions, 1,308 rolling-store mentions, 65 rolling-72-hour mentions, 221 repositories, and 17 active repositories; it added eight mention IDs beyond the injected briefing without dropping briefing items. Fixed-query GitHub discovery failed on public rate limiting after four of seven queries and cleared current signals. Pipeline health remains partial. / FreeHandは隔離した対比較PILOTに十分具体的だが、sandboxなしのdefaultにはできない。gainは作者実施・model依存で、公開baseline差異も未解決。CloudflareとVercelはprogressive discoveryとsandboxed programmatic tool実行を独立実装し、MCP指針も同じpatternとcall単位authorizationへ収束する。Stage 2はStage 1の重要object 38件を重複なくaccountingした（investigate-now 5件、continue-monitoring 20件、duplicate-coverage flow 2件、outside-practical-AI 7件、inaccessible 4件）。公開用scrapeは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、rolling store mention 1,308件、rolling 72時間mention 65件、repository 221件、active repository 17件を保持。注入済みbriefingよりmention ID 8件を追加し、briefing itemは削除していない。固定GitHub discoveryは7 query中4件後に公開rate limitで失敗し、現在のsignalを消去した。pipeline healthはpartial。
+
+Targets: freehand, agent-harness-engineering, progressive-programmatic-tool-execution
+
+Evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, cloudflare-code-mode-mcp, cloudflare-code-mode-docs, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
+
+- `FreeHand first-party benchmark security model limitations reproducibility baseline discrepancy`
+- `minimal agent harness sibling implementation benchmark FreeHand TransHarness mini harness`
+- `progressive tool discovery programmatic tool calling first-party implementation authorization sandbox`
+- `Cloudflare Code Mode Vercel AI SDK Code Mode MCP client guidance comparison limitations`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -494,6 +511,8 @@ Evidence: huggingface-harness-adapters-for-all, freehand-project, transharness-p
 - material-finding; bounded-agentic-delivery: Software-factory engineering is now a durable cross-vendor implementation pattern: code-defined workflows, durable work items, isolated workers, deterministic gates, retained traces, evaluation, and review-gated improvement recur across independent systems. The controlled Machinist comparison found no significant correctness gain at 5.7 times cost and eight times wall time, so the category remains a bounded PILOT rather than a default architecture. / software-factory engineeringは持続的なcross-vendor実装patternとなった。code定義workflow、durable work item、隔離worker、決定論的gate、保持trace、評価、review-gated improvementが独立systemで反復する。Machinist対照比較では正確性の有意差がなく、費用5.7倍・時間8倍だったため、categoryはdefault architectureではなく限定PILOTを維持する。; evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial
 - material-finding; executable-trace-failure-analysis: AutoFA, AgentRx, TRAJDEBUG, and MAST establish executable trace-failure analysis as a separate durable category rather than another aggregate benchmark score. They differ in detector discovery, invariant checking, critical-step attribution, and taxonomy, and none yet establishes cost-adjusted production repair benefit on held-out local work. / AutoFA、AgentRx、TRAJDEBUG、MASTにより、実行可能trace-failure分析は別のaggregate benchmark scoreではなく独立した持続categoryとなる。detector探索、invariant check、critical-step attribution、taxonomyで方式は異なり、held-out local workで費用調整済み本番repair効果を証明したものはない。; evidence: nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
 - editorial-decision; bounded-agentic-delivery, executable-trace-failure-analysis: Strengthen bounded agentic delivery with Warp Factories, Strands Factory, and Machinist; add executable trace-failure analysis at PILOT with four independent implementation families. Keep all existing scores and statuses unchanged and make no Core Atlas promotion. / bounded agentic deliveryへWarp Factories、Strands Factory、Machinistを追加して補強し、4件の独立実装群を持つexecutable trace-failure analysisをPILOTで追加する。既存score・statusはすべて維持し、Core Atlasへは昇格しない。; evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial, nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
+- material-finding; freehand, agent-harness-engineering, progressive-programmatic-tool-execution: Harness policy remains model- and workload-dependent: FreeHand makes a measured minimal policy concrete but does not establish a universal winner. Progressive discovery plus programmatic execution has independent Cloudflare and Vercel implementations and official MCP convergence, while authorization and task-success evidence remain uneven. / harness policyはmodel・workload依存のまま。FreeHandは測定された最小policyを具体化するが普遍的勝者は確立しない。progressive discoveryとprogrammatic executionはCloudflare・Vercelの独立実装とMCP公式収束を持つ一方、authorization・task-success証拠は不均一。; evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, cloudflare-code-mode-mcp, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
+- editorial-decision; freehand, agent-harness-engineering, progressive-programmatic-tool-execution: Add FreeHand as an isolated bounded PILOT and as an implementation of the existing harness-engineering category without changing that category’s score or status. Create a two-implementation progressive capability discovery and programmatic execution PILOT category for read-only fan-out. Do not promote Core Atlas. / FreeHandを隔離・限定PILOTとして追加し、既存harness-engineering categoryへ実装追加するがcategory score・statusは変更しない。2実装のprogressive capability discovery・programmatic execution categoryをread-only fan-out限定PILOTで作成。Core Atlasへは昇格しない。; evidence: freehand-project, freehand-reproducibility-issue, cloudflare-code-mode-docs, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
 
 ## Signals / シグナル
 
@@ -1033,9 +1052,10 @@ Evidence: huggingface-harness-adapters-for-all, freehand-project, transharness-p
 - Trade-offs / トレードオフ:
   - Doc2Harness, HarnessDev, and Harness² independently make harness construction, evaluation, or evolution a first-class engineering object. / Doc2Harness、HarnessDev、Harness²が独立にハーネス構築・評価・進化を第一級engineering対象とする。
   - They measure different boundaries, rely mainly on project-run results, and do not establish that recursive changes generalize safely to production. / 測定境界は異なり、主にproject実施結果へ依存し、再帰変更の安全なproduction一般化は証明しない。
-- Provenance / 来歴: discovery; partially-verified; 2026-10-20
+- Provenance / 来歴: discovery; partially-verified; 2026-12-11
 - History / 履歴:
   - 2026-10-20: Spawned as a durable category after independent construction benchmarks and a recursive framework converged on harnesses as engineered, evaluated artifacts. / 独立した構築benchmarkと再帰frameworkが、ハーネスを設計・評価される成果物として収束したためdurable category化。
+  - 2026-12-11: Added FreeHand as a fourth implementation without changing category scores or PILOT status; model and workload dependence argue for paired policy evaluation rather than a universal minimal-harness rule. / FreeHandを4件目の実装として追加し、category score・PILOT状態は維持。model・workload依存のため普遍的な最小harness規則ではなく対比較policy評価を求める。
 
 ### DeepInfer / DeepInfer
 - Adoption stage / 導入段階: WATCH (28/100)
@@ -1315,20 +1335,44 @@ Evidence: huggingface-harness-adapters-for-all, freehand-project, transharness-p
 - History / 履歴:
   - 2026-12-01: Spawned at PILOT after independent systems converged on evidence-linked, reusable trace-failure attribution; production calibration and downstream repair value remain unsettled. / 独立systemが証拠付き・再利用可能trace-failure attributionへ収束したためPILOTでcategory化。本番calibrationと下流repair価値は未確定。
 
+### FreeHand / FreeHand
+- Adoption stage / 導入段階: PILOT (24/100)
+- Scores / スコア: frontier 92, fit 90, confidence 82
+- Recommendation / 推奨: PILOT only in a disposable container or VM on one matched local task suite; compare accepted outcomes, cost, elapsed time, regressions, and review burden against the current harness. / 使い捨てcontainerまたはVM内で、同一条件のlocal task suite 1件に限定してPILOT。現行harnessとaccepted outcome、cost、elapsed time、regression、review負荷を比較する。
+- Compatibility / 互換性: UNKNOWN — FreeHand has not been installed or run against a Stangyode workload; security, task success, and review burden remain unmeasured locally. / FreeHandはStangyode workloadへ導入・実行しておらず、security、task success、review負荷はlocal未測定。
+- Trade-offs / トレードオフ:
+  - A small model-facing surface, model-controlled timeouts and context, and recorded cost/time make a concrete harness-policy alternative; the project reports gains across multiple frontier-model settings. / 小さなmodel-facing surface、model制御timeout・context、記録されたcost・timeにより具体的なharness policy代替となり、projectは複数frontier-model設定でgainを報告する。
+  - Results remain author-run and model-dependent, public baseline discrepancies have prompted reproducibility questions, and the alpha has no built-in sandbox or approval prompt. / 結果は作者実施かつmodel依存で、公開baselineとの差から再現性の疑問が出ており、alphaには組込みsandbox・approval promptがない。
+- Provenance / 来歴: verification; partially-verified; 2026-12-11
+- History / 履歴:
+  - 2026-12-11: Added at isolated, bounded PILOT: the measured harness-policy result is material, but it is author-run, model-dependent, and lacks a built-in execution boundary. / 隔離・限定PILOTへ追加。測定されたharness policy結果は重要だが、作者実施・model依存で組込みexecution boundaryを欠く。
+
+### Progressive capability discovery and programmatic tool execution / 段階的capability discoveryとprogrammatic tool実行
+- Adoption stage / 導入段階: PILOT (48/100)
+- Scores / スコア: frontier 90, fit 88, confidence 84
+- Recommendation / 推奨: PILOT on read-only fan-out over a deliberately large tool catalog; measure task success, token use, latency, discovery misses, authorization decisions, and leaked intermediate data before enabling writes. / 意図的に大きなtool catalogのread-only fan-outでPILOT。write有効化前にtask success、token使用量、latency、discovery漏れ、authorization判断、中間data漏出を測定する。
+- Compatibility / 互換性: UNKNOWN — No large Stangyode tool catalog has measured discovery recall, task success, authorization behavior, or token savings for this pattern. / Stangyodeの大規模tool catalogでは、discovery recall、task success、authorization挙動、token削減を測定していない。
+- Trade-offs / トレードオフ:
+  - Cloudflare and Vercel independently combine on-demand capability discovery with sandboxed code that composes, filters, and batches tool calls; MCP guidance formalizes the same split. / CloudflareとVercelはon-demand capability discoveryと、tool callをcompose・filter・batchするsandbox codeを独立実装し、MCP指針も同じ分離を明文化する。
+  - The pattern adds a code-execution and broker boundary; task-success gains are not independently established, and approval handling differs materially between implementations. / このpatternはcode execution・broker boundaryを追加する。task-success gainは独立に確立されず、approval処理は実装間で大きく異なる。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-11
+- History / 履歴:
+  - 2026-12-11: Spawned as a bounded PILOT category after independent Cloudflare and Vercel implementations converged with MCP guidance on deferred discovery plus sandboxed programmatic calls. / Cloudflare・Vercelの独立実装とMCP指針がdeferred discoveryとsandboxed programmatic callへ収束したため、限定PILOT category化。
+
 ## GitHub discovery input / GitHub発見入力
 
 Public observation input only. Living candidates live in discovery-candidates.json. Absence of a repository is not a negative finding. Queries may be phenomenon-based and need not match Core Atlas terms. / 公開観測の入力のみ。生きた候補は discovery-candidates.json にある。リポジトリがないことは否定的発見ではない。クエリは現象ベースでよく、コア・アトラス用語と一致する必要はない。
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
+- typed-decision-models: typed probabilistic decision model System One (not-collected)
 - agent-skills: topic:agent-skills (collected)
-- mcp-apps: topic:mcp-apps (collected)
+- mcp-apps: topic:mcp-apps (failed)
 - a2a: topic:agent-to-agent (collected)
 - agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (collected)
+- ponytail: ponytail (not-collected)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
