@@ -2414,5 +2414,109 @@
       "en": "Vercel AI SDK implementation of generated JavaScript/TypeScript calling host tools inside an isolated QuickJS sandbox, with deferred tool search and execution limits. The API is experimental and nested calls do not currently integrate with approval flows.",
       "ja": "隔離QuickJS sandbox内の生成JavaScript・TypeScriptからhost toolを呼ぶVercel AI SDK実装。deferred tool searchと実行limitを備えるが、APIはexperimentalでnested callは現時点でapproval flowと統合しない。"
     }
+  },
+  "openai-gpt-6-3-astra": {
+    "title": "OpenAI GPT-6.3 Astra launch",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "note": {
+      "en": "OpenAI first-party launch material for the named GPT-6.3 Astra model; capability and persistent-mode claims remain vendor-reported.",
+      "ja": "GPT-6.3 Astraの名前付きモデルに関するOpenAI一次launch資料。能力とpersistent modeの主張はvendor報告のまま。"
+    }
+  },
+  "amd-rocm-moat": {
+    "title": "AMD ROCm MOAT announcement",
+    "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+    "note": {
+      "en": "AMD ROCm first-party announcement describing MOAT; deployment breadth and outcome value remain unverified here.",
+      "ja": "MOATを説明するAMD ROCm一次発表。deploymentの広がりと成果価値はここでは未検証。"
+    }
+  },
+  "amd-ecosystem-moat": {
+    "title": "AMD-Ecosystem MOAT repository",
+    "url": "https://github.com/AMD-Ecosystem/moat",
+    "note": {
+      "en": "First-party AMD-Ecosystem implementation source for MOAT; repository presence is not production readiness.",
+      "ja": "MOATのAMD-Ecosystem一次実装repository。repositoryの存在は本番readinessを意味しない。"
+    }
+  },
+  "relai-ai-repo": {
+    "title": "RELAI and MergeReady-Bench repository",
+    "url": "https://github.com/relai-ai/agent-eval-loop",
+    "note": {
+      "en": "First-party RELAI implementation and MergeReady-Bench evaluation materials; reported outcomes are not independently reproduced.",
+      "ja": "RELAI実装とMergeReady-Bench評価資料の一次情報。報告成果は独立再現していない。"
+    }
+  },
+  "relai-ai-paper": {
+    "title": "RELAI evaluation paper, arXiv 2612.02506",
+    "url": "https://arxiv.org/abs/2612.02506",
+    "note": {
+      "en": "Preprint describing RELAI and MergeReady-Bench; benchmark scope and author-run measurements remain explicit limits.",
+      "ja": "RELAIとMergeReady-Benchを説明するpreprint。benchmark scopeと作者実施測定は明示的な限界。"
+    }
+  },
+  "google-elephant-goldfish-model": {
+    "title": "Google Elephant-Goldfish Model repository",
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "note": {
+      "en": "First-party Google implementation of Elephant-Goldfish Model; it is a review-control mechanism, not independent task-outcome evidence.",
+      "ja": "Elephant-Goldfish ModelのGoogle一次実装。review control機構であり、独立task成果証拠ではない。"
+    }
+  },
+  "adherebench-paper": {
+    "title": "AdhereBench, arXiv 2612.12229",
+    "url": "https://arxiv.org/abs/2612.12229",
+    "note": {
+      "en": "AdhereBench is a benchmark and evaluation artifact introduced in the paper for measuring process adherence beyond final test passing; the cited paper does not establish a public implementation. Reported results are not reproduced here.",
+      "ja": "AdhereBenchは最終テスト通過を越えたプロセス遵守を測るため論文で導入されたベンチマーク・評価アーティファクトであり、引用論文は公開実装の存在を示していない。報告結果はここで再現していない。"
+    }
+  },
+  "antonettesk-rewind": {
+    "title": "antonettesk Rewind repository",
+    "url": "https://github.com/antonettesk/rewind",
+    "note": {
+      "en": "First-party reversible context and interaction-history implementation; byte-exact recovery and end-to-end task value remain unverified.",
+      "ja": "可逆context・interaction historyの一次実装。byte-exact recoveryとend-to-end task価値は未検証。"
+    }
+  },
+  "aws-neptune-memory-announcement": {
+    "title": "AWS Neptune Memory announcement",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune",
+    "note": {
+      "en": "AWS announcement for NeptuneMemory; managed availability does not establish graph-context quality or outcome-learned procedures.",
+      "ja": "NeptuneMemoryのAWS発表。managed提供はgraph-context品質やoutcome-learned procedureを証明しない。"
+    }
+  },
+  "aws-neptune-memory": {
+    "title": "AWS NeptuneMemory repository",
+    "url": "https://github.com/aws/neptune-memory",
+    "note": {
+      "en": "First-party AWS NeptuneMemory implementation for graph-context memory; it is distinct from learned procedural outcome memory.",
+      "ja": "graph-context memoryのAWS一次実装。learned procedural outcome memoryとは別物。"
+    }
+  },
+  "a79-ai-ampup-memory": {
+    "title": "A79-ai AmpUp Memory repository",
+    "url": "https://github.com/A79-ai/ampup-memory",
+    "note": {
+      "en": "First-party AmpUp Memory implementation; graph/context and learned-procedure semantics are not interchangeable.",
+      "ja": "AmpUp Memoryの一次実装。graph/contextとlearned-procedure意味論は同一ではない。"
+    }
+  },
+  "ampup-memory-benchmark": {
+    "title": "AmpUp Memory benchmark README",
+    "url": "https://github.com/A79-ai/ampup-memory/blob/main/benchmarks/README.md",
+    "note": {
+      "en": "First-party benchmark README for AmpUp Memory; benchmark claims remain project-reported.",
+      "ja": "AmpUp Memoryの一次benchmark README。benchmark主張はproject報告のまま。"
+    }
+  },
+  "pandra-io-pandra": {
+    "title": "Pandra repository",
+    "url": "https://github.com/pandra-io/pandra",
+    "note": {
+      "en": "First-party Pandra agent packaging and isolation implementation; adoption and boundary evidence remain limited.",
+      "ja": "Pandraのagent packaging・isolation一次実装。adoptionとboundary証拠は限定的。"
+    }
   }
 }

@@ -551,6 +551,29 @@
         "cloudflare-code-mode-docs",
         "vercel-ai-sdk-code-mode"
       ]
+    },
+    {
+      "id": "agent-evaluation-named-category-split",
+      "type": "named-category-split",
+      "namedEntityId": "relai-agent-eval-loop",
+      "categoryId": "agent-system-evaluation-beyond-final-test-passing",
+      "competitorSourceId": "adherebench-paper",
+      "expectedCategoryStage": "pilot"
+    },
+    {
+      "id": "agent-evaluation-two-organization-threshold",
+      "type": "category-evidence-threshold",
+      "signalId": "agent-system-evaluation-beyond-final-test-passing",
+      "minimumIndependentOrganizations": 2,
+      "requiredOrganizationIds": [
+        "relai-ai",
+        "university-of-alberta"
+      ],
+      "requiredSourceIds": [
+        "relai-ai-repo",
+        "relai-ai-paper",
+        "adherebench-paper"
+      ]
     }
   ]
 }
