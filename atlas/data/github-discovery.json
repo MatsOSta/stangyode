@@ -13,7 +13,7 @@
       "id": "typed-decision-query",
       "targetId": "typed-decision-models",
       "query": "typed probabilistic decision model System One",
-      "state": "not-collected"
+      "state": "failed"
     },
     {
       "id": "agent-skills-query",
@@ -25,7 +25,7 @@
       "id": "mcp-apps-query",
       "targetId": "mcp-apps",
       "query": "topic:mcp-apps",
-      "state": "failed"
+      "state": "collected"
     },
     {
       "id": "a2a-query",
@@ -43,7 +43,7 @@
       "id": "ponytail-query",
       "targetId": "ponytail",
       "query": "ponytail",
-      "state": "not-collected"
+      "state": "collected"
     },
     {
       "id": "caveman-query",
@@ -55,13 +55,13 @@
   "signals": [],
   "lastRun": {
     "status": "failed",
-    "attemptedAt": "2026-12-11T07:05:56.230Z",
+    "attemptedAt": "2026-12-12T07:05:13.406Z",
     "completedAt": null,
     "queryCount": 7,
-    "successfulQueries": 4,
+    "successfulQueries": 6,
     "failedQueries": [
       {
-        "id": "mcp-apps-query",
+        "id": "typed-decision-query",
         "class": "rate_limit",
         "httpStatus": 403
       }
@@ -69,7 +69,7 @@
     "rateLimit": {
       "limit": 10,
       "remaining": 0,
-      "resetAt": "2026-12-11T07:06:20Z"
+      "resetAt": "2026-12-12T07:06:06Z"
     }
   }
 }

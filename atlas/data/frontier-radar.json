@@ -16,30 +16,30 @@
     }
   },
   "audit": {
-    "asOf": "2026-12-11T07:08:20.000Z",
+    "asOf": "2026-12-12T07:08:20.000Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-11T07:08:20.000Z",
+        "lastAttemptAt": "2026-12-12T07:08:20.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 23,
+        "failureStreak": 24,
         "lastFailure": {
-          "at": "2026-12-11T07:08:20.000Z",
+          "at": "2026-12-12T07:08:20.000Z",
           "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-11T07:08:20.000Z",
+        "lastAttemptAt": "2026-12-12T07:08:20.000Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 23,
+        "failureStreak": 24,
         "lastFailure": {
-          "at": "2026-12-11T07:08:20.000Z",
-          "class": "validation",
+          "at": "2026-12-12T07:08:20.000Z",
+          "class": "rate_limit",
           "resolved": false
         }
       }
@@ -718,6 +718,71 @@
       {
         "sourceId": "vercel-ai-sdk-code-mode",
         "checkedAt": "2026-12-11",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "openai-gpt-6-3-astra",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "amd-rocm-moat",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "amd-ecosystem-moat",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "relai-ai-repo",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "relai-ai-paper",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "google-elephant-goldfish-model",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "adherebench-paper",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "antonettesk-rewind",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "aws-neptune-memory-announcement",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "aws-neptune-memory",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "a79-ai-ampup-memory",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "ampup-memory-benchmark",
+        "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "pandra-io-pandra",
+        "checkedAt": "2026-12-12",
         "outcome": "relevant"
       }
     ],
@@ -1522,6 +1587,54 @@
           "progressive tool discovery programmatic tool calling first-party implementation authorization sandbox",
           "Cloudflare Code Mode Vercel AI SDK Code Mode MCP client guidance comparison limitations"
         ]
+      },
+      {
+        "id": "frontier-editorial-2026-12-12",
+        "label": {
+          "en": "Dec 12 named systems, memory boundaries, and evaluation beyond final tests",
+          "ja": "12月12日の名前付きsystem、memory境界、最終testを越える評価"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "gpt-6-3-astra",
+          "amd-moat",
+          "relai-agent-eval-loop",
+          "elephant-goldfish-model",
+          "adherebench",
+          "rewind",
+          "neptunememory",
+          "ampup-memory",
+          "pandra",
+          "agent-system-evaluation-beyond-final-test-passing"
+        ],
+        "sourceIds": [
+          "openai-gpt-6-3-astra",
+          "amd-rocm-moat",
+          "amd-ecosystem-moat",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "google-elephant-goldfish-model",
+          "adherebench-paper",
+          "antonettesk-rewind",
+          "aws-neptune-memory-announcement",
+          "aws-neptune-memory",
+          "a79-ai-ampup-memory",
+          "ampup-memory-benchmark",
+          "pandra-io-pandra"
+        ],
+        "resultSummary": {
+          "en": "Named evidence adds bounded Astra, NeptuneMemory, and RELAI pilots; AMD MOAT, EGM, AdhereBench, Rewind, AmpUp Memory, and Pandra remain WATCH. One two-organization evaluation category is added; EGM remains review-control evidence only.",
+          "ja": "名前付き証拠からAstra、NeptuneMemory、RELAIを限定PILOTへ追加し、AMD MOAT、EGM、AdhereBench、Rewind、AmpUp Memory、PandraはWATCHに維持。2組織の評価categoryを1件追加し、EGMはreview-control証拠に限定。"
+        },
+        "queries": [
+          "GPT-6.3 Astra OpenAI official launch persistent mode harness state",
+          "AMD ROCm MOAT AMD-Ecosystem moat implementation",
+          "RELAI Agent Eval Loop MergeReady-Bench AdhereBench evaluation",
+          "Elephant-Goldfish Model review control AdhereBench",
+          "Rewind reversible context tool effect integrity",
+          "NeptuneMemory AmpUp Memory graph context learned procedural memory",
+          "Pandra agent packaging isolation adoption benchmark"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1589,7 +1702,17 @@
       "co-design-bench",
       "executable-trace-failure-analysis",
       "freehand",
-      "progressive-programmatic-tool-execution"
+      "progressive-programmatic-tool-execution",
+      "gpt-6-3-astra",
+      "amd-moat",
+      "relai-agent-eval-loop",
+      "elephant-goldfish-model",
+      "adherebench",
+      "rewind",
+      "neptunememory",
+      "ampup-memory",
+      "pandra",
+      "agent-system-evaluation-beyond-final-test-passing"
     ],
     "changelogEntriesChecked": [
       "v0",
@@ -1647,7 +1770,8 @@
       "radar-daily-2026-12-06",
       "radar-daily-2026-12-07",
       "radar-daily-2026-12-08",
-      "radar-daily-2026-12-11"
+      "radar-daily-2026-12-11",
+      "radar-daily-2026-12-12"
     ],
     "sensors": [
       {
@@ -1662,8 +1786,8 @@
         "id": "github-public",
         "state": "failed",
         "reason": {
-          "en": "The fixed-query public GitHub fetch hit rate limiting after four of seven queries; current signals were cleared and prior results are not presented as current.",
-          "ja": "固定queryの公開GitHub取得は7件中4件後にrate limitへ到達。現在signalを消去し、過去結果をcurrentとして提示しない。"
+          "en": "The fixed-query public GitHub fetch hit rate limiting after six of seven queries; current signals were cleared and prior results are not presented as current.",
+          "ja": "固定queryの公開GitHub取得は7件中6件の実行後にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。"
         }
       },
       {
@@ -2267,8 +2391,103 @@
           "en": "Add FreeHand as an isolated bounded PILOT and as an implementation of the existing harness-engineering category without changing that category’s score or status. Create a two-implementation progressive capability discovery and programmatic execution PILOT category for read-only fan-out. Do not promote Core Atlas.",
           "ja": "FreeHandを隔離・限定PILOTとして追加し、既存harness-engineering categoryへ実装追加するがcategory score・statusは変更しない。2実装のprogressive capability discovery・programmatic execution categoryをread-only fan-out限定PILOTで作成。Core Atlasへは昇格しない。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "agent-system-evaluation-beyond-final-test-passing",
+          "gpt-6-3-astra",
+          "neptunememory"
+        ],
+        "sourceIds": [
+          "openai-gpt-6-3-astra",
+          "amd-rocm-moat",
+          "amd-ecosystem-moat",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "google-elephant-goldfish-model",
+          "adherebench-paper",
+          "antonettesk-rewind",
+          "aws-neptune-memory-announcement",
+          "aws-neptune-memory",
+          "a79-ai-ampup-memory",
+          "ampup-memory-benchmark",
+          "pandra-io-pandra"
+        ],
+        "summary": {
+          "en": "The Dec 12 scrape is partial: 2/3 hype feeds succeeded, all 3 broad GitHub queries succeeded, the hacker-news-ai feed failed, and the later scrape retained 50 fresh and 1,314 total mentions across 224 repositories with 18 active. Fixed-query GitHub failed after 6/7 due rate limit and current results were cleared. Stage 2 accounts for 35 items: 9 investigate, 19 monitor, 6 outside, 1 inaccessible, 0 duplicates.",
+          "ja": "12月12日のscrapeはpartial：hype feedは3件中2件成功、広範GitHub queryは3件すべて成功、hacker-news-ai feedは失敗。後続scrapeはfresh 50件、保持mention 1,314件、repository 224件、active 18件。固定query GitHubは7件中6件後にrate limitで失敗し、current結果を消去。Stage 2は35件をinvestigate 9、monitor 19、outside 6、inaccessible 1、duplicates 0としてaccount。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "gpt-6-3-astra",
+          "amd-moat",
+          "relai-agent-eval-loop",
+          "elephant-goldfish-model",
+          "adherebench",
+          "rewind",
+          "neptunememory",
+          "ampup-memory",
+          "pandra",
+          "agent-system-evaluation-beyond-final-test-passing"
+        ],
+        "sourceIds": [
+          "openai-gpt-6-3-astra",
+          "amd-rocm-moat",
+          "amd-ecosystem-moat",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "google-elephant-goldfish-model",
+          "adherebench-paper",
+          "antonettesk-rewind",
+          "aws-neptune-memory-announcement",
+          "aws-neptune-memory",
+          "a79-ai-ampup-memory",
+          "ampup-memory-benchmark",
+          "pandra-io-pandra"
+        ],
+        "summary": {
+          "en": "Add nine named Radar entities with conservative attention, value, readiness, and confidence scores; add exactly one durable evaluation category at bounded PILOT using two organizations, keep EGM out of outcome evidence, strengthen existing categories without score/status churn, and do not change Core Atlas.",
+          "ja": "保守的なattention・value・readiness・confidence scoreで9件の名前付きRadar entityを追加。2組織を根拠に限定PILOTのdurable evaluation categoryを1件だけ追加し、EGMを成果証拠から除外。既存categoryはscore・statusを変えず補強し、Core Atlasは変更しない。"
+        }
       }
-    ]
+    ],
+    "pipelineHealth": {
+      "status": "partial",
+      "hype": {
+        "status": "partial",
+        "feedsSucceeded": 2,
+        "feedsExpected": 3,
+        "broadGithubQueriesSucceeded": 3,
+        "broadGithubQueriesExpected": 3,
+        "failedSensor": "hacker-news-ai",
+        "freshMentions": 50,
+        "retainedMentions": 1314,
+        "repositories": 224,
+        "activeRepositories": 18
+      },
+      "fixedGithub": {
+        "status": "failed",
+        "queriesSucceeded": 6,
+        "queriesExpected": 7,
+        "failure": "rate_limit",
+        "currentResultsCleared": true
+      },
+      "coverageNote": {
+        "en": "Fresh publication scrape is later than the injected briefing and the HN feed failed; do not claim full coverage.",
+        "ja": "新しいpublication scrapeは注入briefingより後で、HN feedも失敗したため、完全coverageとは主張しない。"
+      }
+    },
+    "stage2Accounting": {
+      "total": 35,
+      "investigate": 9,
+      "monitor": 19,
+      "outside": 6,
+      "inaccessible": 1,
+      "duplicates": 0
+    }
   },
   "scoreScale": {
     "min": 0,
@@ -2688,6 +2907,66 @@
       "stage": "pilot",
       "score": 48,
       "compatibility": "unknown"
+    },
+    {
+      "signalId": "gpt-6-3-astra",
+      "stage": "pilot",
+      "score": 20,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "amd-moat",
+      "stage": "watch",
+      "score": 25,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "relai-agent-eval-loop",
+      "stage": "pilot",
+      "score": 18,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "elephant-goldfish-model",
+      "stage": "watch",
+      "score": 12,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "adherebench",
+      "stage": "watch",
+      "score": 16,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "rewind",
+      "stage": "watch",
+      "score": 22,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "neptunememory",
+      "stage": "pilot",
+      "score": 16,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "ampup-memory",
+      "stage": "watch",
+      "score": 14,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "pandra",
+      "stage": "watch",
+      "score": 18,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "agent-system-evaluation-beyond-final-test-passing",
+      "stage": "pilot",
+      "score": 22,
+      "compatibility": "unknown"
     }
   ],
   "signals": [
@@ -2844,6 +3123,15 @@
           "access": "hosted MCP discovery and resource retrieval",
           "sourceIds": [
             "cloudflare-skills-mcp"
+          ]
+        },
+        {
+          "name": "Pandra",
+          "vendor": "Pandra",
+          "organizationId": "pandra-io",
+          "access": "agent packaging and isolation implementation",
+          "sourceIds": [
+            "pandra-io-pandra"
           ]
         }
       ]
@@ -3805,6 +4093,17 @@
             "confidence": 74
           }
         }
+      ],
+      "implementations": [
+        {
+          "name": "Rewind",
+          "vendor": "antonettesk",
+          "organizationId": "antonettesk",
+          "access": "reversible interaction-history implementation",
+          "sourceIds": [
+            "antonettesk-rewind"
+          ]
+        }
       ]
     },
     {
@@ -4184,6 +4483,16 @@
           "sourceIds": [
             "zep-temporal-facts"
           ]
+        },
+        {
+          "name": "AmpUp Memory",
+          "vendor": "A79-ai",
+          "organizationId": "a79-ai",
+          "access": "outcome-learned procedural memory implementation",
+          "sourceIds": [
+            "a79-ai-ampup-memory",
+            "ampup-memory-benchmark"
+          ]
         }
       ],
       "compatibility": {
@@ -4437,6 +4746,15 @@
           "access": "durable workflow execution and replay primitives",
           "sourceIds": [
             "temporal-docs"
+          ]
+        },
+        {
+          "name": "GPT-6.3 Astra model-level alternative",
+          "vendor": "OpenAI",
+          "organizationId": "openai",
+          "access": "named model alternative for bounded long-horizon comparison",
+          "sourceIds": [
+            "openai-gpt-6-3-astra"
           ]
         }
       ],
@@ -7797,6 +8115,16 @@
           "sourceIds": [
             "bellman-trust"
           ]
+        },
+        {
+          "name": "NeptuneMemory",
+          "vendor": "AWS",
+          "organizationId": "aws",
+          "access": "graph-context memory implementation",
+          "sourceIds": [
+            "aws-neptune-memory-announcement",
+            "aws-neptune-memory"
+          ]
         }
       ],
       "compatibility": {
@@ -8620,6 +8948,675 @@
             "fit": 88,
             "confidence": 84
           }
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": {
+        "en": "GPT-6.3 Astra",
+        "ja": "GPT-6.3 Astra"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 91,
+        "adoption": 20,
+        "fit": 70,
+        "confidence": 48
+      },
+      "recommendation": {
+        "en": "PILOT; run a disposable, harness-owned long-horizon comparison with explicit persistence, recovery, cost, and task-success gates; do not treat model persistence as harness state",
+        "ja": "PILOT。明示的な永続化・復旧・コスト・タスク成功のゲートを設け、ハーネスが状態を所有する使い捨ての長時間比較を行う。モデルの永続性をハーネス状態として扱わない。"
+      },
+      "tradeoffs": [
+        {
+          "en": "run a disposable, harness-owned long-horizon comparison with explicit persistence, recovery, cost, and task-success gates; do not treat model persistence as harness state",
+          "ja": "明示的な永続化・復旧・コスト・タスク成功のゲートを設け、ハーネスが状態を所有する使い捨ての長時間比較を行う。モデルの永続性をハーネス状態として扱わない。"
+        },
+        {
+          "en": "named launch claims are vendor-reported, access and reproducibility are unsettled, and no local outcome comparison exists",
+          "ja": "名前付きローンチの主張はベンダー報告であり、利用可能性と再現性は未確定で、ローカル結果の比較も存在しない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "openai-gpt-6-3-astra"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 91,
+            "adoption": 20,
+            "fit": 70,
+            "confidence": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "amd-moat",
+      "name": {
+        "en": "AMD MOAT",
+        "ja": "AMD MOAT"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 86,
+        "adoption": 25,
+        "fit": 76,
+        "confidence": 55
+      },
+      "recommendation": {
+        "en": "WATCH; watch the implementation and test bounded ROCm workflows before considering any production adoption",
+        "ja": "WATCH。実装の動向を追い、本番導入を検討する前に、範囲を限定したROCmワークフローで検証する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "watch the implementation and test bounded ROCm workflows before considering any production adoption",
+          "ja": "実装の動向を追い、本番導入を検討する前に、範囲を限定したROCmワークフローで検証する。"
+        },
+        {
+          "en": "ecosystem visibility is not independent evidence of serving reliability, portability, or value",
+          "ja": "エコシステム上の可視性は、サービス提供の信頼性・移植性・価値を示す独立した証拠ではない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "amd-rocm-moat",
+          "amd-ecosystem-moat"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 86,
+            "adoption": 25,
+            "fit": 76,
+            "confidence": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "relai-agent-eval-loop",
+      "name": {
+        "en": "RELAI Agent Eval Loop",
+        "ja": "RELAI Agent Eval Loop"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 83,
+        "adoption": 18,
+        "fit": 80,
+        "confidence": 68
+      },
+      "recommendation": {
+        "en": "PILOT; pilot a small evaluator-owned loop with held-out tasks, merge-state assertions, reviewer disagreement, cost, and false-acceptance gates",
+        "ja": "PILOT。未見タスク、マージ状態のアサーション、レビュアー間の不一致、コスト、誤受入れのゲートを備えた小規模な評価者所有ループを試す。"
+      },
+      "tradeoffs": [
+        {
+          "en": "pilot a small evaluator-owned loop with held-out tasks, merge-state assertions, reviewer disagreement, cost, and false-acceptance gates",
+          "ja": "未見タスク、マージ状態のアサーション、レビュアー間の不一致、コスト、誤受入れのゲートを備えた小規模な評価者所有ループを試す。"
+        },
+        {
+          "en": "RELAI and MergeReady-Bench are first-party/author-run evidence; no local reproduction or broad adoption proof exists",
+          "ja": "RELAIとMergeReady-Benchは一次資料・著者実施の証拠であり、ローカル再現も広範な採用実績の裏付けもない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "relai-ai-repo",
+          "relai-ai-paper"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 83,
+            "adoption": 18,
+            "fit": 80,
+            "confidence": 68
+          }
+        }
+      ]
+    },
+    {
+      "id": "elephant-goldfish-model",
+      "name": {
+        "en": "Elephant-Goldfish Model",
+        "ja": "Elephant-Goldfish Model"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 79,
+        "adoption": 12,
+        "fit": 72,
+        "confidence": 52
+      },
+      "recommendation": {
+        "en": "WATCH; watch as a sibling review-control implementation and compare its criteria to outcome evaluation without counting it as outcome evidence",
+        "ja": "WATCH。姉妹的なレビュー制御実装として追跡し、その基準を成果評価と比較する。ただし成果の証拠としては数えない。"
+      },
+      "tradeoffs": [
+        {
+          "en": "watch as a sibling review-control implementation and compare its criteria to outcome evaluation without counting it as outcome evidence",
+          "ja": "姉妹的なレビュー制御実装として追跡し、その基準を成果評価と比較する。ただし成果の証拠としては数えない。"
+        },
+        {
+          "en": "review control can expose omissions, but it does not independently establish accepted-task outcomes or benchmark validity",
+          "ja": "レビュー制御は見落としを明らかにできるが、受入れタスクの成果やベンチマークの妥当性を独立に証明するものではない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "google-elephant-goldfish-model"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 79,
+            "adoption": 12,
+            "fit": 72,
+            "confidence": 52
+          }
+        }
+      ]
+    },
+    {
+      "id": "adherebench",
+      "name": {
+        "en": "AdhereBench",
+        "ja": "AdhereBench"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 81,
+        "adoption": 16,
+        "fit": 78,
+        "confidence": 60
+      },
+      "recommendation": {
+        "en": "WATCH; watch and calibrate adherence criteria against deterministic behavior and human labels before a bounded local pilot",
+        "ja": "WATCH。限定的なローカル試行に入る前に、決定論的な挙動と人手ラベルに照らして遵守基準を確認・調整する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "watch and calibrate adherence criteria against deterministic behavior and human labels before a bounded local pilot",
+          "ja": "限定的なローカル試行に入る前に、決定論的な挙動と人手ラベルに照らして遵守基準を確認・調整する。"
+        },
+        {
+          "en": "reported adherence gains remain benchmark-scoped and are not independently reproduced",
+          "ja": "報告された遵守率の向上はベンチマークの範囲に限られ、独立した再現は行われていない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "adherebench-paper"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 81,
+            "adoption": 16,
+            "fit": 78,
+            "confidence": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "rewind",
+      "name": {
+        "en": "Rewind",
+        "ja": "Rewind"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 75,
+        "adoption": 22,
+        "fit": 68,
+        "confidence": 58
+      },
+      "recommendation": {
+        "en": "WATCH; test reversible history only on disposable data with byte-exact recovery, effect settlement, privacy deletion, and end-to-end task gates",
+        "ja": "WATCH。使い捨てデータだけを対象に、バイト単位の復旧、作用の確定、プライバシー削除、エンドツーエンドのタスク評価のゲートを設けて可逆履歴を試す。"
+      },
+      "tradeoffs": [
+        {
+          "en": "test reversible history only on disposable data with byte-exact recovery, effect settlement, privacy deletion, and end-to-end task gates",
+          "ja": "使い捨てデータだけを対象に、バイト単位の復旧、作用の確定、プライバシー削除、エンドツーエンドのタスク評価のゲートを設けて可逆履歴を試す。"
+        },
+        {
+          "en": "history capture and replay can increase privacy and state-integrity risk; product value is unverified",
+          "ja": "履歴の取得と再生はプライバシーと状態整合性のリスクを高め得るうえ、プロダクト価値は未検証である。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "antonettesk-rewind"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 75,
+            "adoption": 22,
+            "fit": 68,
+            "confidence": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "neptunememory",
+      "name": {
+        "en": "NeptuneMemory",
+        "ja": "NeptuneMemory"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 84,
+        "adoption": 16,
+        "fit": 82,
+        "confidence": 62
+      },
+      "recommendation": {
+        "en": "PILOT; pilot graph-context retrieval with provenance, freshness, deletion, conflict, and cross-tool consistency checks",
+        "ja": "PILOT。出所、鮮度、削除、競合、ツール間整合性を確認する検査を備えたグラフコンテキスト検索を試す。"
+      },
+      "tradeoffs": [
+        {
+          "en": "pilot graph-context retrieval with provenance, freshness, deletion, conflict, and cross-tool consistency checks",
+          "ja": "出所、鮮度、削除、競合、ツール間整合性を確認する検査を備えたグラフコンテキスト検索を試す。"
+        },
+        {
+          "en": "graph context is not outcome-learned procedural memory, and managed availability does not prove task improvement",
+          "ja": "グラフコンテキストは成果から学習した手続き的メモリではなく、管理型サービスとして提供されてもタスク改善の証明にはならない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "aws-neptune-memory-announcement",
+          "aws-neptune-memory"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 84,
+            "adoption": 16,
+            "fit": 82,
+            "confidence": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "ampup-memory",
+      "name": {
+        "en": "AmpUp Memory",
+        "ja": "AmpUp Memory"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 78,
+        "adoption": 14,
+        "fit": 74,
+        "confidence": 55
+      },
+      "recommendation": {
+        "en": "WATCH; watch learned-procedural outcome memory and require held-out replay, stale-procedure correction, rollback, and cost gates",
+        "ja": "WATCH。成果から学習した手続き的メモリとして追跡し、未見データでの再生、古い手順の修正、ロールバック、コストのゲートを必須にする。"
+      },
+      "tradeoffs": [
+        {
+          "en": "watch learned-procedural outcome memory and require held-out replay, stale-procedure correction, rollback, and cost gates",
+          "ja": "成果から学習した手続き的メモリとして追跡し、未見データでの再生、古い手順の修正、ロールバック、コストのゲートを必須にする。"
+        },
+        {
+          "en": "benchmark claims are project-reported and should not be merged with graph-context memory semantics",
+          "ja": "ベンチマークの主張はプロジェクト側の報告であり、グラフコンテキスト・メモリの意味論と混同してはならない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "a79-ai-ampup-memory",
+          "ampup-memory-benchmark"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 78,
+            "adoption": 14,
+            "fit": 74,
+            "confidence": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "pandra",
+      "name": {
+        "en": "Pandra",
+        "ja": "Pandra"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [],
+      "scores": {
+        "frontier": 80,
+        "adoption": 18,
+        "fit": 78,
+        "confidence": 60
+      },
+      "recommendation": {
+        "en": "WATCH; watch as an agent packaging/isolation implementation and test boundary escape, lifecycle recovery, and review burden in a disposable environment",
+        "ja": "WATCH。エージェントのパッケージ化・隔離実装として追跡し、使い捨て環境で境界逸脱、ライフサイクル復旧、レビュー負荷を検証する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "watch as an agent packaging/isolation implementation and test boundary escape, lifecycle recovery, and review burden in a disposable environment",
+          "ja": "エージェントのパッケージ化・隔離実装として追跡し、使い捨て環境で境界逸脱、ライフサイクル復旧、レビュー負荷を検証する。"
+        },
+        {
+          "en": "packaging and isolation can improve control surfaces without proving accepted-work quality or operational maturity",
+          "ja": "パッケージ化と隔離は制御面を改善し得るが、受入れ成果の品質や運用成熟度を証明するものではない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "pandra-io-pandra"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 80,
+            "adoption": 18,
+            "fit": 78,
+            "confidence": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent-system-evaluation-beyond-final-test-passing",
+      "name": {
+        "en": "Agent-system evaluation beyond final test passing",
+        "ja": "最終test通過を越えるagent-system評価"
+      },
+      "kind": "concept",
+      "atlasTermIds": [
+        "eval-evaluation"
+      ],
+      "scores": {
+        "frontier": 87,
+        "adoption": 22,
+        "fit": 90,
+        "confidence": 70
+      },
+      "recommendation": {
+        "en": "PILOT; pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone",
+        "ja": "PILOT。最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。"
+      },
+      "tradeoffs": [
+        {
+          "en": "pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone",
+          "ja": "最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。"
+        },
+        {
+          "en": "RELAI/MergeReady-Bench and AdhereBench provide two independent organizations, but both remain benchmark-scoped; EGM is sibling review control, not outcome evidence",
+          "ja": "RELAI／MergeReady-BenchとAdhereBenchは2つの独立組織による証拠だが、いずれもベンチマークの範囲に限られる。EGMは姉妹的なレビュー制御であり、成果の証拠ではない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No Stangyode workload has reproduced the claimed outcome or measured local operational fit.",
+          "ja": "Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "adherebench-paper"
+        ],
+        "collectedAt": "2026-12-12",
+        "method": {
+          "en": "Reviewed the named first-party sources and kept publisher claims separate from independent outcome evidence; no software or benchmark was installed or reproduced.",
+          "ja": "名前付き一次情報を確認し、発行者の主張と独立した成果証拠を分離した。software・benchmarkは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": {
+            "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
+            "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 87,
+            "adoption": 22,
+            "fit": 90,
+            "confidence": 70
+          }
+        }
+      ],
+      "implementations": [
+        {
+          "name": "RELAI / MergeReady-Bench",
+          "vendor": "RELAI",
+          "organizationId": "relai-ai",
+          "access": "public evaluator loop and merge-state benchmark",
+          "sourceIds": [
+            "relai-ai-repo",
+            "relai-ai-paper"
+          ]
+        },
+        {
+          "name": "AdhereBench",
+          "vendor": "University of Alberta paper authors",
+          "organizationId": "university-of-alberta",
+          "access": "benchmark and evaluation artifact described in the paper (no public implementation established)",
+          "sourceIds": [
+            "adherebench-paper"
+          ]
         }
       ]
     }

@@ -334,5 +334,11 @@
     "label": "radar-daily-2026-12-11",
     "en": "Daily Radar published update: broad attention discovery succeeded across all three feeds and three broad GitHub queries; 70 current fetch mentions retained 1,308 rolling-store mentions, 65 rolling-72-hour mentions, 221 repositories, and 17 active repositories. Fixed-query GitHub discovery failed on public rate limiting after four of seven queries and cleared current signals. Stage 2 accounted exactly once for 38 material Stage 1 objects, while the publication scrape added eight unaccounted mention IDs without dropping briefing items, so pipeline health remains partial. FreeHand enters isolated bounded PILOT and becomes the fourth implementation of the unchanged harness-engineering PILOT category. Progressive capability discovery plus programmatic tool execution becomes a two-implementation read-only PILOT category. No existing score or status and no Core Atlas record changed.",
     "ja": "日次Radar公開更新：広範attention discoveryは3件のfeedと3件の広範GitHub queryをすべて成功し、今回取得mention 70件、rolling store mention 1,308件、rolling 72時間mention 65件、repository 221件、active repository 17件を保持。固定GitHub discoveryは7 query中4件後に公開rate limitで失敗し、現在signalを消去。Stage 2はStage 1の重要object 38件を重複なくaccountingしたが、公開用scrapeはbriefing itemを削除せず未accounting mention ID 8件を追加したためpipeline healthはpartial。FreeHandを隔離・限定PILOTへ追加し、score・status不変のharness-engineering PILOT categoryの4件目の実装とする。progressive capability discoveryとprogrammatic tool実行を2実装のread-only PILOT category化。既存score・statusおよびCore Atlas記録は変更しない。"
+  },
+  {
+    "date": "2026-12-12",
+    "label": "radar-daily-2026-12-12",
+    "en": "Daily Radar: GPT-6.3 Astra, NeptuneMemory, and RELAI enter bounded PILOT; AMD MOAT, Elephant-Goldfish Model, AdhereBench, Rewind, AmpUp Memory, and Pandra enter WATCH; evaluation beyond final test passing becomes one two-organization PILOT category. Pipeline health remains partial, fixed-query GitHub failed after 6/7, and Core Atlas is unchanged.",
+    "ja": "日次レーダー：GPT-6.3 Astra、NeptuneMemory、RELAIを限定PILOTへ追加。AMD MOAT、Elephant-Goldfish Model、AdhereBench、Rewind、AmpUp Memory、PandraをWATCHへ追加。最終test通過を越える評価を2組織のPILOT categoryとして1件追加。パイプライン健全性はpartial、固定query GitHubは7件中6件後に失敗し、Core Atlasは不変。"
   }
 ]

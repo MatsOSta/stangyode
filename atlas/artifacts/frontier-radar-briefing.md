@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-11T07:08:20.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-12T07:08:20.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 23; last failure rate_limit at 2026-12-11T07:08:20.000Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 23; last failure validation at 2026-12-11T07:08:20.000Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 24; last failure rate_limit at 2026-12-12T07:08:20.000Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 24; last failure rate_limit at 2026-12-12T07:08:20.000Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after four of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件中4件後にrate limitへ到達。現在signalを消去し、過去結果をcurrentとして提示しない。
+- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after six of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件中6件の実行後にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -156,6 +156,19 @@ As of / 基準時刻: 2026-12-11T07:08:20.000Z; cadence / 頻度: daily; data / 
 - [Cloudflare Code Mode documentation](https://developers.cloudflare.com/agents/tools/codemode/): relevant; checked 2026-12-11; source cloudflare-code-mode-docs
 - [MCP client best practices: progressive discovery and programmatic tool calling](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices): relevant; checked 2026-12-11; source mcp-client-progressive-tools
 - [AI SDK Code Mode](https://ai-sdk.dev/docs/ai-sdk-core/code-mode): relevant; checked 2026-12-11; source vercel-ai-sdk-code-mode
+- [OpenAI GPT-6.3 Astra launch](https://openai.com/index/introducing-gpt-6-3-astra/): relevant; checked 2026-12-12; source openai-gpt-6-3-astra
+- [AMD ROCm MOAT announcement](https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html): relevant; checked 2026-12-12; source amd-rocm-moat
+- [AMD-Ecosystem MOAT repository](https://github.com/AMD-Ecosystem/moat): relevant; checked 2026-12-12; source amd-ecosystem-moat
+- [RELAI and MergeReady-Bench repository](https://github.com/relai-ai/agent-eval-loop): relevant; checked 2026-12-12; source relai-ai-repo
+- [RELAI evaluation paper, arXiv 2612.02506](https://arxiv.org/abs/2612.02506): relevant; checked 2026-12-12; source relai-ai-paper
+- [Google Elephant-Goldfish Model repository](https://github.com/google/elephant-goldfish-model): relevant; checked 2026-12-12; source google-elephant-goldfish-model
+- [AdhereBench, arXiv 2612.12229](https://arxiv.org/abs/2612.12229): relevant; checked 2026-12-12; source adherebench-paper
+- [antonettesk Rewind repository](https://github.com/antonettesk/rewind): relevant; checked 2026-12-12; source antonettesk-rewind
+- [AWS Neptune Memory announcement](https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune): relevant; checked 2026-12-12; source aws-neptune-memory-announcement
+- [AWS NeptuneMemory repository](https://github.com/aws/neptune-memory): relevant; checked 2026-12-12; source aws-neptune-memory
+- [A79-ai AmpUp Memory repository](https://github.com/A79-ai/ampup-memory): relevant; checked 2026-12-12; source a79-ai-ampup-memory
+- [AmpUp Memory benchmark README](https://github.com/A79-ai/ampup-memory/blob/main/benchmarks/README.md): relevant; checked 2026-12-12; source ampup-memory-benchmark
+- [Pandra repository](https://github.com/pandra-io/pandra): relevant; checked 2026-12-12; source pandra-io-pandra
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -472,11 +485,26 @@ Evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, 
 - `progressive tool discovery programmatic tool calling first-party implementation authorization sandbox`
 - `Cloudflare Code Mode Vercel AI SDK Code Mode MCP client guidance comparison limitations`
 
+### Dec 12 named systems, memory boundaries, and evaluation beyond final tests / 12月12日の名前付きsystem、memory境界、最終testを越える評価
+Named evidence adds bounded Astra, NeptuneMemory, and RELAI pilots; AMD MOAT, EGM, AdhereBench, Rewind, AmpUp Memory, and Pandra remain WATCH. One two-organization evaluation category is added; EGM remains review-control evidence only. / 名前付き証拠からAstra、NeptuneMemory、RELAIを限定PILOTへ追加し、AMD MOAT、EGM、AdhereBench、Rewind、AmpUp Memory、PandraはWATCHに維持。2組織の評価categoryを1件追加し、EGMはreview-control証拠に限定。
+
+Targets: gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing
+
+Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo, relai-ai-paper, google-elephant-goldfish-model, adherebench-paper, antonettesk-rewind, aws-neptune-memory-announcement, aws-neptune-memory, a79-ai-ampup-memory, ampup-memory-benchmark, pandra-io-pandra
+
+- `GPT-6.3 Astra OpenAI official launch persistent mode harness state`
+- `AMD ROCm MOAT AMD-Ecosystem moat implementation`
+- `RELAI Agent Eval Loop MergeReady-Bench AdhereBench evaluation`
+- `Elephant-Goldfish Model review control AdhereBench`
+- `Rewind reversible context tool effect integrity`
+- `NeptuneMemory AmpUp Memory graph context learned procedural memory`
+- `Pandra agent packaging isolation adoption benchmark`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -513,6 +541,8 @@ Evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, 
 - editorial-decision; bounded-agentic-delivery, executable-trace-failure-analysis: Strengthen bounded agentic delivery with Warp Factories, Strands Factory, and Machinist; add executable trace-failure analysis at PILOT with four independent implementation families. Keep all existing scores and statuses unchanged and make no Core Atlas promotion. / bounded agentic deliveryへWarp Factories、Strands Factory、Machinistを追加して補強し、4件の独立実装群を持つexecutable trace-failure analysisをPILOTで追加する。既存score・statusはすべて維持し、Core Atlasへは昇格しない。; evidence: warp-factories-how-it-works, strands-factory-launch, machinist-factory-controlled-trial, nvidia-autofa-repo, nvidia-autofa-launch, microsoft-agentrx-repo, trajdebug-repo, mast-failure-taxonomy-repo
 - material-finding; freehand, agent-harness-engineering, progressive-programmatic-tool-execution: Harness policy remains model- and workload-dependent: FreeHand makes a measured minimal policy concrete but does not establish a universal winner. Progressive discovery plus programmatic execution has independent Cloudflare and Vercel implementations and official MCP convergence, while authorization and task-success evidence remain uneven. / harness policyはmodel・workload依存のまま。FreeHandは測定された最小policyを具体化するが普遍的勝者は確立しない。progressive discoveryとprogrammatic executionはCloudflare・Vercelの独立実装とMCP公式収束を持つ一方、authorization・task-success証拠は不均一。; evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, cloudflare-code-mode-mcp, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
 - editorial-decision; freehand, agent-harness-engineering, progressive-programmatic-tool-execution: Add FreeHand as an isolated bounded PILOT and as an implementation of the existing harness-engineering category without changing that category’s score or status. Create a two-implementation progressive capability discovery and programmatic execution PILOT category for read-only fan-out. Do not promote Core Atlas. / FreeHandを隔離・限定PILOTとして追加し、既存harness-engineering categoryへ実装追加するがcategory score・statusは変更しない。2実装のprogressive capability discovery・programmatic execution categoryをread-only fan-out限定PILOTで作成。Core Atlasへは昇格しない。; evidence: freehand-project, freehand-reproducibility-issue, cloudflare-code-mode-docs, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
+- material-finding; agent-system-evaluation-beyond-final-test-passing, gpt-6-3-astra, neptunememory: The Dec 12 scrape is partial: 2/3 hype feeds succeeded, all 3 broad GitHub queries succeeded, the hacker-news-ai feed failed, and the later scrape retained 50 fresh and 1,314 total mentions across 224 repositories with 18 active. Fixed-query GitHub failed after 6/7 due rate limit and current results were cleared. Stage 2 accounts for 35 items: 9 investigate, 19 monitor, 6 outside, 1 inaccessible, 0 duplicates. / 12月12日のscrapeはpartial：hype feedは3件中2件成功、広範GitHub queryは3件すべて成功、hacker-news-ai feedは失敗。後続scrapeはfresh 50件、保持mention 1,314件、repository 224件、active 18件。固定query GitHubは7件中6件後にrate limitで失敗し、current結果を消去。Stage 2は35件をinvestigate 9、monitor 19、outside 6、inaccessible 1、duplicates 0としてaccount。; evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo, relai-ai-paper, google-elephant-goldfish-model, adherebench-paper, antonettesk-rewind, aws-neptune-memory-announcement, aws-neptune-memory, a79-ai-ampup-memory, ampup-memory-benchmark, pandra-io-pandra
+- editorial-decision; gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing: Add nine named Radar entities with conservative attention, value, readiness, and confidence scores; add exactly one durable evaluation category at bounded PILOT using two organizations, keep EGM out of outcome evidence, strengthen existing categories without score/status churn, and do not change Core Atlas. / 保守的なattention・value・readiness・confidence scoreで9件の名前付きRadar entityを追加。2組織を根拠に限定PILOTのdurable evaluation categoryを1件だけ追加し、EGMを成果証拠から除外。既存categoryはscore・statusを変えず補強し、Core Atlasは変更しない。; evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo, relai-ai-paper, google-elephant-goldfish-model, adherebench-paper, antonettesk-rewind, aws-neptune-memory-announcement, aws-neptune-memory, a79-ai-ampup-memory, ampup-memory-benchmark, pandra-io-pandra
 
 ## Signals / シグナル
 
@@ -1359,18 +1389,138 @@ Evidence: freehand-project, freehand-reproducibility-issue, transharness-paper, 
 - History / 履歴:
   - 2026-12-11: Spawned as a bounded PILOT category after independent Cloudflare and Vercel implementations converged with MCP guidance on deferred discovery plus sandboxed programmatic calls. / Cloudflare・Vercelの独立実装とMCP指針がdeferred discoveryとsandboxed programmatic callへ収束したため、限定PILOT category化。
 
+### GPT-6.3 Astra / GPT-6.3 Astra
+- Adoption stage / 導入段階: PILOT (20/100)
+- Scores / スコア: frontier 91, fit 70, confidence 48
+- Recommendation / 推奨: PILOT; run a disposable, harness-owned long-horizon comparison with explicit persistence, recovery, cost, and task-success gates; do not treat model persistence as harness state / PILOT。明示的な永続化・復旧・コスト・タスク成功のゲートを設け、ハーネスが状態を所有する使い捨ての長時間比較を行う。モデルの永続性をハーネス状態として扱わない。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - run a disposable, harness-owned long-horizon comparison with explicit persistence, recovery, cost, and task-success gates; do not treat model persistence as harness state / 明示的な永続化・復旧・コスト・タスク成功のゲートを設け、ハーネスが状態を所有する使い捨ての長時間比較を行う。モデルの永続性をハーネス状態として扱わない。
+  - named launch claims are vendor-reported, access and reproducibility are unsettled, and no local outcome comparison exists / 名前付きローンチの主張はベンダー報告であり、利用可能性と再現性は未確定で、ローカル結果の比較も存在しない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### AMD MOAT / AMD MOAT
+- Adoption stage / 導入段階: WATCH (25/100)
+- Scores / スコア: frontier 86, fit 76, confidence 55
+- Recommendation / 推奨: WATCH; watch the implementation and test bounded ROCm workflows before considering any production adoption / WATCH。実装の動向を追い、本番導入を検討する前に、範囲を限定したROCmワークフローで検証する。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - watch the implementation and test bounded ROCm workflows before considering any production adoption / 実装の動向を追い、本番導入を検討する前に、範囲を限定したROCmワークフローで検証する。
+  - ecosystem visibility is not independent evidence of serving reliability, portability, or value / エコシステム上の可視性は、サービス提供の信頼性・移植性・価値を示す独立した証拠ではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### RELAI Agent Eval Loop / RELAI Agent Eval Loop
+- Adoption stage / 導入段階: PILOT (18/100)
+- Scores / スコア: frontier 83, fit 80, confidence 68
+- Recommendation / 推奨: PILOT; pilot a small evaluator-owned loop with held-out tasks, merge-state assertions, reviewer disagreement, cost, and false-acceptance gates / PILOT。未見タスク、マージ状態のアサーション、レビュアー間の不一致、コスト、誤受入れのゲートを備えた小規模な評価者所有ループを試す。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - pilot a small evaluator-owned loop with held-out tasks, merge-state assertions, reviewer disagreement, cost, and false-acceptance gates / 未見タスク、マージ状態のアサーション、レビュアー間の不一致、コスト、誤受入れのゲートを備えた小規模な評価者所有ループを試す。
+  - RELAI and MergeReady-Bench are first-party/author-run evidence; no local reproduction or broad adoption proof exists / RELAIとMergeReady-Benchは一次資料・著者実施の証拠であり、ローカル再現も広範な採用実績の裏付けもない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### Elephant-Goldfish Model / Elephant-Goldfish Model
+- Adoption stage / 導入段階: WATCH (12/100)
+- Scores / スコア: frontier 79, fit 72, confidence 52
+- Recommendation / 推奨: WATCH; watch as a sibling review-control implementation and compare its criteria to outcome evaluation without counting it as outcome evidence / WATCH。姉妹的なレビュー制御実装として追跡し、その基準を成果評価と比較する。ただし成果の証拠としては数えない。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - watch as a sibling review-control implementation and compare its criteria to outcome evaluation without counting it as outcome evidence / 姉妹的なレビュー制御実装として追跡し、その基準を成果評価と比較する。ただし成果の証拠としては数えない。
+  - review control can expose omissions, but it does not independently establish accepted-task outcomes or benchmark validity / レビュー制御は見落としを明らかにできるが、受入れタスクの成果やベンチマークの妥当性を独立に証明するものではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### AdhereBench / AdhereBench
+- Adoption stage / 導入段階: WATCH (16/100)
+- Scores / スコア: frontier 81, fit 78, confidence 60
+- Recommendation / 推奨: WATCH; watch and calibrate adherence criteria against deterministic behavior and human labels before a bounded local pilot / WATCH。限定的なローカル試行に入る前に、決定論的な挙動と人手ラベルに照らして遵守基準を確認・調整する。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - watch and calibrate adherence criteria against deterministic behavior and human labels before a bounded local pilot / 限定的なローカル試行に入る前に、決定論的な挙動と人手ラベルに照らして遵守基準を確認・調整する。
+  - reported adherence gains remain benchmark-scoped and are not independently reproduced / 報告された遵守率の向上はベンチマークの範囲に限られ、独立した再現は行われていない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### Rewind / Rewind
+- Adoption stage / 導入段階: WATCH (22/100)
+- Scores / スコア: frontier 75, fit 68, confidence 58
+- Recommendation / 推奨: WATCH; test reversible history only on disposable data with byte-exact recovery, effect settlement, privacy deletion, and end-to-end task gates / WATCH。使い捨てデータだけを対象に、バイト単位の復旧、作用の確定、プライバシー削除、エンドツーエンドのタスク評価のゲートを設けて可逆履歴を試す。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - test reversible history only on disposable data with byte-exact recovery, effect settlement, privacy deletion, and end-to-end task gates / 使い捨てデータだけを対象に、バイト単位の復旧、作用の確定、プライバシー削除、エンドツーエンドのタスク評価のゲートを設けて可逆履歴を試す。
+  - history capture and replay can increase privacy and state-integrity risk; product value is unverified / 履歴の取得と再生はプライバシーと状態整合性のリスクを高め得るうえ、プロダクト価値は未検証である。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### NeptuneMemory / NeptuneMemory
+- Adoption stage / 導入段階: PILOT (16/100)
+- Scores / スコア: frontier 84, fit 82, confidence 62
+- Recommendation / 推奨: PILOT; pilot graph-context retrieval with provenance, freshness, deletion, conflict, and cross-tool consistency checks / PILOT。出所、鮮度、削除、競合、ツール間整合性を確認する検査を備えたグラフコンテキスト検索を試す。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - pilot graph-context retrieval with provenance, freshness, deletion, conflict, and cross-tool consistency checks / 出所、鮮度、削除、競合、ツール間整合性を確認する検査を備えたグラフコンテキスト検索を試す。
+  - graph context is not outcome-learned procedural memory, and managed availability does not prove task improvement / グラフコンテキストは成果から学習した手続き的メモリではなく、管理型サービスとして提供されてもタスク改善の証明にはならない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### AmpUp Memory / AmpUp Memory
+- Adoption stage / 導入段階: WATCH (14/100)
+- Scores / スコア: frontier 78, fit 74, confidence 55
+- Recommendation / 推奨: WATCH; watch learned-procedural outcome memory and require held-out replay, stale-procedure correction, rollback, and cost gates / WATCH。成果から学習した手続き的メモリとして追跡し、未見データでの再生、古い手順の修正、ロールバック、コストのゲートを必須にする。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - watch learned-procedural outcome memory and require held-out replay, stale-procedure correction, rollback, and cost gates / 成果から学習した手続き的メモリとして追跡し、未見データでの再生、古い手順の修正、ロールバック、コストのゲートを必須にする。
+  - benchmark claims are project-reported and should not be merged with graph-context memory semantics / ベンチマークの主張はプロジェクト側の報告であり、グラフコンテキスト・メモリの意味論と混同してはならない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### Pandra / Pandra
+- Adoption stage / 導入段階: WATCH (18/100)
+- Scores / スコア: frontier 80, fit 78, confidence 60
+- Recommendation / 推奨: WATCH; watch as an agent packaging/isolation implementation and test boundary escape, lifecycle recovery, and review burden in a disposable environment / WATCH。エージェントのパッケージ化・隔離実装として追跡し、使い捨て環境で境界逸脱、ライフサイクル復旧、レビュー負荷を検証する。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - watch as an agent packaging/isolation implementation and test boundary escape, lifecycle recovery, and review burden in a disposable environment / エージェントのパッケージ化・隔離実装として追跡し、使い捨て環境で境界逸脱、ライフサイクル復旧、レビュー負荷を検証する。
+  - packaging and isolation can improve control surfaces without proving accepted-work quality or operational maturity / パッケージ化と隔離は制御面を改善し得るが、受入れ成果の品質や運用成熟度を証明するものではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
+### Agent-system evaluation beyond final test passing / 最終test通過を越えるagent-system評価
+- Adoption stage / 導入段階: PILOT (22/100)
+- Scores / スコア: frontier 87, fit 90, confidence 70
+- Recommendation / 推奨: PILOT; pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone / PILOT。最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。
+- Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
+- Trade-offs / トレードオフ:
+  - pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone / 最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。
+  - RELAI/MergeReady-Bench and AdhereBench provide two independent organizations, but both remain benchmark-scoped; EGM is sibling review control, not outcome evidence / RELAI／MergeReady-BenchとAdhereBenchは2つの独立組織による証拠だが、いずれもベンチマークの範囲に限られる。EGMは姉妹的なレビュー制御であり、成果の証拠ではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-12
+- History / 履歴:
+  - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+
 ## GitHub discovery input / GitHub発見入力
 
 Public observation input only. Living candidates live in discovery-candidates.json. Absence of a repository is not a negative finding. Queries may be phenomenon-based and need not match Core Atlas terms. / 公開観測の入力のみ。生きた候補は discovery-candidates.json にある。リポジトリがないことは否定的発見ではない。クエリは現象ベースでよく、コア・アトラス用語と一致する必要はない。
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (not-collected)
+- typed-decision-models: typed probabilistic decision model System One (failed)
 - agent-skills: topic:agent-skills (collected)
-- mcp-apps: topic:mcp-apps (failed)
+- mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
 - agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (not-collected)
+- ponytail: ponytail (collected)
 - caveman: caveman (collected)
 
 Collected signals / 収集済みシグナル: 0
