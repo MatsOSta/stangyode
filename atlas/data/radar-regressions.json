@@ -342,16 +342,20 @@
       "id": "continuous-verification-independent-implementations",
       "type": "category-evidence-threshold",
       "signalId": "continuous-behavioral-verification",
-      "minimumIndependentOrganizations": 3,
+      "minimumIndependentOrganizations": 5,
       "requiredOrganizationIds": [
         "trail-of-bits",
         "pepealonso95-tdad",
-        "cyberarena-research"
+        "cyberarena-research",
+        "h3xar0n-secure-tdd",
+        "cloudflare"
       ],
       "requiredSourceIds": [
         "regression-hunt-repo",
         "tdad-paper",
-        "cyberarena-paper"
+        "cyberarena-paper",
+        "secure-tdd-agent-framework",
+        "cloudflare-security-audit-skill"
       ]
     },
     {
@@ -574,6 +578,14 @@
         "relai-ai-paper",
         "adherebench-paper"
       ]
+    },
+    {
+      "id": "superpowers-benchmark-harness-category-split",
+      "type": "named-category-split",
+      "namedEntityId": "superpowers-benchmark",
+      "categoryId": "agent-harness-engineering",
+      "competitorSourceId": "harness2-paper",
+      "expectedCategoryStage": "pilot"
     }
   ]
 }

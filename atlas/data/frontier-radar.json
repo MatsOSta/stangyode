@@ -9,36 +9,36 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-11",
+    "snapshot": "2026-12-13",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-12T07:08:20.000Z",
+    "asOf": "2026-12-13T07:03:15.843Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-12T07:08:20.000Z",
+        "lastAttemptAt": "2026-12-13T07:03:15.843Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 24,
+        "failureStreak": 25,
         "lastFailure": {
-          "at": "2026-12-12T07:08:20.000Z",
+          "at": "2026-12-13T07:03:15.843Z",
           "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-12T07:08:20.000Z",
+        "lastAttemptAt": "2026-12-13T07:03:15.843Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 24,
+        "failureStreak": 25,
         "lastFailure": {
-          "at": "2026-12-12T07:08:20.000Z",
+          "at": "2026-12-13T07:03:15.843Z",
           "class": "rate_limit",
           "resolved": false
         }
@@ -592,7 +592,7 @@
       },
       {
         "sourceId": "warp-factories-how-it-works",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-13",
         "outcome": "relevant"
       },
       {
@@ -677,7 +677,7 @@
       },
       {
         "sourceId": "freehand-project",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-13",
         "outcome": "relevant"
       },
       {
@@ -783,6 +783,36 @@
       {
         "sourceId": "pandra-io-pandra",
         "checkedAt": "2026-12-12",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "rhiever-superpowers-benchmark",
+        "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "obra-superpowers",
+        "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "surge-harness-benchmark",
+        "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "secure-tdd-agent-framework",
+        "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "cloudflare-security-audit-skill",
+        "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "open-factory-spec",
+        "checkedAt": "2026-12-13",
         "outcome": "relevant"
       }
     ],
@@ -1635,6 +1665,41 @@
           "NeptuneMemory AmpUp Memory graph context learned procedural memory",
           "Pandra agent packaging isolation adoption benchmark"
         ]
+      },
+      {
+        "id": "harness-regression-and-executable-controls-challenge-2026-12-13",
+        "label": {
+          "en": "Harness regression, executable controls, and factory-spec first-party and sibling challenge",
+          "ja": "harness回帰、実行可能control、factory仕様の一次情報・同等実装検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "superpowers-benchmark",
+          "agent-harness-engineering",
+          "continuous-behavioral-verification",
+          "open-factory-spec"
+        ],
+        "sourceIds": [
+          "rhiever-superpowers-benchmark",
+          "obra-superpowers",
+          "surge-harness-benchmark",
+          "freehand-project",
+          "secure-tdd-agent-framework",
+          "cloudflare-security-audit-skill",
+          "open-factory-spec",
+          "warp-factories-how-it-works"
+        ],
+        "resultSummary": {
+          "en": "Pinned Superpowers results show workflow guidance can regress with stronger Codex models, while FreeHand and Surge sibling results reverse or narrow the direction on other models and workloads; the durable action is versioned local ablation. Secure TDD and Cloudflare independently move gates, partitioning, artifact validation, and fresh verification below prompts, but neither proves deterministic vulnerability detection. OFS makes factories declarative, yet lacks independent conformance. Stage 2 accounts exactly once for 43 material items: 7 investigate, 28 monitor, 7 outside, 1 duplicate, and 0 inaccessible. The publication scrape is partial and first-sees 22 mentions after the injected run, some overlapping its supplemental sweep and some lacking targeted accounting.",
+          "ja": "固定Superpowers結果は強いCodex modelでworkflow guidanceが退行し得ることを示す一方、FreeHand・Surgeの同等結果は別model・workloadで方向を反転・縮小する。持続的対応はversion管理されたlocal ablationである。Secure TDDとCloudflareはgate、分割、artifact検証、fresh verificationをprompt外へ独立に移すが、決定論的な脆弱性検出は証明しない。OFSはfactoryを宣言化するが独立conformanceを欠く。Stage 2は重要item 43件を重複なくaccounting（investigate 7、monitor 28、outside 7、duplicate 1、inaccessible 0）。公開用scrapeはpartialで、注入run後に22 mentionをfirst-seenとし、一部はsupplemental sweepと重複、一部はtargeted accounting対象外。"
+        },
+        "queries": [
+          "Superpowers benchmark first-party methods pinned version 42 tasks 432 runs",
+          "coding-agent harness sibling comparison FreeHand Superpowers model-dependent regression",
+          "Superpowers independent counterevidence Surge harness benchmark",
+          "Secure TDD Cloudflare security audit deterministic gates fresh verification sibling implementations",
+          "Open Factory Spec conformance compatible runtime factories as code"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1712,7 +1777,9 @@
       "neptunememory",
       "ampup-memory",
       "pandra",
-      "agent-system-evaluation-beyond-final-test-passing"
+      "agent-system-evaluation-beyond-final-test-passing",
+      "superpowers-benchmark",
+      "open-factory-spec"
     ],
     "changelogEntriesChecked": [
       "v0",
@@ -1771,7 +1838,8 @@
       "radar-daily-2026-12-07",
       "radar-daily-2026-12-08",
       "radar-daily-2026-12-11",
-      "radar-daily-2026-12-12"
+      "radar-daily-2026-12-12",
+      "radar-daily-2026-12-13"
     ],
     "sensors": [
       {
@@ -1786,8 +1854,8 @@
         "id": "github-public",
         "state": "failed",
         "reason": {
-          "en": "The fixed-query public GitHub fetch hit rate limiting after six of seven queries; current signals were cleared and prior results are not presented as current.",
-          "ja": "固定queryの公開GitHub取得は7件中6件の実行後にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。"
+          "en": "The fixed-query public GitHub fetch hit rate limiting before completing any of seven queries; current signals were cleared and prior results are not presented as current.",
+          "ja": "固定queryの公開GitHub取得は7件を1件も完了する前にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。"
         }
       },
       {
@@ -2452,41 +2520,98 @@
           "en": "Add nine named Radar entities with conservative attention, value, readiness, and confidence scores; add exactly one durable evaluation category at bounded PILOT using two organizations, keep EGM out of outcome evidence, strengthen existing categories without score/status churn, and do not change Core Atlas.",
           "ja": "保守的なattention・value・readiness・confidence scoreで9件の名前付きRadar entityを追加。2組織を根拠に限定PILOTのdurable evaluation categoryを1件だけ追加し、EGMを成果証拠から除外。既存categoryはscore・statusを変えず補強し、Core Atlasは変更しない。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "superpowers-benchmark",
+          "agent-harness-engineering"
+        ],
+        "sourceIds": [
+          "rhiever-superpowers-benchmark",
+          "obra-superpowers",
+          "freehand-project",
+          "surge-harness-benchmark"
+        ],
+        "summary": {
+          "en": "Harness guidance is an empirical, model- and version-specific variable: the pinned Superpowers archive reports regressions for two stronger Codex models and improvement for a weaker one, while independent sibling comparisons show different directions. Attention and repository popularity do not establish universal value.",
+          "ja": "harness guidanceはmodel・version固有の実証変数である。固定Superpowers archiveは強いCodex model 2件で退行、弱いmodel 1件で改善を報告し、独立同等比較は異なる方向を示す。注目やrepository人気は普遍的価値を証明しない。"
+        }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "continuous-behavioral-verification",
+          "open-factory-spec"
+        ],
+        "sourceIds": [
+          "secure-tdd-agent-framework",
+          "cloudflare-security-audit-skill",
+          "open-factory-spec",
+          "warp-factories-how-it-works"
+        ],
+        "summary": {
+          "en": "Executable gates and fresh verification are converging below prompts, while factory definitions are becoming versioned configuration. Control implementation is inspectable, but security efficacy and OFS portability remain unverified.",
+          "ja": "実行可能gateとfresh verificationはprompt外へ収束し、factory定義はversion管理configurationになりつつある。control実装は検査可能だが、security有効性とOFS portabilityは未検証。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "superpowers-benchmark",
+          "agent-harness-engineering",
+          "continuous-behavioral-verification",
+          "open-factory-spec"
+        ],
+        "sourceIds": [
+          "rhiever-superpowers-benchmark",
+          "obra-superpowers",
+          "freehand-project",
+          "surge-harness-benchmark",
+          "secure-tdd-agent-framework",
+          "cloudflare-security-audit-skill",
+          "open-factory-spec"
+        ],
+        "summary": {
+          "en": "Add the Superpowers benchmark at bounded PILOT and OFS v0.1 at WATCH; strengthen existing harness-engineering and continuous-verification categories without score or status change; add no new durable category and make no Core Atlas promotion.",
+          "ja": "Superpowers benchmarkを限定PILOT、OFS v0.1をWATCHへ追加。既存harness-engineering・continuous-verification categoryをscore・status変更なしで補強し、新しい持続categoryもCore Atlas昇格も行わない。"
+        }
       }
     ],
     "pipelineHealth": {
       "status": "partial",
       "hype": {
         "status": "partial",
-        "feedsSucceeded": 2,
+        "feedsSucceeded": 3,
         "feedsExpected": 3,
-        "broadGithubQueriesSucceeded": 3,
+        "broadGithubQueriesSucceeded": 2,
         "broadGithubQueriesExpected": 3,
-        "failedSensor": "hacker-news-ai",
-        "freshMentions": 50,
-        "retainedMentions": 1314,
-        "repositories": 224,
-        "activeRepositories": 18
+        "failedSensor": "broad-llm",
+        "freshMentions": 70,
+        "retainedMentions": 1336,
+        "rolling72Mentions": 61,
+        "repositories": 225,
+        "activeRepositories": 12
       },
       "fixedGithub": {
         "status": "failed",
-        "queriesSucceeded": 6,
+        "queriesSucceeded": 0,
         "queriesExpected": 7,
         "failure": "rate_limit",
         "currentResultsCleared": true
       },
       "coverageNote": {
-        "en": "Fresh publication scrape is later than the injected briefing and the HN feed failed; do not claim full coverage.",
-        "ja": "新しいpublication scrapeは注入briefingより後で、HN feedも失敗したため、完全coverageとは主張しない。"
+        "en": "The publication scrape is later than the injected briefings, broad LLM repository discovery failed, and 22 mentions were first seen after the injected run; some overlap the supplemental sweep and some lack targeted accounting, so full coverage is not claimed.",
+        "ja": "公開用scrapeは注入briefingより後で、broad LLM repository discoveryが失敗し、注入run後に22 mentionをfirst-seenとした。一部はsupplemental sweepと重複し、一部はtargeted accounting対象外のため、完全coverageとは主張しない。"
       }
     },
     "stage2Accounting": {
-      "total": 35,
-      "investigate": 9,
-      "monitor": 19,
-      "outside": 6,
-      "inaccessible": 1,
-      "duplicates": 0
+      "total": 43,
+      "investigate": 7,
+      "monitor": 28,
+      "outside": 7,
+      "inaccessible": 0,
+      "duplicates": 1
     }
   },
   "scoreScale": {
@@ -2966,6 +3091,18 @@
       "signalId": "agent-system-evaluation-beyond-final-test-passing",
       "stage": "pilot",
       "score": 22,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "superpowers-benchmark",
+      "stage": "pilot",
+      "score": 18,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "open-factory-spec",
+      "stage": "watch",
+      "score": 10,
       "compatibility": "unknown"
     }
   ],
@@ -6673,8 +6810,8 @@
         "confidence": 86
       },
       "recommendation": {
-        "en": "PILOT the practice through frozen artifacts, held-out tasks, cost, regression, and transfer measurements; evaluate implementations separately rather than treating “harness” as one product.",
-        "ja": "固定成果物、非公開課題、費用、回帰、transfer測定で実践をPILOT。「harness」を単一productとして扱わず実装を個別評価する。"
+        "en": "PILOT model- and version-specific harness ablations on representative local tasks; compare plain, current, minimal, and evidence-triggered policies on accepted-work quality, cost, runtime, regressions, and review burden after every material model or workflow upgrade.",
+        "ja": "代表的local taskでmodel・version固有のharness ablationをPILOTする。重要なmodel・workflow更新ごとにplain、current、minimal、evidence-triggered policyをaccepted-work品質、cost、runtime、regression、review負荷で比較する。"
       },
       "tradeoffs": [
         {
@@ -6684,6 +6821,10 @@
         {
           "en": "They measure different boundaries, rely mainly on project-run results, and do not establish that recursive changes generalize safely to production.",
           "ja": "測定境界は異なり、主にproject実施結果へ依存し、再帰変更の安全なproduction一般化は証明しない。"
+        },
+        {
+          "en": "The Superpowers archive and independent Surge and FreeHand comparisons disagree in direction across models and workloads; this is evidence for regression testing, not for a universally minimal or prescriptive harness.",
+          "ja": "Superpowers archiveと独立したSurge・FreeHand比較はmodel・workloadにより方向が一致しない。これは回帰試験の根拠であり、普遍的に最小または規範的なharnessの根拠ではない。"
         }
       ],
       "implementations": [
@@ -6745,9 +6886,12 @@
           "harness2-paper",
           "freehand-project",
           "freehand-reproducibility-issue",
-          "transharness-paper"
+          "transharness-paper",
+          "rhiever-superpowers-benchmark",
+          "obra-superpowers",
+          "surge-harness-benchmark"
         ],
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-13",
         "method": {
           "en": "Compared established harness-construction and evolution evidence with FreeHand, TransHarness, and an independent reproducibility challenge. No framework or benchmark was installed or reproduced.",
           "ja": "既存のharness構築・進化証拠をFreeHand、TransHarness、独立reproducibility challengeと比較。framework・benchmarkは導入・再現していない。"
@@ -6772,6 +6916,19 @@
           "event": {
             "en": "Added FreeHand as a fourth implementation without changing category scores or PILOT status; model and workload dependence argue for paired policy evaluation rather than a universal minimal-harness rule.",
             "ja": "FreeHandを4件目の実装として追加し、category score・PILOT状態は維持。model・workload依存のため普遍的な最小harness規則ではなく対比較policy評価を求める。"
+          },
+          "scores": {
+            "frontier": 94,
+            "adoption": 42,
+            "fit": 96,
+            "confidence": 86
+          }
+        },
+        {
+          "date": "2026-12-13",
+          "event": {
+            "en": "Strengthened without score or status change: pinned Superpowers results and independent sibling comparisons make model- and version-specific instruction regression testing a required pilot practice.",
+            "ja": "score・status変更なしで補強。固定Superpowers結果と独立同等比較により、model・version固有のinstruction回帰試験を必須PILOT practiceとする。"
           },
           "scores": {
             "frontier": 94,
@@ -7308,6 +7465,10 @@
         {
           "en": "The evidence spans different scopes, remains mainly project-run, and does not establish broad production recall; benchmark and PoC validity require adversarial audit.",
           "ja": "証拠の範囲は異なり、主にproject実施で、広範な本番recallを証明しない。benchmarkとPoCの妥当性にはadversarial監査が必要。"
+        },
+        {
+          "en": "Secure TDD and Cloudflare move invariants, work partitioning, artifact validation, and fresh verification into executable controls, but deterministic orchestration does not make probabilistic vulnerability detection deterministic.",
+          "ja": "Secure TDDとCloudflareはinvariant、作業分割、artifact検証、fresh verificationを実行可能controlへ移すが、決定論的orchestrationが確率的な脆弱性検出を決定論的にするわけではない。"
         }
       ],
       "implementations": [
@@ -7340,6 +7501,24 @@
             "cyberarena-home",
             "cyberarena-paper"
           ]
+        },
+        {
+          "name": "Secure TDD Agent Framework",
+          "vendor": "h3xar0n",
+          "organizationId": "h3xar0n-secure-tdd",
+          "access": "open inner-loop threat modeling, tests, scanners, hooks, audit logs, and bounded repair",
+          "sourceIds": [
+            "secure-tdd-agent-framework"
+          ]
+        },
+        {
+          "name": "Cloudflare security-audit skill",
+          "vendor": "Cloudflare",
+          "organizationId": "cloudflare",
+          "access": "open scripted multi-pass audit orchestration with machine-readable artifacts and fresh verification",
+          "sourceIds": [
+            "cloudflare-security-audit-skill"
+          ]
         }
       ],
       "compatibility": {
@@ -7361,9 +7540,11 @@
           "cyberarena-home",
           "cyberarena-paper",
           "openai-coding-eval-audit",
-          "patchbench-paper"
+          "patchbench-paper",
+          "secure-tdd-agent-framework",
+          "cloudflare-security-audit-skill"
         ],
-        "collectedAt": "2026-10-22",
+        "collectedAt": "2026-12-13",
         "method": {
           "en": "Compared three independently operated implementations and challenged their evidence with coding-benchmark and vulnerability-patch validity studies. No tool or benchmark was installed or reproduced.",
           "ja": "独立運営の3実装を比較し、coding benchmarkと脆弱性patch妥当性研究で証拠を反証的に検討。tool・benchmarkは導入・再現していない。"
@@ -7375,6 +7556,19 @@
           "event": {
             "en": "Spawned as a PILOT category after three independent approaches converged on behavior-focused verification while independent audits bounded benchmark and PoC claims.",
             "ja": "3つの独立approachが挙動中心検証へ収束し、独立監査がbenchmark・PoC主張を限定したためPILOT category化。"
+          },
+          "scores": {
+            "frontier": 93,
+            "adoption": 42,
+            "fit": 95,
+            "confidence": 82
+          }
+        },
+        {
+          "date": "2026-12-13",
+          "event": {
+            "en": "Added two executable-control implementations without score or status change; implementation is inspectable, while independent security recall and production benefit remain unsettled.",
+            "ja": "score・status変更なしで実行可能control実装を2件追加。実装は検査可能だが、独立したsecurity recallと本番効果は未確定。"
           },
           "scores": {
             "frontier": 93,
@@ -9617,6 +9811,144 @@
           "sourceIds": [
             "adherebench-paper"
           ]
+        }
+      ]
+    },
+    {
+      "id": "superpowers-benchmark",
+      "name": {
+        "en": "Superpowers benchmark",
+        "ja": "Superpowers benchmark"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [
+        "agent-harness",
+        "eval-evaluation"
+      ],
+      "scores": {
+        "frontier": 91,
+        "adoption": 18,
+        "fit": 96,
+        "confidence": 86
+      },
+      "recommendation": {
+        "en": "PILOT a plain-versus-current-skill ablation on representative historical Stangyode/Hermes tasks after each material model or skill upgrade; preserve pinned versions, repeated runs, accepted-work gates, cost, runtime, and failure analysis.",
+        "ja": "重要なmodel・skill更新ごとに、代表的な過去Stangyode・Hermes taskでplain対current-skill ablationをPILOTする。version固定、反復run、accepted-work gate、cost、runtime、failure分析を保持する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "The archive exposes 42 tasks, 432 scored runs, pinned Superpowers v7.0.2, public fixtures, and rerun instructions; measured direction changes across the three Codex models.",
+          "ja": "archiveは42 task、432採点run、固定Superpowers v7.0.2、公開fixture、再実行手順を公開し、測定方向は3つのCodex modelで変わる。"
+        },
+        {
+          "en": "Codex-only tasks, a small hard subset, no component ablation, and newer Superpowers releases limit generality; Surge reports a positive Superpowers result on a different model and workload.",
+          "ja": "Codex限定task、小さなhard subset、component ablation欠如、より新しいSuperpowers releaseにより一般化は限定される。Surgeは別model・workloadでSuperpowersの正の結果を報告する。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No benchmark run or plain-versus-current Stangyode task pair was reproduced locally.",
+          "ja": "benchmark runもplain対currentのStangyode task pairもlocal再現していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "rhiever-superpowers-benchmark",
+          "obra-superpowers",
+          "freehand-project",
+          "surge-harness-benchmark"
+        ],
+        "collectedAt": "2026-12-13",
+        "method": {
+          "en": "Reviewed the public benchmark archive and pinned workflow, then challenged the conclusion against independently operated FreeHand and Surge sibling comparisons. No software was installed and no run was reproduced.",
+          "ja": "公開benchmark archiveと固定workflowを確認し、独立運営のFreeHand・Surge同等比較で結論を反証的に検討。softwareは導入せずrunも再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": {
+            "en": "Added at bounded PILOT as a regression-evaluation artifact, not as evidence that Superpowers universally helps or hurts.",
+            "ja": "Superpowersが普遍的に有益・有害という証拠ではなく、回帰評価artifactとして限定PILOTへ追加。"
+          },
+          "scores": {
+            "frontier": 91,
+            "adoption": 18,
+            "fit": 96,
+            "confidence": 86
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-factory-spec",
+      "name": {
+        "en": "Open Factory Spec v0.1",
+        "ja": "Open Factory Spec v0.1"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [
+        "agent-harness",
+        "agent-runtime"
+      ],
+      "scores": {
+        "frontier": 84,
+        "adoption": 10,
+        "fit": 82,
+        "confidence": 66
+      },
+      "recommendation": {
+        "en": "WATCH; track independent conformance, compatible runtimes, schema stability, migration behavior, and portable benchmark replay before treating OFS as an adoption standard.",
+        "ja": "WATCH。OFSを採用standardと扱う前に、独立conformance、互換runtime、schema安定性、migration挙動、portable benchmark replayを追跡する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "Workers, stages, triggers, runners, governance, scorers, and benchmarks become versioned configuration rather than scattered prose.",
+          "ja": "worker、stage、trigger、runner、governance、scorer、benchmarkを散在proseではなくversion管理configurationにする。"
+        },
+        {
+          "en": "The repository is a v0.1 proposal with no independent conformance suite or compatible runtime, so factories-as-code convergence does not yet establish a portable standard.",
+          "ja": "repositoryはv0.1提案で、独立conformance suiteも互換runtimeもないため、factories-as-code収束はportable standardをまだ確立しない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No OFS definition, parser, runner, or conformance case was exercised against Stangyode.",
+          "ja": "OFS定義、parser、runner、conformance caseをStangyodeで試していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "open-factory-spec",
+          "warp-factories-how-it-works"
+        ],
+        "collectedAt": "2026-12-13",
+        "method": {
+          "en": "Reviewed the first-party v0.1 repository and compared its proposed surface with existing factory implementations. No parser, runtime, or conformance case was installed or reproduced.",
+          "ja": "一次v0.1 repositoryを確認し、提案surfaceを既存factory実装と比較。parser、runtime、conformance caseは導入・再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": {
+            "en": "Added at WATCH as a named specification proposal; no durable standard category or adoption claim is created.",
+            "ja": "名前付き仕様提案としてWATCHへ追加。持続的standard categoryやadoption主張は作成しない。"
+          },
+          "scores": {
+            "frontier": 84,
+            "adoption": 10,
+            "fit": 82,
+            "confidence": 66
+          }
         }
       ]
     }
