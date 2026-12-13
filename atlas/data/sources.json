@@ -2518,5 +2518,53 @@
       "en": "First-party Pandra agent packaging and isolation implementation; adoption and boundary evidence remain limited.",
       "ja": "Pandraのagent packaging・isolation一次実装。adoptionとboundary証拠は限定的。"
     }
+  },
+  "rhiever-superpowers-benchmark": {
+    "title": "Superpowers benchmark results and reproduction archive",
+    "url": "https://github.com/rhiever/superpowers-benchmark",
+    "note": {
+      "en": "Independent benchmark archive comparing plain Codex with a pinned Superpowers v7.0.2 workflow across 42 coding issues and 432 scored runs. It publishes tasks, scores, methods, and rerun instructions; the sample is Codex-only, the hard-task subset is small, and no component ablation is provided.",
+      "ja": "plain Codexと固定Superpowers v7.0.2 workflowを42件のcoding issue・432回の採点runで比較する独立benchmark archive。task、score、方法、再実行手順を公開するが、sampleはCodex限定でhard-task subsetは小さく、component ablationもない。"
+    }
+  },
+  "obra-superpowers": {
+    "title": "Superpowers coding-agent skills framework",
+    "url": "https://github.com/obra/superpowers",
+    "note": {
+      "en": "First-party Superpowers repository describing mandatory brainstorming, planning, TDD, subagent execution, review, and verification workflows. The benchmark tested v7.0.2; the project has since changed, so the result is version-specific.",
+      "ja": "brainstorming、planning、TDD、subagent実行、review、verificationを必須workflowとして説明するSuperpowers一次repository。benchmark対象はv7.0.2で、その後projectは変更されているため結果はversion固有。"
+    }
+  },
+  "surge-harness-benchmark": {
+    "title": "Surge AI coding-agent harness benchmark",
+    "url": "https://surgehq.ai/blog/benchmarking-coding-agent-harnesses",
+    "note": {
+      "en": "Independent sibling comparison on Opus 5.5 and sudo L7 tasks. It reports a 2.4-point Superpowers gain at roughly 1.1× cost while higher model effort produced a larger gain, contradicting any universal claim that the workflow always helps or always hurts.",
+      "ja": "Opus 5.5とsudo L7 taskによる独立した同等比較。Superpowersは約1.1倍のcostで2.4 point改善し、model effort増加の方が大きいgainを示したと報告し、workflowが常に有益または常に有害という普遍的主張を否定する。"
+    }
+  },
+  "secure-tdd-agent-framework": {
+    "title": "Secure TDD Agent Framework repository",
+    "url": "https://github.com/h3xar0n/secure-tdd-agent-framework",
+    "note": {
+      "en": "First-party implementation of threat modeling, test-first security boundaries, local scanners, pre-push denial, audit logs, and bounded repair. Its evidence is implementation and self-tests rather than independent vulnerability-recall or production-outcome evaluation.",
+      "ja": "threat modeling、test-first security境界、local scanner、pre-push拒否、audit log、限定repairを実装する一次repository。証拠は実装とself-testであり、独立した脆弱性recall・本番成果評価ではない。"
+    }
+  },
+  "cloudflare-security-audit-skill": {
+    "title": "Cloudflare security-audit skill repository",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "note": {
+      "en": "First-party multi-phase security-audit skill with scripted work partitioning, machine-readable artifacts, cross-unit analysis, optional second-pass review, and independent finding verification. Cloudflare states repeated runs differ and the expensive six-phase mode found fewer known defects on its targets.",
+      "ja": "scriptによる作業分割、machine-readable artifact、cross-unit分析、任意のsecond-pass review、独立finding検証を備えるCloudflare一次multi-phase security-audit skill。Cloudflare自身がrun間差異を認め、高価なsix-phase modeは対象上で既知欠陥の発見数が少なかったと記す。"
+    }
+  },
+  "open-factory-spec": {
+    "title": "Open Factory Spec v0.1 repository",
+    "url": "https://github.com/warpdotdev/open-factory-spec",
+    "note": {
+      "en": "First-party declarative factories-as-code specification covering workers, stages, automations, runners, governance, scorers, and benchmarks. The v0.1 repository has no independent conformance suite or independently operated compatible runtime.",
+      "ja": "worker、stage、automation、runner、governance、scorer、benchmarkを扱う宣言的factories-as-code仕様の一次repository。v0.1には独立conformance suiteも独立運営の互換runtimeもない。"
+    }
   }
 }

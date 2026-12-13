@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-11
+Snapshot / スナップショット: 2026-12-13
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-12T07:08:20.000Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-13T07:03:15.843Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 24; last failure rate_limit at 2026-12-12T07:08:20.000Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 24; last failure rate_limit at 2026-12-12T07:08:20.000Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 25; last failure rate_limit at 2026-12-13T07:03:15.843Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 25; last failure rate_limit at 2026-12-13T07:03:15.843Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after six of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件中6件の実行後にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。
+- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting before completing any of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件を1件も完了する前にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -130,7 +130,7 @@ As of / 基準時刻: 2026-12-12T07:08:20.000Z; cadence / 頻度: daily; data / 
 - [QM multiplayer agent harness repository](https://github.com/yc-software/qm): relevant; checked 2026-11-30; source qm-repo
 - [QM security policy and threat model](https://github.com/yc-software/qm/blob/main/SECURITY.md): relevant; checked 2026-11-30; source qm-security-policy
 - [Paradigm Centaur multiplayer agent runtime](https://www.paradigm.xyz/writing/open-sourcing-centaur-multiplayer-self-hosted-secure-agents): relevant; checked 2026-11-30; source centaur-multiplayer-agents
-- [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): relevant; checked 2026-12-02; source warp-factories-how-it-works
+- [How Warp Factories work](https://docs.warp.dev/factories/how-factories-work/): relevant; checked 2026-12-13; source warp-factories-how-it-works
 - [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/): relevant; checked 2026-12-02; source strands-factory-launch
 - [Does an open-source software factory beat one coding agent? (ASF-1)](https://programmingtheloop.com/experiments/software-factory): relevant; checked 2026-12-02; source machinist-factory-controlled-trial
 - [NVIDIA AutoFA repository](https://github.com/NVIDIA/AutoFA): relevant; checked 2026-12-01; source nvidia-autofa-repo
@@ -147,7 +147,7 @@ As of / 基準時刻: 2026-12-12T07:08:20.000Z; cadence / 頻度: daily; data / 
 - [Braid intent and decision records](https://braidkit.io/): relevant; checked 2026-12-06; source braidkit-intent-record
 - [Graft intent review and policy layer](https://github.com/mmornati/graft): relevant; checked 2026-12-06; source graft-intent-review-repo
 - [Is Agentic Code Review Helpful? Mining Developers’ Feedback to CodeRabbit Reviews in the Wild](https://arxiv.org/html/2607.03316v2): relevant; checked 2026-12-06; source coderabbit-review-feedback-study
-- [Microsoft FreeHand repository and evaluation](https://github.com/microsoft/FreeHand): relevant; checked 2026-12-11; source freehand-project
+- [Microsoft FreeHand repository and evaluation](https://github.com/microsoft/FreeHand): relevant; checked 2026-12-13; source freehand-project
 - [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](https://arxiv.org/html/2611.33757v2): relevant; checked 2026-12-11; source transharness-paper
 - [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850v4): relevant; checked 2026-12-07; source agentic-harness-engineering-paper
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all): relevant; checked 2026-12-08; source huggingface-harness-adapters-for-all
@@ -169,6 +169,12 @@ As of / 基準時刻: 2026-12-12T07:08:20.000Z; cadence / 頻度: daily; data / 
 - [A79-ai AmpUp Memory repository](https://github.com/A79-ai/ampup-memory): relevant; checked 2026-12-12; source a79-ai-ampup-memory
 - [AmpUp Memory benchmark README](https://github.com/A79-ai/ampup-memory/blob/main/benchmarks/README.md): relevant; checked 2026-12-12; source ampup-memory-benchmark
 - [Pandra repository](https://github.com/pandra-io/pandra): relevant; checked 2026-12-12; source pandra-io-pandra
+- [Superpowers benchmark results and reproduction archive](https://github.com/rhiever/superpowers-benchmark): relevant; checked 2026-12-13; source rhiever-superpowers-benchmark
+- [Superpowers coding-agent skills framework](https://github.com/obra/superpowers): relevant; checked 2026-12-13; source obra-superpowers
+- [Surge AI coding-agent harness benchmark](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses): relevant; checked 2026-12-13; source surge-harness-benchmark
+- [Secure TDD Agent Framework repository](https://github.com/h3xar0n/secure-tdd-agent-framework): relevant; checked 2026-12-13; source secure-tdd-agent-framework
+- [Cloudflare security-audit skill repository](https://github.com/cloudflare/security-audit-skill): relevant; checked 2026-12-13; source cloudflare-security-audit-skill
+- [Open Factory Spec v0.1 repository](https://github.com/warpdotdev/open-factory-spec): relevant; checked 2026-12-13; source open-factory-spec
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -500,11 +506,24 @@ Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo
 - `NeptuneMemory AmpUp Memory graph context learned procedural memory`
 - `Pandra agent packaging isolation adoption benchmark`
 
+### Harness regression, executable controls, and factory-spec first-party and sibling challenge / harness回帰、実行可能control、factory仕様の一次情報・同等実装検証
+Pinned Superpowers results show workflow guidance can regress with stronger Codex models, while FreeHand and Surge sibling results reverse or narrow the direction on other models and workloads; the durable action is versioned local ablation. Secure TDD and Cloudflare independently move gates, partitioning, artifact validation, and fresh verification below prompts, but neither proves deterministic vulnerability detection. OFS makes factories declarative, yet lacks independent conformance. Stage 2 accounts exactly once for 43 material items: 7 investigate, 28 monitor, 7 outside, 1 duplicate, and 0 inaccessible. The publication scrape is partial and first-sees 22 mentions after the injected run, some overlapping its supplemental sweep and some lacking targeted accounting. / 固定Superpowers結果は強いCodex modelでworkflow guidanceが退行し得ることを示す一方、FreeHand・Surgeの同等結果は別model・workloadで方向を反転・縮小する。持続的対応はversion管理されたlocal ablationである。Secure TDDとCloudflareはgate、分割、artifact検証、fresh verificationをprompt外へ独立に移すが、決定論的な脆弱性検出は証明しない。OFSはfactoryを宣言化するが独立conformanceを欠く。Stage 2は重要item 43件を重複なくaccounting（investigate 7、monitor 28、outside 7、duplicate 1、inaccessible 0）。公開用scrapeはpartialで、注入run後に22 mentionをfirst-seenとし、一部はsupplemental sweepと重複、一部はtargeted accounting対象外。
+
+Targets: superpowers-benchmark, agent-harness-engineering, continuous-behavioral-verification, open-factory-spec
+
+Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchmark, freehand-project, secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec, warp-factories-how-it-works
+
+- `Superpowers benchmark first-party methods pinned version 42 tasks 432 runs`
+- `coding-agent harness sibling comparison FreeHand Superpowers model-dependent regression`
+- `Superpowers independent counterevidence Surge harness benchmark`
+- `Secure TDD Cloudflare security audit deterministic gates fresh verification sibling implementations`
+- `Open Factory Spec conformance compatible runtime factories as code`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -543,6 +562,9 @@ Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo
 - editorial-decision; freehand, agent-harness-engineering, progressive-programmatic-tool-execution: Add FreeHand as an isolated bounded PILOT and as an implementation of the existing harness-engineering category without changing that category’s score or status. Create a two-implementation progressive capability discovery and programmatic execution PILOT category for read-only fan-out. Do not promote Core Atlas. / FreeHandを隔離・限定PILOTとして追加し、既存harness-engineering categoryへ実装追加するがcategory score・statusは変更しない。2実装のprogressive capability discovery・programmatic execution categoryをread-only fan-out限定PILOTで作成。Core Atlasへは昇格しない。; evidence: freehand-project, freehand-reproducibility-issue, cloudflare-code-mode-docs, mcp-client-progressive-tools, vercel-ai-sdk-code-mode
 - material-finding; agent-system-evaluation-beyond-final-test-passing, gpt-6-3-astra, neptunememory: The Dec 12 scrape is partial: 2/3 hype feeds succeeded, all 3 broad GitHub queries succeeded, the hacker-news-ai feed failed, and the later scrape retained 50 fresh and 1,314 total mentions across 224 repositories with 18 active. Fixed-query GitHub failed after 6/7 due rate limit and current results were cleared. Stage 2 accounts for 35 items: 9 investigate, 19 monitor, 6 outside, 1 inaccessible, 0 duplicates. / 12月12日のscrapeはpartial：hype feedは3件中2件成功、広範GitHub queryは3件すべて成功、hacker-news-ai feedは失敗。後続scrapeはfresh 50件、保持mention 1,314件、repository 224件、active 18件。固定query GitHubは7件中6件後にrate limitで失敗し、current結果を消去。Stage 2は35件をinvestigate 9、monitor 19、outside 6、inaccessible 1、duplicates 0としてaccount。; evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo, relai-ai-paper, google-elephant-goldfish-model, adherebench-paper, antonettesk-rewind, aws-neptune-memory-announcement, aws-neptune-memory, a79-ai-ampup-memory, ampup-memory-benchmark, pandra-io-pandra
 - editorial-decision; gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing: Add nine named Radar entities with conservative attention, value, readiness, and confidence scores; add exactly one durable evaluation category at bounded PILOT using two organizations, keep EGM out of outcome evidence, strengthen existing categories without score/status churn, and do not change Core Atlas. / 保守的なattention・value・readiness・confidence scoreで9件の名前付きRadar entityを追加。2組織を根拠に限定PILOTのdurable evaluation categoryを1件だけ追加し、EGMを成果証拠から除外。既存categoryはscore・statusを変えず補強し、Core Atlasは変更しない。; evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo, relai-ai-paper, google-elephant-goldfish-model, adherebench-paper, antonettesk-rewind, aws-neptune-memory-announcement, aws-neptune-memory, a79-ai-ampup-memory, ampup-memory-benchmark, pandra-io-pandra
+- material-finding; superpowers-benchmark, agent-harness-engineering: Harness guidance is an empirical, model- and version-specific variable: the pinned Superpowers archive reports regressions for two stronger Codex models and improvement for a weaker one, while independent sibling comparisons show different directions. Attention and repository popularity do not establish universal value. / harness guidanceはmodel・version固有の実証変数である。固定Superpowers archiveは強いCodex model 2件で退行、弱いmodel 1件で改善を報告し、独立同等比較は異なる方向を示す。注目やrepository人気は普遍的価値を証明しない。; evidence: rhiever-superpowers-benchmark, obra-superpowers, freehand-project, surge-harness-benchmark
+- material-finding; continuous-behavioral-verification, open-factory-spec: Executable gates and fresh verification are converging below prompts, while factory definitions are becoming versioned configuration. Control implementation is inspectable, but security efficacy and OFS portability remain unverified. / 実行可能gateとfresh verificationはprompt外へ収束し、factory定義はversion管理configurationになりつつある。control実装は検査可能だが、security有効性とOFS portabilityは未検証。; evidence: secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec, warp-factories-how-it-works
+- editorial-decision; superpowers-benchmark, agent-harness-engineering, continuous-behavioral-verification, open-factory-spec: Add the Superpowers benchmark at bounded PILOT and OFS v0.1 at WATCH; strengthen existing harness-engineering and continuous-verification categories without score or status change; add no new durable category and make no Core Atlas promotion. / Superpowers benchmarkを限定PILOT、OFS v0.1をWATCHへ追加。既存harness-engineering・continuous-verification categoryをscore・status変更なしで補強し、新しい持続categoryもCore Atlas昇格も行わない。; evidence: rhiever-superpowers-benchmark, obra-superpowers, freehand-project, surge-harness-benchmark, secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec
 
 ## Signals / シグナル
 
@@ -1077,15 +1099,17 @@ Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo
 ### Agent harness engineering / エージェント・ハーネス工学
 - Adoption stage / 導入段階: PILOT (42/100)
 - Scores / スコア: frontier 94, fit 96, confidence 86
-- Recommendation / 推奨: PILOT the practice through frozen artifacts, held-out tasks, cost, regression, and transfer measurements; evaluate implementations separately rather than treating “harness” as one product. / 固定成果物、非公開課題、費用、回帰、transfer測定で実践をPILOT。「harness」を単一productとして扱わず実装を個別評価する。
+- Recommendation / 推奨: PILOT model- and version-specific harness ablations on representative local tasks; compare plain, current, minimal, and evidence-triggered policies on accepted-work quality, cost, runtime, regressions, and review burden after every material model or workflow upgrade. / 代表的local taskでmodel・version固有のharness ablationをPILOTする。重要なmodel・workflow更新ごとにplain、current、minimal、evidence-triggered policyをaccepted-work品質、cost、runtime、regression、review負荷で比較する。
 - Compatibility / 互換性: UNKNOWN — No Stangyode workload has reproduced the claimed outcome or measured local operational fit. / Stangyode作業では主張された成果を再現せず、ローカル運用適合性も測定していない。
 - Trade-offs / トレードオフ:
   - Doc2Harness, HarnessDev, and Harness² independently make harness construction, evaluation, or evolution a first-class engineering object. / Doc2Harness、HarnessDev、Harness²が独立にハーネス構築・評価・進化を第一級engineering対象とする。
   - They measure different boundaries, rely mainly on project-run results, and do not establish that recursive changes generalize safely to production. / 測定境界は異なり、主にproject実施結果へ依存し、再帰変更の安全なproduction一般化は証明しない。
-- Provenance / 来歴: discovery; partially-verified; 2026-12-11
+  - The Superpowers archive and independent Surge and FreeHand comparisons disagree in direction across models and workloads; this is evidence for regression testing, not for a universally minimal or prescriptive harness. / Superpowers archiveと独立したSurge・FreeHand比較はmodel・workloadにより方向が一致しない。これは回帰試験の根拠であり、普遍的に最小または規範的なharnessの根拠ではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-13
 - History / 履歴:
   - 2026-10-20: Spawned as a durable category after independent construction benchmarks and a recursive framework converged on harnesses as engineered, evaluated artifacts. / 独立した構築benchmarkと再帰frameworkが、ハーネスを設計・評価される成果物として収束したためdurable category化。
   - 2026-12-11: Added FreeHand as a fourth implementation without changing category scores or PILOT status; model and workload dependence argue for paired policy evaluation rather than a universal minimal-harness rule. / FreeHandを4件目の実装として追加し、category score・PILOT状態は維持。model・workload依存のため普遍的な最小harness規則ではなく対比較policy評価を求める。
+  - 2026-12-13: Strengthened without score or status change: pinned Superpowers results and independent sibling comparisons make model- and version-specific instruction regression testing a required pilot practice. / score・status変更なしで補強。固定Superpowers結果と独立同等比較により、model・version固有のinstruction回帰試験を必須PILOT practiceとする。
 
 ### DeepInfer / DeepInfer
 - Adoption stage / 導入段階: WATCH (28/100)
@@ -1168,9 +1192,11 @@ Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo
 - Trade-offs / トレードオフ:
   - Regression Hunt, TDAD, and CyberArena independently move verification toward behavior under changed code, impacted tests, or an adaptive opponent rather than trusting patch-generation context. / Regression Hunt、TDAD、CyberArenaは独立に、patch生成contextを信頼せず、変更code、影響test、適応的相手の下での挙動へ検証を移す。
   - The evidence spans different scopes, remains mainly project-run, and does not establish broad production recall; benchmark and PoC validity require adversarial audit. / 証拠の範囲は異なり、主にproject実施で、広範な本番recallを証明しない。benchmarkとPoCの妥当性にはadversarial監査が必要。
-- Provenance / 来歴: discovery; partially-verified; 2026-10-22
+  - Secure TDD and Cloudflare move invariants, work partitioning, artifact validation, and fresh verification into executable controls, but deterministic orchestration does not make probabilistic vulnerability detection deterministic. / Secure TDDとCloudflareはinvariant、作業分割、artifact検証、fresh verificationを実行可能controlへ移すが、決定論的orchestrationが確率的な脆弱性検出を決定論的にするわけではない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-13
 - History / 履歴:
   - 2026-10-22: Spawned as a PILOT category after three independent approaches converged on behavior-focused verification while independent audits bounded benchmark and PoC claims. / 3つの独立approachが挙動中心検証へ収束し、独立監査がbenchmark・PoC主張を限定したためPILOT category化。
+  - 2026-12-13: Added two executable-control implementations without score or status change; implementation is inspectable, while independent security recall and production benefit remain unsettled. / score・status変更なしで実行可能control実装を2件追加。実装は検査可能だが、独立したsecurity recallと本番効果は未確定。
 
 ### NVIDIA OpenShell / NVIDIA OpenShell
 - Adoption stage / 導入段階: PILOT (42/100)
@@ -1509,19 +1535,43 @@ Evidence: openai-gpt-6-3-astra, amd-rocm-moat, amd-ecosystem-moat, relai-ai-repo
 - History / 履歴:
   - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
 
+### Superpowers benchmark / Superpowers benchmark
+- Adoption stage / 導入段階: PILOT (18/100)
+- Scores / スコア: frontier 91, fit 96, confidence 86
+- Recommendation / 推奨: PILOT a plain-versus-current-skill ablation on representative historical Stangyode/Hermes tasks after each material model or skill upgrade; preserve pinned versions, repeated runs, accepted-work gates, cost, runtime, and failure analysis. / 重要なmodel・skill更新ごとに、代表的な過去Stangyode・Hermes taskでplain対current-skill ablationをPILOTする。version固定、反復run、accepted-work gate、cost、runtime、failure分析を保持する。
+- Compatibility / 互換性: UNKNOWN — No benchmark run or plain-versus-current Stangyode task pair was reproduced locally. / benchmark runもplain対currentのStangyode task pairもlocal再現していない。
+- Trade-offs / トレードオフ:
+  - The archive exposes 42 tasks, 432 scored runs, pinned Superpowers v7.0.2, public fixtures, and rerun instructions; measured direction changes across the three Codex models. / archiveは42 task、432採点run、固定Superpowers v7.0.2、公開fixture、再実行手順を公開し、測定方向は3つのCodex modelで変わる。
+  - Codex-only tasks, a small hard subset, no component ablation, and newer Superpowers releases limit generality; Surge reports a positive Superpowers result on a different model and workload. / Codex限定task、小さなhard subset、component ablation欠如、より新しいSuperpowers releaseにより一般化は限定される。Surgeは別model・workloadでSuperpowersの正の結果を報告する。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-13
+- History / 履歴:
+  - 2026-12-13: Added at bounded PILOT as a regression-evaluation artifact, not as evidence that Superpowers universally helps or hurts. / Superpowersが普遍的に有益・有害という証拠ではなく、回帰評価artifactとして限定PILOTへ追加。
+
+### Open Factory Spec v0.1 / Open Factory Spec v0.1
+- Adoption stage / 導入段階: WATCH (10/100)
+- Scores / スコア: frontier 84, fit 82, confidence 66
+- Recommendation / 推奨: WATCH; track independent conformance, compatible runtimes, schema stability, migration behavior, and portable benchmark replay before treating OFS as an adoption standard. / WATCH。OFSを採用standardと扱う前に、独立conformance、互換runtime、schema安定性、migration挙動、portable benchmark replayを追跡する。
+- Compatibility / 互換性: UNKNOWN — No OFS definition, parser, runner, or conformance case was exercised against Stangyode. / OFS定義、parser、runner、conformance caseをStangyodeで試していない。
+- Trade-offs / トレードオフ:
+  - Workers, stages, triggers, runners, governance, scorers, and benchmarks become versioned configuration rather than scattered prose. / worker、stage、trigger、runner、governance、scorer、benchmarkを散在proseではなくversion管理configurationにする。
+  - The repository is a v0.1 proposal with no independent conformance suite or compatible runtime, so factories-as-code convergence does not yet establish a portable standard. / repositoryはv0.1提案で、独立conformance suiteも互換runtimeもないため、factories-as-code収束はportable standardをまだ確立しない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-13
+- History / 履歴:
+  - 2026-12-13: Added at WATCH as a named specification proposal; no durable standard category or adoption claim is created. / 名前付き仕様提案としてWATCHへ追加。持続的standard categoryやadoption主張は作成しない。
+
 ## GitHub discovery input / GitHub発見入力
 
 Public observation input only. Living candidates live in discovery-candidates.json. Absence of a repository is not a negative finding. Queries may be phenomenon-based and need not match Core Atlas terms. / 公開観測の入力のみ。生きた候補は discovery-candidates.json にある。リポジトリがないことは否定的発見ではない。クエリは現象ベースでよく、コア・アトラス用語と一致する必要はない。
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (failed)
-- agent-skills: topic:agent-skills (collected)
-- mcp-apps: topic:mcp-apps (collected)
-- a2a: topic:agent-to-agent (collected)
-- agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (collected)
-- caveman: caveman (collected)
+- typed-decision-models: typed probabilistic decision model System One (not-collected)
+- agent-skills: topic:agent-skills (not-collected)
+- mcp-apps: topic:mcp-apps (not-collected)
+- a2a: topic:agent-to-agent (failed)
+- agentic-resource-discovery-ard: topic:agentic-resource-discovery (not-collected)
+- ponytail: ponytail (not-collected)
+- caveman: caveman (not-collected)
 
 Collected signals / 収集済みシグナル: 0
 

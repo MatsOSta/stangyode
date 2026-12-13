@@ -28,7 +28,7 @@
       "name": "Hacker News AI feed",
       "kind": "community",
       "url": "https://hnrss.org/newest?q=AI",
-      "state": "failed"
+      "state": "collected"
     }
   ],
   "githubQueries": [
@@ -45,10 +45,237 @@
     {
       "id": "broad-llm",
       "query": "LLM in:name,description,readme",
-      "state": "collected"
+      "state": "failed"
     }
   ],
   "mentions": [
+    {
+      "id": "c2523311cc16c640",
+      "sourceId": "hacker-news-ai",
+      "title": "Anthropic Wants to Own the Corporate AI Casino",
+      "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+      "publishedAt": "2026-12-13T06:37:02Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "454d5d0a12abf5c2",
+      "sourceId": "hacker-news-ai",
+      "title": "The case against a zero-sum AI race",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+      "publishedAt": "2026-12-13T06:22:09Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "d5ae93c813c30677",
+      "sourceId": "hacker-news-ai",
+      "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "publishedAt": "2026-12-13T06:11:50Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "72369aec6ed102e7",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+      "url": "https://agentroutines.si/r",
+      "publishedAt": "2026-12-13T06:05:44Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "06236b77fbecf521",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+      "url": "https://wanmint.com/",
+      "publishedAt": "2026-12-13T05:29:39Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "78a6ece69d85ee64",
+      "sourceId": "hacker-news-ai",
+      "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+      "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+      "publishedAt": "2026-12-13T05:24:49Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "243a05b6a12dceca",
+      "sourceId": "hacker-news-ai",
+      "title": "Human babies are better than AI at learning language",
+      "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "publishedAt": "2026-12-13T04:44:17Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "7f353850bdfc7f4a",
+      "sourceId": "hacker-news-ai",
+      "title": "Reddit user: \"I don't think life is worth living if AI is going to stick around\"",
+      "url": "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
+      "publishedAt": "2026-12-13T04:38:36Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "e96e9f8cb5970aa4",
+      "sourceId": "hacker-news-ai",
+      "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "publishedAt": "2026-12-13T03:32:38Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "85fe5c7408dd826c",
+      "sourceId": "hacker-news-ai",
+      "title": "Show HN: Uptime monitoring for AI features, not just status codes",
+      "url": "https://spotdowntime.com",
+      "publishedAt": "2026-12-13T03:28:24Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "6042d97e2c811dac",
+      "sourceId": "hacker-news-ai",
+      "title": "AI Is Killing Capitalism. No",
+      "url": "https://populartechnology.substack.com/p/ai-is-killing-capitalism-no-really",
+      "publishedAt": "2026-12-13T03:06:10Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "0b52f982ab32c164",
+      "sourceId": "hacker-news-ai",
+      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "publishedAt": "2026-12-13T02:51:49Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "46db55172185737e",
+      "sourceId": "hacker-news-ai",
+      "title": "AI Effect",
+      "url": "https://en.wikipedia.org/wiki/AI_effect",
+      "publishedAt": "2026-12-13T02:41:12Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "e50b12c4421ced03",
+      "sourceId": "hacker-news-ai",
+      "title": "Troubled Dreams: what simulator priors may reveal about AI welfare and alignment",
+      "url": "https://troubleddreams.animalabs.ai/",
+      "publishedAt": "2026-12-13T01:44:18Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "c386da1c8ba3543f",
+      "sourceId": "hacker-news-ai",
+      "title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
+      "url": "https://www.youtube.com/watch?v=-JlxuQ7tPgQ",
+      "publishedAt": "2026-12-13T01:19:53Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "3c71aa2bff6ca38d",
+      "sourceId": "hacker-news-ai",
+      "title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
+      "publishedAt": "2026-12-13T01:09:45Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "14ff1ab6ff2dc68d",
+      "sourceId": "hacker-news-ai",
+      "title": "Opening the datasets behind our AI weather models",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "publishedAt": "2026-12-13T00:47:55Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "d23c29fd311fb51c",
+      "sourceId": "hacker-news-ai",
+      "title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "publishedAt": "2026-12-13T00:44:21Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "4fa6e03242282559",
+      "sourceId": "hacker-news-ai",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "publishedAt": "2026-12-13T00:33:44Z",
+      "githubRepositories": [],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "48444a4a9c240f31",
+      "sourceId": "hacker-news-ai",
+      "title": "Trj-protocol – Stop-hook (exit 2) loop for chat-to-terminal AI agents",
+      "url": "https://github.com/georgyputilin-ship-it/trj-protocol",
+      "publishedAt": "2026-12-13T00:16:40Z",
+      "githubRepositories": [
+        "georgyputilin-ship-it/trj-protocol"
+      ],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "74cb2f828b14b950",
+      "sourceId": "simon-willison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "publishedAt": "2026-12-12T23:54:53Z",
+      "githubRepositories": [
+        "datasette/datasette-auth-atproto",
+        "simonw/datasette-auth-github"
+      ],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
+    {
+      "id": "65808c60e8a0717a",
+      "sourceId": "simon-willison",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "publishedAt": "2026-12-12T23:35:39Z",
+      "githubRepositories": [
+        "datasette/datasette-auth-atproto"
+      ],
+      "firstSeenAt": "2026-12-13T07:03:11.358Z",
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
+    },
     {
       "id": "d9b2aa02648bd4a3",
       "sourceId": "latent-space",
@@ -63,7 +290,7 @@
         "sgl-project/sglang"
       ],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "3e97313b71813a7b",
@@ -78,7 +305,7 @@
         "ideogram-oss/ideogram4.6"
       ],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "7734863e309c92c5",
@@ -90,7 +317,7 @@
         "simonw/datasette-graphql"
       ],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "d7cefa6965e7f6a2",
@@ -100,7 +327,7 @@
       "publishedAt": "2026-12-11T22:30:41Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "1346e75ac9a7a293",
@@ -112,7 +339,7 @@
         "simonw/datasette-graphql"
       ],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "3b7121e4cb154258",
@@ -124,7 +351,7 @@
         "trailofbits/meteorjson"
       ],
       "firstSeenAt": "2026-12-12T07:04:54.850Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "fdbbe72d32500b4f",
@@ -416,7 +643,7 @@
       "publishedAt": "2026-12-10T23:29:13Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "6a4b61a90e8ec66e",
@@ -428,7 +655,7 @@
         "simonw/sqlite-utils"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "207cbcda9d1004f0",
@@ -438,7 +665,7 @@
       "publishedAt": "2026-12-10T21:51:50Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "3a189679603d5b27",
@@ -453,7 +680,7 @@
         "fstandhartinger/jevbench"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "2e04cdf9321bed97",
@@ -463,7 +690,7 @@
       "publishedAt": "2026-12-10T07:35:15Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "5e88995aca0da087",
@@ -479,7 +706,7 @@
         "ideogram-oss/ideogram4.6"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "ba3edda971a2bfab",
@@ -489,7 +716,7 @@
       "publishedAt": "2026-12-10T01:39:20Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "51b739a88635a2ce",
@@ -503,7 +730,7 @@
         "ggml-org/llama.cpp"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "edfa5f55a72a530e",
@@ -516,7 +743,7 @@
         "ggml-org/llama.cpp"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "b540ed4b171181e2",
@@ -529,7 +756,7 @@
         "ggml-org/llama.cpp"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "3936db728e1dffd9",
@@ -543,7 +770,7 @@
         "iamwavecut/ninfer-all"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "1561684977f6fd95",
@@ -555,7 +782,7 @@
         "simonw/datasette"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "a597b229a61be135",
@@ -579,7 +806,7 @@
         "mine-cetinkaya-rundel/nycsquirrels18"
       ],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "b9e2302acab0bab4",
@@ -751,7 +978,7 @@
       "publishedAt": "2026-12-08T23:58:28Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "85c83e4911f7aee2",
@@ -781,7 +1008,7 @@
       "publishedAt": "2026-12-08T22:38:00Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "6394261d7cd6a2da",
@@ -791,7 +1018,7 @@
       "publishedAt": "2026-12-08T19:17:25Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "ec50987d7befb987",
@@ -801,7 +1028,7 @@
       "publishedAt": "2026-12-08T16:00:00Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "6817e27d5da8e97e",
@@ -811,7 +1038,7 @@
       "publishedAt": "2026-12-08T15:00:00Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-09T05:01:45.082Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "899f9657912fbbdb",
@@ -950,7 +1177,7 @@
         "suyash-singh101/fast-dpdfnet"
       ],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "57207db9807a8329",
@@ -982,7 +1209,7 @@
         "simonw/datasette"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "984116bf0b57ee7d",
@@ -1124,7 +1351,7 @@
       "publishedAt": "2026-12-07T23:57:32Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "336f6da0b5b9f313",
@@ -1164,7 +1391,7 @@
       "publishedAt": "2026-12-07T22:44:03Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "14ae3ecac16b6303",
@@ -1176,7 +1403,7 @@
         "simonw/cohere-transcribe-ui"
       ],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "3642a2c13853162e",
@@ -1188,7 +1415,7 @@
         "datasette/datasette-llm"
       ],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "c2d2d3e75ba82ee3",
@@ -1198,7 +1425,7 @@
       "publishedAt": "2026-12-07T05:33:18Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-08T05:01:40.830Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "74f21204b5f90f74",
@@ -1296,7 +1523,7 @@
         "simonw/datasette"
       ],
       "firstSeenAt": "2026-12-11T05:01:12.870Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "7e701ba4d6747121",
@@ -1420,7 +1647,7 @@
         "swyxio/swyxdotio"
       ],
       "firstSeenAt": "2026-12-07T05:01:36.774Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "e18526ca11601767",
@@ -1432,7 +1659,7 @@
         "datasette/datasette-apps"
       ],
       "firstSeenAt": "2026-12-07T05:01:36.774Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "962d64369b178f49",
@@ -1444,7 +1671,7 @@
         "alphaXiv/OpenResearch"
       ],
       "firstSeenAt": "2026-12-07T05:01:36.774Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "9162c8da9e67e535",
@@ -1634,7 +1861,7 @@
       "publishedAt": "2026-12-05T23:57:34Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-06T05:01:39.615Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "f396eb69487b01a6",
@@ -1666,7 +1893,7 @@
         "datasette/datasette-llm"
       ],
       "firstSeenAt": "2026-12-06T05:01:39.615Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "38e4d673feaf6067",
@@ -1678,7 +1905,7 @@
         "anthropics/formal-math"
       ],
       "firstSeenAt": "2026-12-06T05:01:39.615Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "d12ebc34dbfb47c1",
@@ -1688,7 +1915,7 @@
       "publishedAt": "2026-12-05T06:14:18Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-06T05:01:39.615Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "b95b9d2f891a7a54",
@@ -1802,7 +2029,7 @@
         "huggingface/transformers"
       ],
       "firstSeenAt": "2026-12-05T05:01:48.142Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "aa05adb115e4e0e3",
@@ -1892,7 +2119,7 @@
       "publishedAt": "2026-12-04T23:54:46Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-05T05:01:48.142Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "212306b8a20beb9e",
@@ -1924,7 +2151,7 @@
       "publishedAt": "2026-12-04T19:48:56Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-05T05:01:48.142Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "c0efebbd6e02d5ea",
@@ -1947,7 +2174,7 @@
       "publishedAt": "2026-12-04T18:24:42Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-05T05:01:48.142Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "d4cb982f8409cebe",
@@ -2109,7 +2336,7 @@
         "mw00/project-maya"
       ],
       "firstSeenAt": "2026-12-04T09:52:52.833Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "527448b17f136663",
@@ -2129,7 +2356,7 @@
       "publishedAt": "2026-12-04T04:16:07Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-04T09:52:52.833Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "01ac6b31ba65fb8a",
@@ -2214,7 +2441,7 @@
         "zellige-ai/basinkv"
       ],
       "firstSeenAt": "2026-12-04T09:52:52.833Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "4cd53f45814b3dd4",
@@ -2306,7 +2533,7 @@
       "publishedAt": "2026-12-03T02:15:24Z",
       "githubRepositories": [],
       "firstSeenAt": "2026-12-03T05:00:51.774Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "9dc935ecae7ed50a",
@@ -2683,7 +2910,7 @@
         "p-e-w/heretic"
       ],
       "firstSeenAt": "2026-12-02T20:24:26.411Z",
-      "lastSeenAt": "2026-12-12T07:04:54.850Z"
+      "lastSeenAt": "2026-12-13T07:03:11.358Z"
     },
     {
       "id": "31396a5952d43938",
@@ -13942,10 +14169,10 @@
       "fullName": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "description": null,
-      "stars": 3027,
-      "forks": 306,
+      "stars": 3083,
+      "forks": 309,
       "createdAt": "2026-12-05T06:13:39Z",
-      "pushedAt": "2026-12-10T13:56:49Z",
+      "pushedAt": "2026-12-13T06:30:05Z",
       "topics": [],
       "observations": [
         {
@@ -13977,14 +14204,19 @@
           "at": "2026-12-12T07:04:54.850Z",
           "stars": 3027,
           "forks": 306
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 3083,
+          "forks": 309
         }
       ],
       "metrics": {
-        "ageDays": 7.04,
-        "starsPerDay": 429.97,
-        "starsDelta": 108,
-        "forksDelta": 14,
-        "elapsedHours": 23.99,
+        "ageDays": 8.03,
+        "starsPerDay": 383.94,
+        "starsDelta": 56,
+        "forksDelta": 3,
+        "elapsedHours": 23.97,
         "sourceMentions": 1,
         "active": true
       },
@@ -13998,70 +14230,13 @@
       }
     },
     {
-      "fullName": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5269,
-      "forks": 522,
-      "createdAt": "2026-12-10T16:25:28Z",
-      "pushedAt": "2026-12-10T23:26:39Z",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 1993,
-          "forks": 188
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 2374,
-          "forks": 225
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 5269,
-          "forks": 522
-        }
-      ],
-      "metrics": {
-        "ageDays": 1.61,
-        "starsPerDay": 3272.67,
-        "starsDelta": 2895,
-        "forksDelta": 297,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
       "fullName": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 18659,
-      "forks": 1475,
+      "stars": 20917,
+      "forks": 1641,
       "createdAt": "2026-12-02T18:09:07Z",
-      "pushedAt": "2026-12-12T05:47:57Z",
+      "pushedAt": "2026-12-12T22:53:14Z",
       "topics": [
         "3d",
         "3mf",
@@ -14102,77 +14277,19 @@
           "at": "2026-12-12T07:04:54.850Z",
           "stars": 18659,
           "forks": 1475
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 20917,
+          "forks": 1641
         }
       ],
       "metrics": {
-        "ageDays": 9.54,
-        "starsPerDay": 1955.87,
-        "starsDelta": 920,
-        "forksDelta": 53,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai",
-          "broad-ai-agents",
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "stars": 2717,
-      "forks": 303,
-      "createdAt": "2026-12-09T12:17:22Z",
-      "pushedAt": "2026-12-12T07:00:11Z",
-      "topics": [
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "anime",
-        "arkit",
-        "avatar",
-        "cloudflare-workers",
-        "face-tracking",
-        "gemini",
-        "live2d",
-        "mediapipe",
-        "nano-banana-3",
-        "physics",
-        "react",
-        "typescript",
-        "vtuber",
-        "webgl2",
-        "zero-sdk"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 1945,
-          "forks": 174
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 2080,
-          "forks": 195
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2717,
-          "forks": 303
-        }
-      ],
-      "metrics": {
-        "ageDays": 2.78,
-        "starsPerDay": 977.34,
-        "starsDelta": 637,
-        "forksDelta": 108,
-        "elapsedHours": 23.99,
+        "ageDays": 10.54,
+        "starsPerDay": 1984.54,
+        "starsDelta": 2258,
+        "forksDelta": 166,
+        "elapsedHours": 23.97,
         "sourceMentions": 0,
         "active": true
       },
@@ -14185,144 +14302,161 @@
       }
     },
     {
-      "fullName": "anomalyco/tear",
-      "url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "stars": 1561,
-      "forks": 37,
-      "createdAt": "2026-12-10T17:27:35Z",
-      "pushedAt": "2026-12-12T00:47:26Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 956,
-          "forks": 24
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 1044,
-          "forks": 25
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 1561,
-          "forks": 37
-        }
-      ],
-      "metrics": {
-        "ageDays": 1.57,
-        "starsPerDay": 994.27,
-        "starsDelta": 517,
-        "forksDelta": 12,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": 3438,
-      "forks": 1782,
-      "createdAt": "2026-12-05T14:06:06Z",
-      "pushedAt": "2026-12-12T03:01:33Z",
+      "fullName": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 5937,
+      "forks": 611,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "pushedAt": "2026-12-10T23:26:39Z",
       "topics": [
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "neuron-sdk",
-        "nki",
-        "pytorch",
-        "vllm"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 2954,
-          "forks": 1490
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 2992,
-          "forks": 1515
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 3438,
-          "forks": 1782
-        }
-      ],
-      "metrics": {
-        "ageDays": 6.71,
-        "starsPerDay": 512.37,
-        "starsDelta": 446,
-        "forksDelta": 267,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3525,
-      "forks": 798,
-      "createdAt": "2026-12-09T22:03:13Z",
-      "pushedAt": "2026-12-10T17:31:23Z",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
         "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
       ],
       "observations": [
         {
           "at": "2026-12-11T05:01:12.870Z",
-          "stars": 3071,
-          "forks": 705
+          "stars": 1993,
+          "forks": 188
         },
         {
           "at": "2026-12-11T07:05:37.940Z",
-          "stars": 3093,
-          "forks": 706
+          "stars": 2374,
+          "forks": 225
         },
         {
           "at": "2026-12-12T07:04:54.850Z",
-          "stars": 3525,
-          "forks": 798
+          "stars": 5269,
+          "forks": 522
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 5937,
+          "forks": 611
         }
       ],
       "metrics": {
-        "ageDays": 2.38,
-        "starsPerDay": 1481.09,
-        "starsDelta": 432,
-        "forksDelta": 92,
-        "elapsedHours": 23.99,
+        "ageDays": 2.61,
+        "starsPerDay": 2274.71,
+        "starsDelta": 668,
+        "forksDelta": 89,
+        "elapsedHours": 23.97,
         "sourceMentions": 0,
         "active": true
       },
       "discoveredBy": {
         "queries": [
           "broad-ai",
-          "broad-ai-agents",
-          "broad-llm"
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 2580,
+      "forks": 248,
+      "createdAt": "2026-12-02T12:46:30Z",
+      "pushedAt": "2026-12-12T22:49:07Z",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2074,
+          "forks": 129
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2580,
+          "forks": 248
+        }
+      ],
+      "metrics": {
+        "ageDays": 10.76,
+        "starsPerDay": 239.78,
+        "starsDelta": 506,
+        "forksDelta": 119,
+        "elapsedHours": 23.97,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "stars": 2594,
+      "forks": 310,
+      "createdAt": "2026-12-10T15:21:20Z",
+      "pushedAt": "2026-12-10T21:54:21Z",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2194,
+          "forks": 269
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2594,
+          "forks": 310
+        }
+      ],
+      "metrics": {
+        "ageDays": 2.65,
+        "starsPerDay": 978.87,
+        "starsDelta": 400,
+        "forksDelta": 41,
+        "elapsedHours": 23.97,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai-agents"
         ],
         "sources": []
       }
@@ -14331,10 +14465,10 @@
       "fullName": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 6292,
-      "forks": 588,
+      "stars": 6651,
+      "forks": 629,
       "createdAt": "2026-12-06T05:12:35Z",
-      "pushedAt": "2026-12-11T18:09:00Z",
+      "pushedAt": "2026-12-12T16:12:21Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -14377,14 +14511,178 @@
           "at": "2026-12-12T07:04:54.850Z",
           "stars": 6292,
           "forks": 588
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 6651,
+          "forks": 629
         }
       ],
       "metrics": {
-        "ageDays": 6.08,
-        "starsPerDay": 1034.87,
-        "starsDelta": 341,
+        "ageDays": 7.08,
+        "starsPerDay": 939.41,
+        "starsDelta": 359,
+        "forksDelta": 41,
+        "elapsedHours": 23.97,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": null,
+      "stars": 2984,
+      "forks": 122,
+      "createdAt": "2026-12-08T14:10:15Z",
+      "pushedAt": "2026-12-11T06:28:27Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2706,
+          "forks": 101
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2984,
+          "forks": 122
+        }
+      ],
+      "metrics": {
+        "ageDays": 4.7,
+        "starsPerDay": 634.89,
+        "starsDelta": 278,
+        "forksDelta": 21,
+        "elapsedHours": 23.97,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 2975,
+      "forks": 335,
+      "createdAt": "2026-12-09T12:17:22Z",
+      "pushedAt": "2026-12-13T06:08:16Z",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 1945,
+          "forks": 174
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 2080,
+          "forks": 195
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2717,
+          "forks": 303
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2975,
+          "forks": 335
+        }
+      ],
+      "metrics": {
+        "ageDays": 3.78,
+        "starsPerDay": 787.04,
+        "starsDelta": 258,
         "forksDelta": 32,
-        "elapsedHours": 23.99,
+        "elapsedHours": 23.97,
+        "sourceMentions": 0,
+        "active": true
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 3680,
+      "forks": 827,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "pushedAt": "2026-12-10T17:31:23Z",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 3071,
+          "forks": 705
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 3093,
+          "forks": 706
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 3525,
+          "forks": 798
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 3680,
+          "forks": 827
+        }
+      ],
+      "metrics": {
+        "ageDays": 3.37,
+        "starsPerDay": 1091.99,
+        "starsDelta": 155,
+        "forksDelta": 29,
+        "elapsedHours": 23.97,
         "sourceMentions": 0,
         "active": true
       },
@@ -14400,10 +14698,10 @@
       "fullName": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": 2557,
-      "forks": 312,
+      "stars": 2711,
+      "forks": 340,
       "createdAt": "2026-12-07T06:58:03Z",
-      "pushedAt": "2026-12-10T19:39:23Z",
+      "pushedAt": "2026-12-13T04:06:52Z",
       "topics": [],
       "observations": [
         {
@@ -14425,22 +14723,26 @@
           "at": "2026-12-12T07:04:54.850Z",
           "stars": 2557,
           "forks": 312
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2711,
+          "forks": 340
         }
       ],
       "metrics": {
-        "ageDays": 5,
-        "starsPerDay": 511.4,
-        "starsDelta": 270,
-        "forksDelta": 36,
-        "elapsedHours": 23.99,
+        "ageDays": 6,
+        "starsPerDay": 451.83,
+        "starsDelta": 154,
+        "forksDelta": 28,
+        "elapsedHours": 23.97,
         "sourceMentions": 0,
         "active": true
       },
       "discoveredBy": {
         "queries": [
           "broad-ai",
-          "broad-ai-agents",
-          "broad-llm"
+          "broad-ai-agents"
         ],
         "sources": []
       }
@@ -14449,8 +14751,8 @@
       "fullName": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4373,
-      "forks": 649,
+      "stars": 4470,
+      "forks": 661,
       "createdAt": "2026-12-08T10:52:45Z",
       "pushedAt": "2026-12-09T10:21:23Z",
       "topics": [
@@ -14477,14 +14779,19 @@
           "at": "2026-12-12T07:04:54.850Z",
           "stars": 4373,
           "forks": 649
+        },
+        {
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 4470,
+          "forks": 661
         }
       ],
       "metrics": {
-        "ageDays": 3.84,
-        "starsPerDay": 1138.8,
-        "starsDelta": 128,
-        "forksDelta": 18,
-        "elapsedHours": 23.99,
+        "ageDays": 4.84,
+        "starsPerDay": 923.55,
+        "starsDelta": 97,
+        "forksDelta": 12,
+        "elapsedHours": 23.97,
         "sourceMentions": 0,
         "active": true
       },
@@ -14497,403 +14804,46 @@
       }
     },
     {
-      "fullName": "QwinkleTee/fastsh",
-      "url": "https://github.com/QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "stars": 2007,
-      "forks": 127,
-      "createdAt": "2026-12-06T10:15:16Z",
-      "pushedAt": "2026-12-10T22:21:22Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-09T05:01:45.082Z",
-          "stars": 927,
-          "forks": 54
-        },
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 1899,
-          "forks": 116
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 1914,
-          "forks": 118
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2007,
-          "forks": 127
-        }
-      ],
-      "metrics": {
-        "ageDays": 5.87,
-        "starsPerDay": 341.91,
-        "starsDelta": 93,
-        "forksDelta": 9,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": 978,
-      "forks": 56,
-      "createdAt": "2026-12-04T16:03:58Z",
-      "pushedAt": "2026-12-11T21:28:39Z",
+      "fullName": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "stars": 2952,
+      "forks": 283,
+      "createdAt": "2026-12-08T11:49:20Z",
+      "pushedAt": "2026-12-13T06:44:37Z",
       "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
       ],
       "observations": [
         {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 893,
-          "forks": 52
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 909,
-          "forks": 52
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 978,
-          "forks": 56
+          "at": "2026-12-13T07:03:11.358Z",
+          "stars": 2952,
+          "forks": 283
         }
       ],
       "metrics": {
-        "ageDays": 7.63,
-        "starsPerDay": 128.18,
-        "starsDelta": 69,
-        "forksDelta": 4,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "aporiafox/AI-Xue",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "stars": 849,
-      "forks": 106,
-      "createdAt": "2026-12-04T04:57:01Z",
-      "pushedAt": "2026-12-10T03:19:20Z",
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm",
-        "textbook",
-        "typst"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 816,
-          "forks": 101
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 818,
-          "forks": 103
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 849,
-          "forks": 106
-        }
-      ],
-      "metrics": {
-        "ageDays": 8.09,
-        "starsPerDay": 104.94,
-        "starsDelta": 31,
-        "forksDelta": 3,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "DimitriFourny/vibeOS",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": 999,
-      "forks": 124,
-      "createdAt": "2026-12-04T07:40:42Z",
-      "pushedAt": "2026-12-04T07:41:45Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-07T05:01:36.774Z",
-          "stars": 782,
-          "forks": 90
-        },
-        {
-          "at": "2026-12-08T05:01:40.830Z",
-          "stars": 871,
-          "forks": 101
-        },
-        {
-          "at": "2026-12-08T07:02:06.215Z",
-          "stars": 874,
-          "forks": 102
-        },
-        {
-          "at": "2026-12-09T05:01:45.082Z",
-          "stars": 910,
-          "forks": 108
-        },
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 994,
-          "forks": 121
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 995,
-          "forks": 122
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 999,
-          "forks": 124
-        }
-      ],
-      "metrics": {
-        "ageDays": 7.98,
-        "starsPerDay": 125.19,
-        "starsDelta": 4,
-        "forksDelta": 2,
-        "elapsedHours": 23.99,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "description": null,
-      "stars": 2285,
-      "forks": 531,
-      "createdAt": "2026-11-28T02:16:43Z",
-      "pushedAt": "2026-12-12T06:49:44Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-06T05:01:39.615Z",
-          "stars": 2228,
-          "forks": 533
-        },
-        {
-          "at": "2026-12-06T05:06:08.130Z",
-          "stars": 2229,
-          "forks": 533
-        },
-        {
-          "at": "2026-12-07T05:01:36.774Z",
-          "stars": 2241,
-          "forks": 536
-        },
-        {
-          "at": "2026-12-08T05:01:40.830Z",
-          "stars": 2253,
-          "forks": 537
-        },
-        {
-          "at": "2026-12-08T07:02:06.215Z",
-          "stars": 2250,
-          "forks": 537
-        },
-        {
-          "at": "2026-12-09T05:01:45.082Z",
-          "stars": 2267,
-          "forks": 537
-        },
-        {
-          "at": "2026-12-11T05:01:12.870Z",
-          "stars": 2285,
-          "forks": 531
-        },
-        {
-          "at": "2026-12-11T07:05:37.940Z",
-          "stars": 2285,
-          "forks": 531
-        },
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2285,
-          "forks": 531
-        }
-      ],
-      "metrics": {
-        "ageDays": 14.2,
-        "starsPerDay": 160.92,
-        "starsDelta": 0,
-        "forksDelta": 0,
-        "elapsedHours": 23.99,
+        "ageDays": 4.8,
+        "starsPerDay": 615,
+        "starsDelta": null,
+        "forksDelta": null,
+        "elapsedHours": null,
         "sourceMentions": 0,
         "active": true
       },
       "discoveredBy": {
         "queries": [
           "broad-ai",
-          "broad-ai-agents"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "RitOnchain/awesome-free-ai-apis",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 2194,
-      "forks": 269,
-      "createdAt": "2026-12-10T15:21:20Z",
-      "pushedAt": "2026-12-10T21:54:21Z",
-      "topics": [
-        "awesome-list",
-        "free-llm-api"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2194,
-          "forks": 269
-        }
-      ],
-      "metrics": {
-        "ageDays": 1.66,
-        "starsPerDay": 1321.69,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai-agents",
-          "broad-llm"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "QwenLM/Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": null,
-      "stars": 2706,
-      "forks": 101,
-      "createdAt": "2026-12-08T14:10:15Z",
-      "pushedAt": "2026-12-11T06:28:27Z",
-      "topics": [],
-      "observations": [
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2706,
-          "forks": 101
-        }
-      ],
-      "metrics": {
-        "ageDays": 3.7,
-        "starsPerDay": 731.35,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
-          "broad-ai"
-        ],
-        "sources": []
-      }
-    },
-    {
-      "fullName": "mrnote-ai/MRNote",
-      "url": "https://github.com/mrnote-ai/MRNote",
-      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-      "stars": 2074,
-      "forks": 129,
-      "createdAt": "2026-12-02T12:46:30Z",
-      "pushedAt": "2026-12-09T22:02:40Z",
-      "topics": [
-        "ai",
-        "app",
-        "crdt",
-        "docx",
-        "editor",
-        "electron",
-        "knowledge-base",
-        "markdown",
-        "mcp",
-        "miro",
-        "notes",
-        "notion",
-        "notion-alternative",
-        "office-suite",
-        "pptx",
-        "table",
-        "whiteboard",
-        "wiki",
-        "workspace",
-        "xlsx"
-      ],
-      "observations": [
-        {
-          "at": "2026-12-12T07:04:54.850Z",
-          "stars": 2074,
-          "forks": 129
-        }
-      ],
-      "metrics": {
-        "ageDays": 9.76,
-        "starsPerDay": 212.5,
-        "starsDelta": null,
-        "forksDelta": null,
-        "elapsedHours": null,
-        "sourceMentions": 0,
-        "active": true
-      },
-      "discoveredBy": {
-        "queries": [
           "broad-ai-agents"
         ],
         "sources": []
@@ -16420,6 +16370,48 @@
       }
     },
     {
+      "fullName": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "stars": 1561,
+      "forks": 37,
+      "createdAt": "2026-12-10T17:27:35Z",
+      "pushedAt": "2026-12-12T00:47:26Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 956,
+          "forks": 24
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 1044,
+          "forks": 25
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 1561,
+          "forks": 37
+        }
+      ],
+      "metrics": {
+        "ageDays": 1.57,
+        "starsPerDay": 994.27,
+        "starsDelta": 517,
+        "forksDelta": 12,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
@@ -16538,6 +16530,56 @@
         "queries": [
           "broad-ai",
           "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": 3438,
+      "forks": 1782,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "pushedAt": "2026-12-12T03:01:33Z",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 2954,
+          "forks": 1490
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 2992,
+          "forks": 1515
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 3438,
+          "forks": 1782
+        }
+      ],
+      "metrics": {
+        "ageDays": 6.71,
+        "starsPerDay": 512.37,
+        "starsDelta": 446,
+        "forksDelta": 267,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
         ],
         "sources": []
       }
@@ -19318,6 +19360,53 @@
       }
     },
     {
+      "fullName": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "stars": 2007,
+      "forks": 127,
+      "createdAt": "2026-12-06T10:15:16Z",
+      "pushedAt": "2026-12-10T22:21:22Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-12-09T05:01:45.082Z",
+          "stars": 927,
+          "forks": 54
+        },
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 1899,
+          "forks": 116
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 1914,
+          "forks": 118
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2007,
+          "forks": 127
+        }
+      ],
+      "metrics": {
+        "ageDays": 5.87,
+        "starsPerDay": 341.91,
+        "starsDelta": 93,
+        "forksDelta": 9,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "storytold/figcraft",
       "url": "https://github.com/storytold/figcraft",
       "description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
@@ -20763,6 +20852,56 @@
         "starsDelta": 73,
         "forksDelta": 104,
         "elapsedHours": 48,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "stars": 978,
+      "forks": 56,
+      "createdAt": "2026-12-04T16:03:58Z",
+      "pushedAt": "2026-12-11T21:28:39Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 893,
+          "forks": 52
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 909,
+          "forks": 52
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 978,
+          "forks": 56
+        }
+      ],
+      "metrics": {
+        "ageDays": 7.63,
+        "starsPerDay": 128.18,
+        "starsDelta": 69,
+        "forksDelta": 4,
+        "elapsedHours": 23.99,
         "sourceMentions": 0,
         "active": false
       },
@@ -22615,6 +22754,56 @@
         "queries": [
           "broad-ai",
           "broad-ai-agents"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "aporiafox/AI-Xue",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "stars": 849,
+      "forks": 106,
+      "createdAt": "2026-12-04T04:57:01Z",
+      "pushedAt": "2026-12-10T03:19:20Z",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "observations": [
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 816,
+          "forks": 101
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 818,
+          "forks": 103
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 849,
+          "forks": 106
+        }
+      ],
+      "metrics": {
+        "ageDays": 8.09,
+        "starsPerDay": 104.94,
+        "starsDelta": 31,
+        "forksDelta": 3,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
         ],
         "sources": []
       }
@@ -25757,6 +25946,68 @@
       }
     },
     {
+      "fullName": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": 999,
+      "forks": 124,
+      "createdAt": "2026-12-04T07:40:42Z",
+      "pushedAt": "2026-12-04T07:41:45Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-12-07T05:01:36.774Z",
+          "stars": 782,
+          "forks": 90
+        },
+        {
+          "at": "2026-12-08T05:01:40.830Z",
+          "stars": 871,
+          "forks": 101
+        },
+        {
+          "at": "2026-12-08T07:02:06.215Z",
+          "stars": 874,
+          "forks": 102
+        },
+        {
+          "at": "2026-12-09T05:01:45.082Z",
+          "stars": 910,
+          "forks": 108
+        },
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 994,
+          "forks": 121
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 995,
+          "forks": 122
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 999,
+          "forks": 124
+        }
+      ],
+      "metrics": {
+        "ageDays": 7.98,
+        "starsPerDay": 125.19,
+        "starsDelta": 4,
+        "forksDelta": 2,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-llm"
+        ],
+        "sources": []
+      }
+    },
+    {
       "fullName": "mocasus/unprompted",
       "url": "https://github.com/mocasus/unprompted",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
@@ -26642,6 +26893,79 @@
       "discoveredBy": {
         "queries": [
           "broad-ai"
+        ],
+        "sources": []
+      }
+    },
+    {
+      "fullName": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": null,
+      "stars": 2285,
+      "forks": 531,
+      "createdAt": "2026-11-28T02:16:43Z",
+      "pushedAt": "2026-12-12T06:49:44Z",
+      "topics": [],
+      "observations": [
+        {
+          "at": "2026-12-06T05:01:39.615Z",
+          "stars": 2228,
+          "forks": 533
+        },
+        {
+          "at": "2026-12-06T05:06:08.130Z",
+          "stars": 2229,
+          "forks": 533
+        },
+        {
+          "at": "2026-12-07T05:01:36.774Z",
+          "stars": 2241,
+          "forks": 536
+        },
+        {
+          "at": "2026-12-08T05:01:40.830Z",
+          "stars": 2253,
+          "forks": 537
+        },
+        {
+          "at": "2026-12-08T07:02:06.215Z",
+          "stars": 2250,
+          "forks": 537
+        },
+        {
+          "at": "2026-12-09T05:01:45.082Z",
+          "stars": 2267,
+          "forks": 537
+        },
+        {
+          "at": "2026-12-11T05:01:12.870Z",
+          "stars": 2285,
+          "forks": 531
+        },
+        {
+          "at": "2026-12-11T07:05:37.940Z",
+          "stars": 2285,
+          "forks": 531
+        },
+        {
+          "at": "2026-12-12T07:04:54.850Z",
+          "stars": 2285,
+          "forks": 531
+        }
+      ],
+      "metrics": {
+        "ageDays": 14.2,
+        "starsPerDay": 160.92,
+        "starsDelta": 0,
+        "forksDelta": 0,
+        "elapsedHours": 23.99,
+        "sourceMentions": 0,
+        "active": false
+      },
+      "discoveredBy": {
+        "queries": [
+          "broad-ai",
+          "broad-ai-agents"
         ],
         "sources": []
       }
@@ -28152,25 +28476,25 @@
   ],
   "lastRun": {
     "status": "partial",
-    "attemptedAt": "2026-12-12T07:04:54.850Z",
-    "completedAt": "2026-12-12T07:04:54.850Z",
-    "windowStart": "2026-11-28T00:00:00Z",
+    "attemptedAt": "2026-12-13T07:03:11.358Z",
+    "completedAt": "2026-12-13T07:03:11.358Z",
+    "windowStart": "2026-11-29T00:00:00Z",
     "sourceCount": 3,
-    "successfulSources": 2,
+    "successfulSources": 3,
     "githubQueryCount": 3,
-    "successfulGithubQueries": 3,
+    "successfulGithubQueries": 2,
     "failures": [
       {
-        "id": "hacker-news-ai",
-        "kind": "source",
-        "class": "network",
-        "httpStatus": null
+        "id": "broad-llm",
+        "kind": "github-query",
+        "class": "rate_limit",
+        "httpStatus": 403
       }
     ],
     "rateLimit": {
       "limit": 10,
-      "remaining": 7,
-      "resetAt": "2026-12-12T07:06:06Z"
+      "remaining": 0,
+      "resetAt": "2026-12-13T07:03:38Z"
     }
   }
 }

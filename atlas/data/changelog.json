@@ -340,5 +340,11 @@
     "label": "radar-daily-2026-12-12",
     "en": "Daily Radar: GPT-6.3 Astra, NeptuneMemory, and RELAI enter bounded PILOT; AMD MOAT, Elephant-Goldfish Model, AdhereBench, Rewind, AmpUp Memory, and Pandra enter WATCH; evaluation beyond final test passing becomes one two-organization PILOT category. Pipeline health remains partial, fixed-query GitHub failed after 6/7, and Core Atlas is unchanged.",
     "ja": "日次レーダー：GPT-6.3 Astra、NeptuneMemory、RELAIを限定PILOTへ追加。AMD MOAT、Elephant-Goldfish Model、AdhereBench、Rewind、AmpUp Memory、PandraをWATCHへ追加。最終test通過を越える評価を2組織のPILOT categoryとして1件追加。パイプライン健全性はpartial、固定query GitHubは7件中6件後に失敗し、Core Atlasは不変。"
+  },
+  {
+    "date": "2026-12-13",
+    "label": "radar-daily-2026-12-13",
+    "en": "Daily Radar: the Superpowers benchmark enters bounded PILOT and strengthens model/version-specific harness regression testing; Open Factory Spec v0.1 enters WATCH; Secure TDD and Cloudflare security-audit strengthen continuous verification without score or status changes. Broad attention discovery is partial at 3/3 feeds and 2/3 broad GitHub queries; fixed-query GitHub failed before 0/7 completed, pipeline health remains partial, and Core Atlas is unchanged.",
+    "ja": "日次Radar：Superpowers benchmarkを限定PILOTへ追加し、model・version固有harness回帰試験を補強。Open Factory Spec v0.1をWATCHへ追加。Secure TDDとCloudflare security-auditでcontinuous verificationをscore・status変更なしで補強。広範attention discoveryはfeed 3/3、広範GitHub query 2/3でpartial、固定query GitHubは0/7完了前に失敗。pipeline healthはpartialを維持し、Core Atlasは不変。"
   }
 ]
