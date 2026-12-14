@@ -618,17 +618,17 @@
       "id": "ponytail",
       "names": [
         "Ponytail",
-        "Ponytail 5.1.0"
+        "Ponytail 5.4.0"
       ],
       "status": "assessed",
       "kindGuess": "named-skill",
       "whyInteresting": {
-        "en": "A named coding-agent minimization skill with a persistent shortcut ledger; outcome evidence remains project-authored.",
-        "ja": "永続的なshortcut台帳を持つ名前付きコーディングエージェント最小化スキル。成果証拠はプロジェクト自身の報告。"
+        "en": "v5.4.0 adds task-to-PR worktree execution, fresh review rounds, and corrected local telemetry, enabling a bounded paired pilot without establishing new outcome gains.",
+        "ja": "v5.4.0はtask-to-PR worktree実行、fresh review round、local telemetry修正を追加し、新しい成果gainを証明しないまま限定対比較PILOTを可能にする。"
       },
       "firstObserved": "2026-10-09",
-      "lastObserved": "2026-10-10",
-      "lifecycle": "rising",
+      "lastObserved": "2026-12-14",
+      "lifecycle": "enter-pilot",
       "evidenceState": "partially-verified",
       "radarSignalId": "ponytail",
       "atlasTermIds": [],
@@ -650,6 +650,11 @@
           "sensor": "github-public",
           "url": "https://github.com/DietrichGebert/ponytail/commit/88cedebb3c1f8d024ef361e13232bdf98c071481",
           "date": "2026-10-10"
+        },
+        {
+          "sensor": "github-public",
+          "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -1440,11 +1445,11 @@
       "status": "assessed",
       "kindGuess": "named-context-virtualization-implementation",
       "whyInteresting": {
-        "en": "Context Mode combines output interception, local indexing and retrieval, and session continuity across many coding hosts; claimed compression is concrete, but task success and retrieval misses are not independently measured.",
-        "ja": "Context Modeは多数のコーディングホストで出力遮断、ローカル索引・検索、セッション継続を統合する。圧縮主張は具体的だが、課題成功率と検索漏れは独立測定されていない。"
+        "en": "v2.2.20 now spans eleven hosts and fixes store lifecycle behavior, but independent paired evidence shows task economics can regress when output is too small to amortize tool and retrieval overhead.",
+        "ja": "v2.2.20は11 hostへ拡大しstore lifecycleを修正したが、独立対比較証拠はoutputがtool・retrieval overheadを償却できない場合にtask economicsが悪化し得ることを示す。"
       },
       "firstObserved": "2026-10-15",
-      "lastObserved": "2026-10-15",
+      "lastObserved": "2026-12-14",
       "lifecycle": "enter-radar",
       "evidenceState": "partially-verified",
       "radarSignalId": "context-mode",
@@ -1474,6 +1479,16 @@
           "sensor": "primary-docs",
           "url": "https://www.langchain.com/blog/context-engineering-deep-agents-remember",
           "date": "2026-10-15"
+        },
+        {
+          "sensor": "github-public",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20",
+          "date": "2026-12-14"
+        },
+        {
+          "sensor": "independent-press",
+          "url": "https://tianhuil.github.io/blog/does-context-mode-make-your-sessions-cheaper/",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -3181,6 +3196,97 @@
           "access": "open 204-task Java migration benchmark with build, startup, and behavioral validation",
           "sourceIds": [
             "ibm-scarfbench-kaggle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isolated-observable-parallel-agent-work",
+      "names": [
+        "isolated observable parallel agent work",
+        "worktree-isolated agent sessions"
+      ],
+      "status": "assessed",
+      "kindGuess": "category",
+      "durableConcept": "Run concurrent agents in separate working copies while preserving durable session state, overlap visibility, evidence, and explicit merge or discard review.",
+      "whyInteresting": {
+        "en": "Qwen Code, AgentSCM, dmux, and Parallel Code independently converge on inspectable parallel execution, while explicitly leaving security isolation and accepted-work outcomes unresolved.",
+        "ja": "Qwen Code、AgentSCM、dmux、Parallel Codeは検査可能なparallel executionへ独立収束するが、security隔離とaccepted-work成果は未解決のまま。"
+      },
+      "firstObserved": "2026-12-14",
+      "lastObserved": "2026-12-14",
+      "lifecycle": "enter-radar",
+      "evidenceState": "partially-verified",
+      "radarSignalId": "isolated-observable-parallel-agent-work",
+      "atlasTermIds": [
+        "agent-harness",
+        "human-on-the-loop"
+      ],
+      "judgment": {
+        "substance": 88,
+        "hype": 86,
+        "fieldImportance": 92,
+        "relevance": 97,
+        "evidenceDiversity": 84,
+        "momentum": 94
+      },
+      "observations": [
+        {
+          "sensor": "github-public",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+          "date": "2026-12-14"
+        },
+        {
+          "sensor": "github-public",
+          "url": "https://github.com/agentscm/agentscm/releases/tag/v0.15.0",
+          "date": "2026-12-14"
+        },
+        {
+          "sensor": "github-public",
+          "url": "https://github.com/standardagents/dmux",
+          "date": "2026-12-14"
+        },
+        {
+          "sensor": "primary-docs",
+          "url": "https://parallelcode.app/blog/parallel-ai-agents/",
+          "date": "2026-12-14"
+        }
+      ],
+      "implementations": [
+        {
+          "name": "Qwen Code isolated sessions",
+          "vendor": "Qwen",
+          "organizationId": "qwen",
+          "access": "open coding harness with multi-session state, health, and session-scoped accounting",
+          "sourceIds": [
+            "qwen-code-0-30-0"
+          ]
+        },
+        {
+          "name": "AgentSCM",
+          "vendor": "AgentSCM",
+          "organizationId": "agentscm",
+          "access": "open coordination layer with overlap ordering, checkpoints, rosters, validation, and multi-repository sessions",
+          "sourceIds": [
+            "agentscm-0-15-0"
+          ]
+        },
+        {
+          "name": "dmux",
+          "vendor": "Standard Agents",
+          "organizationId": "standardagents",
+          "access": "open worktree and terminal multiplexer with durable resumes, hooks, merge, and pull-request handoff",
+          "sourceIds": [
+            "dmux-repo"
+          ]
+        },
+        {
+          "name": "Parallel Code",
+          "vendor": "Parallel Code",
+          "organizationId": "parallel-code",
+          "access": "open worktree manager and dashboard with explicit shared-resource and access-control limitations",
+          "sourceIds": [
+            "parallel-code-worktree-isolation"
           ]
         }
       ]

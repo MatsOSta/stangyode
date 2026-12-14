@@ -9,36 +9,36 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-13",
+    "snapshot": "2026-12-14",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-13T07:03:15.843Z",
+    "asOf": "2026-12-14T07:02:18.031Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-13T07:03:15.843Z",
+        "lastAttemptAt": "2026-12-14T07:02:18.031Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 25,
+        "failureStreak": 26,
         "lastFailure": {
-          "at": "2026-12-13T07:03:15.843Z",
+          "at": "2026-12-14T07:02:18.031Z",
           "class": "rate_limit",
           "resolved": false
         }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-13T07:03:15.843Z",
+        "lastAttemptAt": "2026-12-14T07:02:18.031Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 25,
+        "failureStreak": 26,
         "lastFailure": {
-          "at": "2026-12-13T07:03:15.843Z",
+          "at": "2026-12-14T07:02:18.031Z",
           "class": "rate_limit",
           "resolved": false
         }
@@ -813,6 +813,51 @@
       {
         "sourceId": "open-factory-spec",
         "checkedAt": "2026-12-13",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "context-mode-2-2-20",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "context-mode-600-task-comparison",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "caveman-context-tools-comparison",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "ponytail-5-4-0",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "qwen-code-0-30-0",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "agentscm-0-15-0",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "shot-scraper-video",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "dmux-repo",
+        "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "parallel-code-worktree-isolation",
+        "checkedAt": "2026-12-14",
         "outcome": "relevant"
       }
     ],
@@ -1700,6 +1745,42 @@
           "Secure TDD Cloudflare security audit deterministic gates fresh verification sibling implementations",
           "Open Factory Spec conformance compatible runtime factories as code"
         ]
+      },
+      {
+        "id": "context-and-parallel-work-challenge-2026-12-14",
+        "label": {
+          "en": "Reversible context offloading and isolated observable parallel-work challenge",
+          "ja": "可逆context退避と隔離・観測可能なparallel workの検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "context-mode",
+          "ponytail",
+          "isolated-observable-parallel-agent-work"
+        ],
+        "sourceIds": [
+          "context-mode-2-2-20",
+          "context-mode-600-task-comparison",
+          "caveman-context-tools-comparison",
+          "ponytail-5-4-0",
+          "qwen-code-0-30-0",
+          "agentscm-0-15-0",
+          "shot-scraper-video",
+          "dmux-repo",
+          "parallel-code-worktree-isolation"
+        ],
+        "resultSummary": {
+          "en": "Context Mode remains a workload-specific PILOT: v2.2.20 broadens and repairs the implementation, while an older independent 600-task evaluation found higher median cost and turns. Ponytail 5.4.0 advances from WATCH to a paired instruction PILOT without new outcome evidence. Qwen Code, AgentSCM, dmux, and Parallel Code establish an isolated, observable parallel-work category; worktrees are working-copy boundaries, not security or outcome guarantees. Stage 2 dispositions cover 35 material Stage 1 objects exactly once (9 investigate, 19 monitor including 7 active repositories, 6 outside, 1 duplicate, 0 inaccessible). The publication scrape is partial: 3/3 feeds succeeded, 0/3 broad GitHub queries succeeded, 1,357 mentions and 225 repositories were retained, 49 mentions are in the rolling 72-hour window, and no repository is current. It first-saw 21 mentions after the injected run, so full coverage is not claimed; fixed-query GitHub also failed at 0/7.",
+          "ja": "Context Modeはworkload固有PILOTを維持。v2.2.20は実装範囲と修正を進めたが、旧versionの独立600-task評価ではmedian cost・turn増加を報告。Ponytail 5.4.0は新しい成果証拠なしでWATCHから対比較instruction PILOTへ進む。Qwen Code、AgentSCM、dmux、Parallel Codeが隔離・観測可能なparallel-work categoryを成立させるが、worktreeはworking-copy境界でありsecurityや成果保証ではない。Stage 2はStage 1の重要object 35件を重複なくdisposition（investigate 9、active repository 7件を含むmonitor 19、outside 6、duplicate 1、inaccessible 0）。公開用scrapeはpartialで、feed 3/3成功、広範GitHub query 0/3成功、mention 1,357件、repository 225件、rolling 72時間mention 49件、current repository 0件。注入run後に21 mentionをfirst-seenしたためfull coverageは主張せず、固定GitHubも0/7で失敗。"
+        },
+        "queries": [
+          "Context Mode v2.2.20 first-party release host support SQLite lifecycle",
+          "Context Mode independent benchmark cost turns retrieval criticism",
+          "reversible tool-output offloading sibling implementations Caveman RTK Headroom",
+          "Ponytail 5.4.0 release task-to-PR worktree telemetry benchmark",
+          "Qwen Code AgentSCM dmux Parallel Code isolated parallel agent work sessions overlap transcripts",
+          "worktree isolation security boundary shared resources accepted-work outcomes"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1779,7 +1860,8 @@
       "pandra",
       "agent-system-evaluation-beyond-final-test-passing",
       "superpowers-benchmark",
-      "open-factory-spec"
+      "open-factory-spec",
+      "isolated-observable-parallel-agent-work"
     ],
     "changelogEntriesChecked": [
       "v0",
@@ -1839,7 +1921,8 @@
       "radar-daily-2026-12-08",
       "radar-daily-2026-12-11",
       "radar-daily-2026-12-12",
-      "radar-daily-2026-12-13"
+      "radar-daily-2026-12-13",
+      "radar-daily-2026-12-14"
     ],
     "sensors": [
       {
@@ -2576,6 +2659,50 @@
           "en": "Add the Superpowers benchmark at bounded PILOT and OFS v0.1 at WATCH; strengthen existing harness-engineering and continuous-verification categories without score or status change; add no new durable category and make no Core Atlas promotion.",
           "ja": "Superpowers benchmarkを限定PILOT、OFS v0.1をWATCHへ追加。既存harness-engineering・continuous-verification categoryをscore・status変更なしで補強し、新しい持続categoryもCore Atlas昇格も行わない。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "context-mode",
+          "ponytail",
+          "isolated-observable-parallel-agent-work"
+        ],
+        "sourceIds": [
+          "context-mode-2-2-20",
+          "context-mode-600-task-comparison",
+          "caveman-context-tools-comparison",
+          "ponytail-5-4-0",
+          "qwen-code-0-30-0",
+          "agentscm-0-15-0",
+          "shot-scraper-video",
+          "dmux-repo",
+          "parallel-code-worktree-isolation"
+        ],
+        "summary": {
+          "en": "The material shift is toward controlling the working set and preserving inspectable concurrent execution. Context offloading is useful only when avoided output exceeds integration and retrieval overhead; parallel work becomes reviewable through isolated worktrees, durable sessions, overlap ordering, and portable evidence, but still needs sandbox, shared-resource, integration, and accepted-work gates.",
+          "ja": "重要な変化はworking set制御と検査可能なconcurrent executionの保持。context退避は回避出力がintegration・retrieval overheadを上回る場合に限り有用。parallel workは隔離worktree、durable session、overlap順序、portable evidenceでreview可能になるが、sandbox、共有resource、integration、accepted-work gateは依然必要。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "context-mode",
+          "ponytail",
+          "isolated-observable-parallel-agent-work"
+        ],
+        "sourceIds": [
+          "context-mode-2-2-20",
+          "context-mode-600-task-comparison",
+          "ponytail-5-4-0",
+          "qwen-code-0-30-0",
+          "agentscm-0-15-0",
+          "dmux-repo",
+          "parallel-code-worktree-isolation"
+        ],
+        "summary": {
+          "en": "Keep Context Mode at bounded PILOT, advance Ponytail from WATCH to a plain-versus-skill paired PILOT without score churn, and create a four-implementation isolated observable parallel-work PILOT category. Require prompt, transcript, diff, tests, external verification, resource isolation, merge/discard review, and successful-task cost; do not promote Core Atlas.",
+          "ja": "Context Modeは限定PILOTを維持し、Ponytailはscore変更なしでWATCHからplain-versus-skill対比較PILOTへ進め、4実装の隔離・観測可能parallel-work PILOT categoryを作成。prompt、transcript、diff、test、外部verification、resource隔離、merge/discard review、successful-task costを必須とし、Core Atlasへ昇格しない。"
+        }
       }
     ],
     "pipelineHealth": {
@@ -2657,7 +2784,7 @@
     },
     {
       "signalId": "ponytail",
-      "stage": "watch",
+      "stage": "pilot",
       "score": 28,
       "compatibility": "unknown"
     },
@@ -3103,6 +3230,12 @@
       "signalId": "open-factory-spec",
       "stage": "watch",
       "score": 10,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "isolated-observable-parallel-agent-work",
+      "stage": "pilot",
+      "score": 50,
       "compatibility": "unknown"
     }
   ],
@@ -3591,17 +3724,17 @@
         "confidence": 70
       },
       "recommendation": {
-        "en": "WATCH as a named code-minimization skill; test on one real task and reject line-count or token savings that reduce task success.",
-        "ja": "名前付きコード最小化スキルとしてWATCHする。実作業一件で検証し、タスク成功率を下げる行数・トークン削減は棄却する。"
+        "en": "PILOT plain/current instructions against Ponytail 5.4.0 on matched tasks; predeclare success, tests, maintainability, review time, cost, and tokens, and reject line savings that reduce accepted-work quality.",
+        "ja": "同一taskでplain/current instructionとPonytail 5.4.0を比較PILOT。成功、test、maintainability、review時間、cost、tokenを事前定義し、accepted-work品質を下げる行数削減は棄却する。"
       },
       "tradeoffs": [
         {
-          "en": "Shorter instructions and code can reduce review surface, but minimal output can omit necessary behavior.",
-          "ja": "短い指示とコードはレビュー面を減らせるが、最小出力は必要な振る舞いを欠く可能性がある。"
+          "en": "Task-to-PR worktrees, fresh review rounds, and local cost/test telemetry make a bounded evaluation easier to inspect.",
+          "ja": "task-to-PR worktree、fresh review round、local cost・test telemetryにより限定評価を検査しやすい。"
         },
         {
-          "en": "The shortcut ledger preserves intentional debt, but effectiveness evidence remains project-authored.",
-          "ja": "shortcut台帳は意図的負債を残すが、有効性の証拠はプロジェクト自身の報告に留まる。"
+          "en": "The outcome benchmark remains author-controlled and model-sensitive; recent accounting fixes also show that earlier telemetry was not a stable ground truth.",
+          "ja": "成果benchmarkは作者管理・model依存のままで、最近の会計修正は旧telemetryが安定ground truthでなかったことも示す。"
         }
       ],
       "compatibility": {
@@ -3617,12 +3750,13 @@
         "status": "partially-verified",
         "sourceIds": [
           "ponytail-5-1-0",
-          "ponytail-benchmark-hardening"
+          "ponytail-benchmark-hardening",
+          "ponytail-5-4-0"
         ],
-        "collectedAt": "2026-10-10",
+        "collectedAt": "2026-12-14",
         "method": {
-          "en": "Reviewed the tagged release and benchmark-hardening commit. No package was installed, and project-authored task-success claims were not independently reproduced.",
-          "ja": "タグ付きリリースとベンチマーク強化コミットを確認。パッケージは未導入で、プロジェクト自身のタスク成功主張は独立再現していない。"
+          "en": "Reviewed the v5.4.0 release and existing benchmark-hardening evidence. No software was installed and no task was rerun.",
+          "ja": "v5.4.0 releaseと既存benchmark hardening証拠を確認。softwareは導入せずtaskも再実行していない。"
         }
       },
       "history": [
@@ -3657,6 +3791,19 @@
           "event": {
             "en": "Benchmark judging was hardened around delivered diffs, blinded markers, timeout separation, and self-test gates; confidence rose slightly, but the evidence remains project-authored.",
             "ja": "提出差分、盲検化、タイムアウト分離、自己テストゲートによりベンチマーク判定を強化。信頼度をわずかに上げたが、証拠はプロジェクト自身の報告。"
+          },
+          "scores": {
+            "frontier": 72,
+            "adoption": 28,
+            "fit": 66,
+            "confidence": 70
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "event": {
+            "en": "Advanced from WATCH to a bounded paired PILOT after task-to-PR worktree execution and inspectable telemetry matured; no score changed because no fresh controlled outcome benchmark was published.",
+            "ja": "task-to-PR worktree実行と検査可能telemetryの成熟によりWATCHから限定対比較PILOTへ進めた。新しい対照成果benchmarkがないためscoreは変更しない。"
           },
           "scores": {
             "frontier": 72,
@@ -5259,17 +5406,17 @@
         "confidence": 82
       },
       "recommendation": {
-        "en": "PILOT only in a disposable repository with paired tasks; measure task success, retrieval misses, latency, crashes, permission-boundary behavior, and recovery after compaction.",
-        "ja": "使い捨てリポジトリで対比較課題に限定してPILOT。課題成功率、検索漏れ、遅延、クラッシュ、権限境界動作、圧縮後復旧を測る。"
+        "en": "PILOT only on paired output-heavy tasks in a disposable repository; measure successful-task cost, retrieval misses, extra turns, latency, crashes, permission boundaries, and compaction recovery against the normal harness.",
+        "ja": "使い捨てrepositoryのoutput-heavy対比較taskに限定してPILOT。通常harnessと比べ、successful-task cost、検索漏れ、追加turn、遅延、crash、権限境界、圧縮後復旧を測る。"
       },
       "tradeoffs": [
         {
-          "en": "Interception, local full-text retrieval, and continuity can keep bulky output out of the active window, but maintainer byte savings do not establish better task outcomes.",
-          "ja": "遮断、ローカル全文検索、継続性は巨大出力を作業文脈から外せるが、保守者のバイト削減値は課題成果改善を証明しない。"
+          "en": "v2.2.20 supports eleven hosts and repairs store lifecycle behavior; local indexing and selective retrieval can remove large logs, browser snapshots, and JSON from the active window.",
+          "ja": "v2.2.20は11 hostを支援しstore lifecycleを修正。local indexingと選択retrievalはlarge log、browser snapshot、JSONをactive windowから外せる。"
         },
         {
-          "en": "Host support is uneven, MCP tools enlarge the execution trust boundary, and retrieval can hide evidence the agent fails to request.",
-          "ja": "ホスト対応は不均一で、MCPツールは実行信頼境界を広げ、検索されない証拠を隠す可能性がある。"
+          "en": "The 99% headline measures selected output bytes, not task economics; an older independent 600-task Pi evaluation found higher median cost, turns, and input tokens, so short or ordinary coding tasks may regress.",
+          "ja": "99%見出しは選択output byteでありtask economicsではない。旧versionの独立600-task Pi評価はmedian cost、turn、input token増加を報告し、短い通常coding taskは悪化し得る。"
         }
       ],
       "compatibility": {
@@ -5286,12 +5433,15 @@
         "sourceIds": [
           "context-mode-repo",
           "context-mode-platform-support",
-          "langchain-context-offloading"
+          "langchain-context-offloading",
+          "context-mode-2-2-20",
+          "context-mode-600-task-comparison",
+          "caveman-context-tools-comparison"
         ],
-        "collectedAt": "2026-10-15",
+        "collectedAt": "2026-12-14",
         "method": {
-          "en": "Reviewed the first-party repository and host matrix, then challenged novelty against an independent sibling offloading implementation. No software was installed and no task benchmark was rerun.",
-          "ja": "一次リポジトリとホスト表を確認し、独立した同等の退避実装と新規性を比較。ソフトウェアは導入せず、課題ベンチマークも再実行していない。"
+          "en": "Reviewed the current first-party release, challenged task economics with an independent 600-task paired evaluation, and compared sibling recovery/interception designs. No software was installed and no benchmark was reproduced.",
+          "ja": "現行一次releaseを確認し、独立600-task対比較評価でtask economicsを反証検証し、同等実装のrecovery・interception設計を比較。softwareは導入せずbenchmarkも再現していない。"
         }
       },
       "history": [
@@ -5300,6 +5450,19 @@
           "event": {
             "en": "Added at PILOT because the implementation is concrete and operationally relevant, while end-to-end quality and security benefit remain unverified.",
             "ja": "実装が具体的で運用上関連する一方、エンドツーエンド品質と安全上の利点は未検証のためPILOTへ追加。"
+          },
+          "scores": {
+            "frontier": 86,
+            "adoption": 58,
+            "fit": 92,
+            "confidence": 82
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "event": {
+            "en": "v2.2.20 expanded and repaired the active implementation, while independent counterevidence kept the recommendation workload-specific and bounded; scores and PILOT status remain unchanged.",
+            "ja": "v2.2.20で現行実装の範囲と修正が進んだ一方、独立反証により推奨はworkload固有・限定のまま。scoreとPILOT statusは不変。"
           },
           "scores": {
             "frontier": 86,
@@ -9948,6 +10111,115 @@
             "adoption": 10,
             "fit": 82,
             "confidence": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "isolated-observable-parallel-agent-work",
+      "name": {
+        "en": "Isolated, observable parallel agent work",
+        "ja": "隔離・観測可能な並列エージェント作業"
+      },
+      "kind": "concept",
+      "atlasTermIds": [
+        "agent-harness",
+        "human-on-the-loop"
+      ],
+      "scores": {
+        "frontier": 91,
+        "adoption": 50,
+        "fit": 97,
+        "confidence": 84
+      },
+      "recommendation": {
+        "en": "PILOT two independent tasks in worktree-isolated sessions with durable transcripts, diffs, tests, overlap/conflict visibility, and explicit merge or discard review; compare accepted-work quality, cost, elapsed time, rework, and supervision burden with sequential work.",
+        "ja": "独立task 2件をworktree隔離sessionでPILOTし、durable transcript、diff、test、overlap・conflict可視性、明示的merge・discard reviewを保持。sequential作業とaccepted-work品質、cost、経過時間、手戻り、監督負荷を比較する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "Qwen Code, AgentSCM, dmux, and Parallel Code independently converge on isolated working copies, durable sessions, visible state, and merge or handoff lifecycles.",
+          "ja": "Qwen Code、AgentSCM、dmux、Parallel Codeは隔離working copy、durable session、visible state、merge・handoff lifecycleへ独立に収束する。"
+        },
+        {
+          "en": "Worktrees do not isolate filesystem authority, ports, databases, credentials, or compute; concurrency can move conflicts to integration and increase review cost without improving accepted work.",
+          "ja": "worktreeはfilesystem権限、port、database、credential、computeを隔離しない。concurrencyはconflictをintegrationへ移し、accepted workを改善せずreview costを増やし得る。"
+        }
+      ],
+      "implementations": [
+        {
+          "name": "Qwen Code isolated sessions",
+          "vendor": "Qwen",
+          "organizationId": "qwen",
+          "access": "open coding harness with multi-session state, health, and session-scoped accounting",
+          "sourceIds": [
+            "qwen-code-0-30-0"
+          ]
+        },
+        {
+          "name": "AgentSCM",
+          "vendor": "AgentSCM",
+          "organizationId": "agentscm",
+          "access": "open coordination layer with overlap ordering, checkpoints, rosters, validation, and multi-repository sessions",
+          "sourceIds": [
+            "agentscm-0-15-0"
+          ]
+        },
+        {
+          "name": "dmux",
+          "vendor": "Standard Agents",
+          "organizationId": "standardagents",
+          "access": "open worktree and terminal multiplexer with durable resumes, hooks, merge, and pull-request handoff",
+          "sourceIds": [
+            "dmux-repo"
+          ]
+        },
+        {
+          "name": "Parallel Code",
+          "vendor": "Parallel Code",
+          "organizationId": "parallel-code",
+          "access": "open worktree manager and dashboard with explicit shared-resource and access-control limitations",
+          "sourceIds": [
+            "parallel-code-worktree-isolation"
+          ]
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "The pattern matches focused parallel research and coding, but no Stangyode task has compared accepted-work quality, shared-resource failures, integration cost, or supervision burden.",
+          "ja": "patternはfocused parallel research・codingに合うが、Stangyode taskでaccepted-work品質、共有resource failure、integration cost、監督負荷を比較していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "qwen-code-0-30-0",
+          "agentscm-0-15-0",
+          "shot-scraper-video",
+          "dmux-repo",
+          "parallel-code-worktree-isolation"
+        ],
+        "collectedAt": "2026-12-14",
+        "method": {
+          "en": "Compared four independently operated first-party implementations and a portable browser-recording evidence surface. No software was installed and no parallel-work outcome benchmark was reproduced.",
+          "ja": "独立運営4件の一次実装とportable browser-recording evidence面を比較。softwareは導入せずparallel-work成果benchmarkも再現していない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-14",
+          "event": {
+            "en": "Created at bounded PILOT after four independent implementations converged on worktree isolation, durable sessions, visible coordination, and explicit integration lifecycles; outcome and security gains remain unproven.",
+            "ja": "4独立実装がworktree隔離、durable session、visible coordination、明示integration lifecycleへ収束したため限定PILOT category化。成果・security gainは未証明。"
+          },
+          "scores": {
+            "frontier": 91,
+            "adoption": 50,
+            "fit": 97,
+            "confidence": 84
           }
         }
       ]

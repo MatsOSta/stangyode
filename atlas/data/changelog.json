@@ -346,5 +346,11 @@
     "label": "radar-daily-2026-12-13",
     "en": "Daily Radar: the Superpowers benchmark enters bounded PILOT and strengthens model/version-specific harness regression testing; Open Factory Spec v0.1 enters WATCH; Secure TDD and Cloudflare security-audit strengthen continuous verification without score or status changes. Broad attention discovery is partial at 3/3 feeds and 2/3 broad GitHub queries; fixed-query GitHub failed before 0/7 completed, pipeline health remains partial, and Core Atlas is unchanged.",
     "ja": "日次Radar：Superpowers benchmarkを限定PILOTへ追加し、model・version固有harness回帰試験を補強。Open Factory Spec v0.1をWATCHへ追加。Secure TDDとCloudflare security-auditでcontinuous verificationをscore・status変更なしで補強。広範attention discoveryはfeed 3/3、広範GitHub query 2/3でpartial、固定query GitHubは0/7完了前に失敗。pipeline healthはpartialを維持し、Core Atlasは不変。"
+  },
+  {
+    "date": "2026-12-14",
+    "label": "radar-daily-2026-12-14",
+    "en": "Daily Radar: Ponytail 5.4.0 advances from WATCH to bounded paired PILOT; Context Mode remains a workload-specific PILOT with current release evidence and independent counterevidence; isolated, observable parallel agent work becomes a four-implementation PILOT category. Broad attention discovery is partial at 3/3 feeds and 0/3 broad GitHub queries, fixed-query GitHub failed at 0/7, pipeline health remains partial, and Core Atlas is unchanged.",
+    "ja": "日次Radar：Ponytail 5.4.0をWATCHから限定対比較PILOTへ進める。Context Modeは現行release証拠と独立反証を伴うworkload固有PILOTを維持。隔離・観測可能なparallel agent workを4実装のPILOT category化。広範attention discoveryはfeed 3/3・広範GitHub query 0/3でpartial、固定GitHubは0/7で失敗。pipeline healthはpartialを維持し、Core Atlasは不変。"
   }
 ]
