@@ -2566,5 +2566,77 @@
       "en": "First-party declarative factories-as-code specification covering workers, stages, automations, runners, governance, scorers, and benchmarks. The v0.1 repository has no independent conformance suite or independently operated compatible runtime.",
       "ja": "worker、stage、automation、runner、governance、scorer、benchmarkを扱う宣言的factories-as-code仕様の一次repository。v0.1には独立conformance suiteも独立運営の互換runtimeもない。"
     }
+  },
+  "context-mode-2-2-20": {
+    "title": "Context Mode v2.2.20 release",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20",
+    "note": {
+      "en": "First-party release fixing SQLite store lifecycle cleanup and documenting one-version distribution across eleven hosts; it establishes current implementation activity, not task economics.",
+      "ja": "SQLite storeのlifecycle cleanupを修正し、11 hostへの単一version配布を記録する一次release。現行実装活動は示すがtask economicsは証明しない。"
+    }
+  },
+  "context-mode-600-task-comparison": {
+    "title": "Does context-mode make your sessions cheaper?",
+    "url": "https://tianhuil.github.io/blog/does-context-mode-make-your-sessions-cheaper/",
+    "note": {
+      "en": "Independent 600-task paired Pi evaluation of v1.0.169 reporting no significant pass-rate change and higher median cost, turns, and input tokens; version and host differ from v2.2.20.",
+      "ja": "v1.0.169をPiで比較した独立600-task評価。pass rateの有意差なし、median cost・turn・input token増加を報告するが、versionとhostはv2.2.20と異なる。"
+    }
+  },
+  "caveman-context-tools-comparison": {
+    "title": "Caveman, RTK, Headroom, and context-mode compared",
+    "url": "https://caveman.so/news/caveman-vs-rtk-headroom-context-mode",
+    "note": {
+      "en": "Sibling-implementation comparison separating interception scope, recovery semantics, telemetry, and measurement denominators; written by a competitor and not an independent Context Mode reproduction.",
+      "ja": "interception範囲、recovery意味論、telemetry、測定分母を分離する同等実装比較。競合作者によるものでContext Modeの独立再現ではない。"
+    }
+  },
+  "ponytail-5-4-0": {
+    "title": "Ponytail 5.4.0 release",
+    "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0",
+    "note": {
+      "en": "First-party release adding task-to-PR worktree execution, fresh review rounds, and corrected local telemetry accounting; no fresh controlled outcome benchmark is supplied.",
+      "ja": "task-to-PRのworktree実行、fresh review round、local telemetry会計修正を追加した一次release。新しい対照成果benchmarkは提示しない。"
+    }
+  },
+  "qwen-code-0-30-0": {
+    "title": "Qwen Code 0.30.0 release",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+    "note": {
+      "en": "First-party release documenting isolated session accounting, recoverable hooks, sharded active sessions, cross-session search, and per-agent MCP boundaries; comparative accepted-work outcomes are not reported.",
+      "ja": "隔離session会計、復旧可能hook、active session sharding、cross-session search、agent別MCP境界を記録する一次release。accepted-workの比較成果は報告しない。"
+    }
+  },
+  "agentscm-0-15-0": {
+    "title": "AgentSCM 0.15.0 release",
+    "url": "https://github.com/agentscm/agentscm/releases/tag/v0.15.0",
+    "note": {
+      "en": "First-party release adding overlap ordering, cross-host subagent rosters, checkpoints, usage summaries, multi-repository sessions, and parallel-load fixes; outcome claims remain unverified.",
+      "ja": "overlap順序付け、cross-host subagent roster、checkpoint、usage summary、multi-repository session、parallel load修正を追加する一次release。成果主張は未検証。"
+    }
+  },
+  "shot-scraper-video": {
+    "title": "shot-scraper video documentation",
+    "url": "https://shot-scraper.datasette.io/en/stable/video.html",
+    "note": {
+      "en": "First-party documentation for YAML-defined browser recordings with explicit setup, waits, actions, screenshots, and failure exits; video is evidence support, not correctness proof.",
+      "ja": "明示的setup、wait、action、screenshot、failure exitを持つYAML定義browser recordingの一次資料。videoはevidence支援であり正確性証明ではない。"
+    }
+  },
+  "dmux-repo": {
+    "title": "dmux repository",
+    "url": "https://github.com/standardagents/dmux",
+    "note": {
+      "en": "First-party open implementation of worktree-isolated agent panes, durable resumable terminals, lifecycle hooks, merge, and pull-request handoff across multiple harnesses.",
+      "ja": "複数harness向けworktree隔離agent pane、durable resume terminal、lifecycle hook、merge、pull-request handoffの公開一次実装。"
+    }
+  },
+  "parallel-code-worktree-isolation": {
+    "title": "Parallel Code worktree isolation guide",
+    "url": "https://parallelcode.app/blog/parallel-ai-agents/",
+    "note": {
+      "en": "First-party sibling implementation and limitation guide: worktrees isolate working copies but are not access controls, and shared ports, databases, resources, and integration conflicts remain.",
+      "ja": "同等実装の一次資料兼制約guide。worktreeはworking copyを隔離するがaccess controlではなく、port、database、resource、integration conflictは共有され得る。"
+    }
   }
 }

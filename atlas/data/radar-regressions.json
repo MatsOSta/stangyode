@@ -586,6 +586,24 @@
       "categoryId": "agent-harness-engineering",
       "competitorSourceId": "harness2-paper",
       "expectedCategoryStage": "pilot"
+    },
+    {
+      "id": "isolated-observable-parallel-work-independent-implementations",
+      "type": "category-evidence-threshold",
+      "signalId": "isolated-observable-parallel-agent-work",
+      "minimumIndependentOrganizations": 4,
+      "requiredOrganizationIds": [
+        "qwen",
+        "agentscm",
+        "standardagents",
+        "parallel-code"
+      ],
+      "requiredSourceIds": [
+        "qwen-code-0-30-0",
+        "agentscm-0-15-0",
+        "dmux-repo",
+        "parallel-code-worktree-isolation"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-13
+Snapshot / スナップショット: 2026-12-14
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,11 +8,11 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-13T07:03:15.843Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-14T07:02:18.031Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 25; last failure rate_limit at 2026-12-13T07:03:15.843Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 25; last failure rate_limit at 2026-12-13T07:03:15.843Z (unresolved)
+- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 26; last failure rate_limit at 2026-12-14T07:02:18.031Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 26; last failure rate_limit at 2026-12-14T07:02:18.031Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
@@ -175,6 +175,15 @@ As of / 基準時刻: 2026-12-13T07:03:15.843Z; cadence / 頻度: daily; data / 
 - [Secure TDD Agent Framework repository](https://github.com/h3xar0n/secure-tdd-agent-framework): relevant; checked 2026-12-13; source secure-tdd-agent-framework
 - [Cloudflare security-audit skill repository](https://github.com/cloudflare/security-audit-skill): relevant; checked 2026-12-13; source cloudflare-security-audit-skill
 - [Open Factory Spec v0.1 repository](https://github.com/warpdotdev/open-factory-spec): relevant; checked 2026-12-13; source open-factory-spec
+- [Context Mode v2.2.20 release](https://github.com/mksglu/context-mode/releases/tag/v2.2.20): relevant; checked 2026-12-14; source context-mode-2-2-20
+- [Does context-mode make your sessions cheaper?](https://tianhuil.github.io/blog/does-context-mode-make-your-sessions-cheaper/): relevant; checked 2026-12-14; source context-mode-600-task-comparison
+- [Caveman, RTK, Headroom, and context-mode compared](https://caveman.so/news/caveman-vs-rtk-headroom-context-mode): relevant; checked 2026-12-14; source caveman-context-tools-comparison
+- [Ponytail 5.4.0 release](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0): relevant; checked 2026-12-14; source ponytail-5-4-0
+- [Qwen Code 0.30.0 release](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0): relevant; checked 2026-12-14; source qwen-code-0-30-0
+- [AgentSCM 0.15.0 release](https://github.com/agentscm/agentscm/releases/tag/v0.15.0): relevant; checked 2026-12-14; source agentscm-0-15-0
+- [shot-scraper video documentation](https://shot-scraper.datasette.io/en/stable/video.html): relevant; checked 2026-12-14; source shot-scraper-video
+- [dmux repository](https://github.com/standardagents/dmux): relevant; checked 2026-12-14; source dmux-repo
+- [Parallel Code worktree isolation guide](https://parallelcode.app/blog/parallel-ai-agents/): relevant; checked 2026-12-14; source parallel-code-worktree-isolation
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -519,11 +528,25 @@ Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchma
 - `Secure TDD Cloudflare security audit deterministic gates fresh verification sibling implementations`
 - `Open Factory Spec conformance compatible runtime factories as code`
 
+### Reversible context offloading and isolated observable parallel-work challenge / 可逆context退避と隔離・観測可能なparallel workの検証
+Context Mode remains a workload-specific PILOT: v2.2.20 broadens and repairs the implementation, while an older independent 600-task evaluation found higher median cost and turns. Ponytail 5.4.0 advances from WATCH to a paired instruction PILOT without new outcome evidence. Qwen Code, AgentSCM, dmux, and Parallel Code establish an isolated, observable parallel-work category; worktrees are working-copy boundaries, not security or outcome guarantees. Stage 2 dispositions cover 35 material Stage 1 objects exactly once (9 investigate, 19 monitor including 7 active repositories, 6 outside, 1 duplicate, 0 inaccessible). The publication scrape is partial: 3/3 feeds succeeded, 0/3 broad GitHub queries succeeded, 1,357 mentions and 225 repositories were retained, 49 mentions are in the rolling 72-hour window, and no repository is current. It first-saw 21 mentions after the injected run, so full coverage is not claimed; fixed-query GitHub also failed at 0/7. / Context Modeはworkload固有PILOTを維持。v2.2.20は実装範囲と修正を進めたが、旧versionの独立600-task評価ではmedian cost・turn増加を報告。Ponytail 5.4.0は新しい成果証拠なしでWATCHから対比較instruction PILOTへ進む。Qwen Code、AgentSCM、dmux、Parallel Codeが隔離・観測可能なparallel-work categoryを成立させるが、worktreeはworking-copy境界でありsecurityや成果保証ではない。Stage 2はStage 1の重要object 35件を重複なくdisposition（investigate 9、active repository 7件を含むmonitor 19、outside 6、duplicate 1、inaccessible 0）。公開用scrapeはpartialで、feed 3/3成功、広範GitHub query 0/3成功、mention 1,357件、repository 225件、rolling 72時間mention 49件、current repository 0件。注入run後に21 mentionをfirst-seenしたためfull coverageは主張せず、固定GitHubも0/7で失敗。
+
+Targets: context-mode, ponytail, isolated-observable-parallel-agent-work
+
+Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context-tools-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, shot-scraper-video, dmux-repo, parallel-code-worktree-isolation
+
+- `Context Mode v2.2.20 first-party release host support SQLite lifecycle`
+- `Context Mode independent benchmark cost turns retrieval criticism`
+- `reversible tool-output offloading sibling implementations Caveman RTK Headroom`
+- `Ponytail 5.4.0 release task-to-PR worktree telemetry benchmark`
+- `Qwen Code AgentSCM dmux Parallel Code isolated parallel agent work sessions overlap transcripts`
+- `worktree isolation security boundary shared resources accepted-work outcomes`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -565,6 +588,8 @@ Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchma
 - material-finding; superpowers-benchmark, agent-harness-engineering: Harness guidance is an empirical, model- and version-specific variable: the pinned Superpowers archive reports regressions for two stronger Codex models and improvement for a weaker one, while independent sibling comparisons show different directions. Attention and repository popularity do not establish universal value. / harness guidanceはmodel・version固有の実証変数である。固定Superpowers archiveは強いCodex model 2件で退行、弱いmodel 1件で改善を報告し、独立同等比較は異なる方向を示す。注目やrepository人気は普遍的価値を証明しない。; evidence: rhiever-superpowers-benchmark, obra-superpowers, freehand-project, surge-harness-benchmark
 - material-finding; continuous-behavioral-verification, open-factory-spec: Executable gates and fresh verification are converging below prompts, while factory definitions are becoming versioned configuration. Control implementation is inspectable, but security efficacy and OFS portability remain unverified. / 実行可能gateとfresh verificationはprompt外へ収束し、factory定義はversion管理configurationになりつつある。control実装は検査可能だが、security有効性とOFS portabilityは未検証。; evidence: secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec, warp-factories-how-it-works
 - editorial-decision; superpowers-benchmark, agent-harness-engineering, continuous-behavioral-verification, open-factory-spec: Add the Superpowers benchmark at bounded PILOT and OFS v0.1 at WATCH; strengthen existing harness-engineering and continuous-verification categories without score or status change; add no new durable category and make no Core Atlas promotion. / Superpowers benchmarkを限定PILOT、OFS v0.1をWATCHへ追加。既存harness-engineering・continuous-verification categoryをscore・status変更なしで補強し、新しい持続categoryもCore Atlas昇格も行わない。; evidence: rhiever-superpowers-benchmark, obra-superpowers, freehand-project, surge-harness-benchmark, secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec
+- material-finding; context-mode, ponytail, isolated-observable-parallel-agent-work: The material shift is toward controlling the working set and preserving inspectable concurrent execution. Context offloading is useful only when avoided output exceeds integration and retrieval overhead; parallel work becomes reviewable through isolated worktrees, durable sessions, overlap ordering, and portable evidence, but still needs sandbox, shared-resource, integration, and accepted-work gates. / 重要な変化はworking set制御と検査可能なconcurrent executionの保持。context退避は回避出力がintegration・retrieval overheadを上回る場合に限り有用。parallel workは隔離worktree、durable session、overlap順序、portable evidenceでreview可能になるが、sandbox、共有resource、integration、accepted-work gateは依然必要。; evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context-tools-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, shot-scraper-video, dmux-repo, parallel-code-worktree-isolation
+- editorial-decision; context-mode, ponytail, isolated-observable-parallel-agent-work: Keep Context Mode at bounded PILOT, advance Ponytail from WATCH to a plain-versus-skill paired PILOT without score churn, and create a four-implementation isolated observable parallel-work PILOT category. Require prompt, transcript, diff, tests, external verification, resource isolation, merge/discard review, and successful-task cost; do not promote Core Atlas. / Context Modeは限定PILOTを維持し、Ponytailはscore変更なしでWATCHからplain-versus-skill対比較PILOTへ進め、4実装の隔離・観測可能parallel-work PILOT categoryを作成。prompt、transcript、diff、test、外部verification、resource隔離、merge/discard review、successful-task costを必須とし、Core Atlasへ昇格しない。; evidence: context-mode-2-2-20, context-mode-600-task-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, dmux-repo, parallel-code-worktree-isolation
 
 ## Signals / シグナル
 
@@ -635,18 +660,19 @@ Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchma
   - 2026-09-24: Seeded as the highest-fit practice candidate. / 適合度の高い実践候補としてシード。
 
 ### Ponytail / Ponytail
-- Adoption stage / 導入段階: WATCH (28/100)
+- Adoption stage / 導入段階: PILOT (28/100)
 - Scores / スコア: frontier 72, fit 66, confidence 70
-- Recommendation / 推奨: WATCH as a named code-minimization skill; test on one real task and reject line-count or token savings that reduce task success. / 名前付きコード最小化スキルとしてWATCHする。実作業一件で検証し、タスク成功率を下げる行数・トークン削減は棄却する。
+- Recommendation / 推奨: PILOT plain/current instructions against Ponytail 5.4.0 on matched tasks; predeclare success, tests, maintainability, review time, cost, and tokens, and reject line savings that reduce accepted-work quality. / 同一taskでplain/current instructionとPonytail 5.4.0を比較PILOT。成功、test、maintainability、review時間、cost、tokenを事前定義し、accepted-work品質を下げる行数削減は棄却する。
 - Compatibility / 互換性: UNKNOWN — No canonical artifact or compatibility evidence was supplied for this seed. / このシードには正規アーティファクトも互換性の証拠も提供されていない。
 - Trade-offs / トレードオフ:
-  - Shorter instructions and code can reduce review surface, but minimal output can omit necessary behavior. / 短い指示とコードはレビュー面を減らせるが、最小出力は必要な振る舞いを欠く可能性がある。
-  - The shortcut ledger preserves intentional debt, but effectiveness evidence remains project-authored. / shortcut台帳は意図的負債を残すが、有効性の証拠はプロジェクト自身の報告に留まる。
-- Provenance / 来歴: verification; partially-verified; 2026-10-10
+  - Task-to-PR worktrees, fresh review rounds, and local cost/test telemetry make a bounded evaluation easier to inspect. / task-to-PR worktree、fresh review round、local cost・test telemetryにより限定評価を検査しやすい。
+  - The outcome benchmark remains author-controlled and model-sensitive; recent accounting fixes also show that earlier telemetry was not a stable ground truth. / 成果benchmarkは作者管理・model依存のままで、最近の会計修正は旧telemetryが安定ground truthでなかったことも示す。
+- Provenance / 来歴: verification; partially-verified; 2026-12-14
 - History / 履歴:
   - 2026-09-24: Added as an unverified candidate; no evidence collected. / 未検証候補として追加。証拠は収集していない。
   - 2026-10-09: Verified the 5.1.0 release and neutral shortcut ledger; project-authored outcome claims justify learning, not adoption. / 5.1.0リリースと中立なshortcut台帳を確認。プロジェクト自身の成果主張は学習には値するが導入根拠にはならない。
   - 2026-10-10: Benchmark judging was hardened around delivered diffs, blinded markers, timeout separation, and self-test gates; confidence rose slightly, but the evidence remains project-authored. / 提出差分、盲検化、タイムアウト分離、自己テストゲートによりベンチマーク判定を強化。信頼度をわずかに上げたが、証拠はプロジェクト自身の報告。
+  - 2026-12-14: Advanced from WATCH to a bounded paired PILOT after task-to-PR worktree execution and inspectable telemetry matured; no score changed because no fresh controlled outcome benchmark was published. / task-to-PR worktree実行と検査可能telemetryの成熟によりWATCHから限定対比較PILOTへ進めた。新しい対照成果benchmarkがないためscoreは変更しない。
 
 ### Caveman / Caveman
 - Adoption stage / 導入段階: WATCH (34/100)
@@ -867,14 +893,15 @@ Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchma
 ### Context Mode / Context Mode
 - Adoption stage / 導入段階: PILOT (58/100)
 - Scores / スコア: frontier 86, fit 92, confidence 82
-- Recommendation / 推奨: PILOT only in a disposable repository with paired tasks; measure task success, retrieval misses, latency, crashes, permission-boundary behavior, and recovery after compaction. / 使い捨てリポジトリで対比較課題に限定してPILOT。課題成功率、検索漏れ、遅延、クラッシュ、権限境界動作、圧縮後復旧を測る。
+- Recommendation / 推奨: PILOT only on paired output-heavy tasks in a disposable repository; measure successful-task cost, retrieval misses, extra turns, latency, crashes, permission boundaries, and compaction recovery against the normal harness. / 使い捨てrepositoryのoutput-heavy対比較taskに限定してPILOT。通常harnessと比べ、successful-task cost、検索漏れ、追加turn、遅延、crash、権限境界、圧縮後復旧を測る。
 - Compatibility / 互換性: UNKNOWN — The pattern fits long Hermes and coding sessions, but no Stangyode task has measured quality, security, latency, or recovery. / 長時間のHermes・コーディングセッションに合う可能性はあるが、Stangyode課題で品質、安全性、遅延、復旧を測っていない。
 - Trade-offs / トレードオフ:
-  - Interception, local full-text retrieval, and continuity can keep bulky output out of the active window, but maintainer byte savings do not establish better task outcomes. / 遮断、ローカル全文検索、継続性は巨大出力を作業文脈から外せるが、保守者のバイト削減値は課題成果改善を証明しない。
-  - Host support is uneven, MCP tools enlarge the execution trust boundary, and retrieval can hide evidence the agent fails to request. / ホスト対応は不均一で、MCPツールは実行信頼境界を広げ、検索されない証拠を隠す可能性がある。
-- Provenance / 来歴: discovery; partially-verified; 2026-10-15
+  - v2.2.20 supports eleven hosts and repairs store lifecycle behavior; local indexing and selective retrieval can remove large logs, browser snapshots, and JSON from the active window. / v2.2.20は11 hostを支援しstore lifecycleを修正。local indexingと選択retrievalはlarge log、browser snapshot、JSONをactive windowから外せる。
+  - The 99% headline measures selected output bytes, not task economics; an older independent 600-task Pi evaluation found higher median cost, turns, and input tokens, so short or ordinary coding tasks may regress. / 99%見出しは選択output byteでありtask economicsではない。旧versionの独立600-task Pi評価はmedian cost、turn、input token増加を報告し、短い通常coding taskは悪化し得る。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-14
 - History / 履歴:
   - 2026-10-15: Added at PILOT because the implementation is concrete and operationally relevant, while end-to-end quality and security benefit remain unverified. / 実装が具体的で運用上関連する一方、エンドツーエンド品質と安全上の利点は未検証のためPILOTへ追加。
+  - 2026-12-14: v2.2.20 expanded and repaired the active implementation, while independent counterevidence kept the recommendation workload-specific and bounded; scores and PILOT status remain unchanged. / v2.2.20で現行実装の範囲と修正が進んだ一方、独立反証により推奨はworkload固有・限定のまま。scoreとPILOT statusは不変。
 
 ### Agent37 / Agent37
 - Adoption stage / 導入段階: PILOT (52/100)
@@ -1558,6 +1585,18 @@ Evidence: rhiever-superpowers-benchmark, obra-superpowers, surge-harness-benchma
 - Provenance / 来歴: discovery; partially-verified; 2026-12-13
 - History / 履歴:
   - 2026-12-13: Added at WATCH as a named specification proposal; no durable standard category or adoption claim is created. / 名前付き仕様提案としてWATCHへ追加。持続的standard categoryやadoption主張は作成しない。
+
+### Isolated, observable parallel agent work / 隔離・観測可能な並列エージェント作業
+- Adoption stage / 導入段階: PILOT (50/100)
+- Scores / スコア: frontier 91, fit 97, confidence 84
+- Recommendation / 推奨: PILOT two independent tasks in worktree-isolated sessions with durable transcripts, diffs, tests, overlap/conflict visibility, and explicit merge or discard review; compare accepted-work quality, cost, elapsed time, rework, and supervision burden with sequential work. / 独立task 2件をworktree隔離sessionでPILOTし、durable transcript、diff、test、overlap・conflict可視性、明示的merge・discard reviewを保持。sequential作業とaccepted-work品質、cost、経過時間、手戻り、監督負荷を比較する。
+- Compatibility / 互換性: UNKNOWN — The pattern matches focused parallel research and coding, but no Stangyode task has compared accepted-work quality, shared-resource failures, integration cost, or supervision burden. / patternはfocused parallel research・codingに合うが、Stangyode taskでaccepted-work品質、共有resource failure、integration cost、監督負荷を比較していない。
+- Trade-offs / トレードオフ:
+  - Qwen Code, AgentSCM, dmux, and Parallel Code independently converge on isolated working copies, durable sessions, visible state, and merge or handoff lifecycles. / Qwen Code、AgentSCM、dmux、Parallel Codeは隔離working copy、durable session、visible state、merge・handoff lifecycleへ独立に収束する。
+  - Worktrees do not isolate filesystem authority, ports, databases, credentials, or compute; concurrency can move conflicts to integration and increase review cost without improving accepted work. / worktreeはfilesystem権限、port、database、credential、computeを隔離しない。concurrencyはconflictをintegrationへ移し、accepted workを改善せずreview costを増やし得る。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-14
+- History / 履歴:
+  - 2026-12-14: Created at bounded PILOT after four independent implementations converged on worktree isolation, durable sessions, visible coordination, and explicit integration lifecycles; outcome and security gains remain unproven. / 4独立実装がworktree隔離、durable session、visible coordination、明示integration lifecycleへ収束したため限定PILOT category化。成果・security gainは未証明。
 
 ## GitHub discovery input / GitHub発見入力
 
