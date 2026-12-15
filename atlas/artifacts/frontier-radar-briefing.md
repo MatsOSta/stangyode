@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-14
+Snapshot / スナップショット: 2026-12-15
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-14T07:02:18.031Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-15T07:12:31.285Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 26; last failure rate_limit at 2026-12-14T07:02:18.031Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 26; last failure rate_limit at 2026-12-14T07:02:18.031Z (unresolved)
+- scout: SUCCESS; last success 2026-12-15T07:12:31.285Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 28; last failure unknown at 2026-12-15T07:12:31.285Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting before completing any of seven queries; current signals were cleared and prior results are not presented as current. / 固定queryの公開GitHub取得は7件を1件も完了する前にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。
+- github-public: CHECKED
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -184,6 +184,13 @@ As of / 基準時刻: 2026-12-14T07:02:18.031Z; cadence / 頻度: daily; data / 
 - [shot-scraper video documentation](https://shot-scraper.datasette.io/en/stable/video.html): relevant; checked 2026-12-14; source shot-scraper-video
 - [dmux repository](https://github.com/standardagents/dmux): relevant; checked 2026-12-14; source dmux-repo
 - [Parallel Code worktree isolation guide](https://parallelcode.app/blog/parallel-ai-agents/): relevant; checked 2026-12-14; source parallel-code-worktree-isolation
+- [IBM Research Programmatic Inference blog](https://huggingface.co/blog/ibm-research/programmatic-inference): relevant; checked 2026-12-15; source ibm-programmatic-inference
+- [Programmatic Inference paper, arXiv 2612.08326](https://arxiv.org/html/2612.08326v1): relevant; checked 2026-12-15; source programmatic-inference-paper
+- [Google Agent Platform AutoRater Customization](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain): relevant; checked 2026-12-15; source google-autorater-customization
+- [Anthropic demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents): relevant; checked 2026-12-15; source anthropic-agent-evals
+- [Tailscale agent identity, tags, and policy](https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy): relevant; checked 2026-12-15; source tailscale-agent-identity
+- [Nubank for Agents guide](https://nu-mcp.nubank.com.br/?lang=en): relevant; checked 2026-12-15; source nubank-for-agents
+- [Stripe controlled agent access](https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds): relevant; checked 2026-12-15; source stripe-controlled-agent-access
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -542,11 +549,24 @@ Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context
 - `Qwen Code AgentSCM dmux Parallel Code isolated parallel agent work sessions overlap transcripts`
 - `worktree isolation security boundary shared resources accepted-work outcomes`
 
+### Programmatic inference and governed agent authority implementations / Programmatic Inferenceと統治agent権限実装の検証
+Programmatic Inference enters named WATCH with author-run Granite gains and explicit generated-check failure modes. Google AutoRater Customization, Tailscale, Nubank, and Stripe strengthen existing categories without score or status changes; implementation claims and transfer limits remain explicit. / Programmatic Inferenceを作者実施Granite gainとgenerated checkのfailure modeを明示した名前付きWATCHへ追加。Google AutoRater Customization、Tailscale、Nubank、Stripeで既存categoryをscore・status変更なく強化し、実装主張とtransfer制約を明示。
+
+Targets: programmatic-inference, agent-system-evaluation-beyond-final-test-passing, governed-agent-fleet-authority
+
+Evidence: ibm-programmatic-inference, programmatic-inference-paper, google-autorater-customization, anthropic-agent-evals, tailscale-agent-identity, nubank-for-agents, stripe-controlled-agent-access
+
+- `Programmatic Inference Granite instruction following generated checks IBM Mellea benchmark`
+- `Google Agent Platform AutoRater Customization domain tuned metrics deterministic checks model judges`
+- `Tailscale AI agent identity tags policy Muse auth key grants denial tests`
+- `Nubank for Agents OAuth MCP permissions revocation scopes`
+- `Stripe controlled agent access analyze data move funds permissions`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
-- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work
+- jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -590,6 +610,8 @@ Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context
 - editorial-decision; superpowers-benchmark, agent-harness-engineering, continuous-behavioral-verification, open-factory-spec: Add the Superpowers benchmark at bounded PILOT and OFS v0.1 at WATCH; strengthen existing harness-engineering and continuous-verification categories without score or status change; add no new durable category and make no Core Atlas promotion. / Superpowers benchmarkを限定PILOT、OFS v0.1をWATCHへ追加。既存harness-engineering・continuous-verification categoryをscore・status変更なしで補強し、新しい持続categoryもCore Atlas昇格も行わない。; evidence: rhiever-superpowers-benchmark, obra-superpowers, freehand-project, surge-harness-benchmark, secure-tdd-agent-framework, cloudflare-security-audit-skill, open-factory-spec
 - material-finding; context-mode, ponytail, isolated-observable-parallel-agent-work: The material shift is toward controlling the working set and preserving inspectable concurrent execution. Context offloading is useful only when avoided output exceeds integration and retrieval overhead; parallel work becomes reviewable through isolated worktrees, durable sessions, overlap ordering, and portable evidence, but still needs sandbox, shared-resource, integration, and accepted-work gates. / 重要な変化はworking set制御と検査可能なconcurrent executionの保持。context退避は回避出力がintegration・retrieval overheadを上回る場合に限り有用。parallel workは隔離worktree、durable session、overlap順序、portable evidenceでreview可能になるが、sandbox、共有resource、integration、accepted-work gateは依然必要。; evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context-tools-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, shot-scraper-video, dmux-repo, parallel-code-worktree-isolation
 - editorial-decision; context-mode, ponytail, isolated-observable-parallel-agent-work: Keep Context Mode at bounded PILOT, advance Ponytail from WATCH to a plain-versus-skill paired PILOT without score churn, and create a four-implementation isolated observable parallel-work PILOT category. Require prompt, transcript, diff, tests, external verification, resource isolation, merge/discard review, and successful-task cost; do not promote Core Atlas. / Context Modeは限定PILOTを維持し、Ponytailはscore変更なしでWATCHからplain-versus-skill対比較PILOTへ進め、4実装の隔離・観測可能parallel-work PILOT categoryを作成。prompt、transcript、diff、test、外部verification、resource隔離、merge/discard review、successful-task costを必須とし、Core Atlasへ昇格しない。; evidence: context-mode-2-2-20, context-mode-600-task-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, dmux-repo, parallel-code-worktree-isolation
+- material-finding; programmatic-inference: Programmatic Inference is a named WATCH: IBM reports author-run Granite instruction-following macro gains of +4.7 and +5.3 points, but generated checks can omit or misread requirements, semantic checks remain model judgments, the adapter/toolkit is forthcoming, and no software or benchmark was reproduced. / Programmatic Inferenceは名前付きWATCH。IBMはGranite instruction-following macro +4.7・+5.3 pointを作者実施で報告するが、generated checkは要件を欠落・誤読し得てsemantic checkはmodel judgmentのまま。adapter・toolkitはforthcomingでsoftware・benchmarkは再現していない。; evidence: ibm-programmatic-inference, programmatic-inference-paper
+- editorial-decision; agent-system-evaluation-beyond-final-test-passing, governed-agent-fleet-authority: Strengthen the existing evaluation and governed-authority records without changing scores or statuses: Google provides one cloud-coupled AutoRater implementation; Tailscale supplies identity and denial tests, Nubank exposes permission-bound agent setup but not full scopes or revocation, and Stripe supports cross-vendor convergence rather than a universal standard. / 既存のevaluation・governed-authority記録をscore・status変更なく強化。Googleはcloud couplingを伴う一実装、Tailscaleはidentity・denial test、Nubankはpermission-bound agent setupを示すが完全scope・revocationは未公開、Stripeはuniversal standardではなくvendor横断収束を補強する。; evidence: google-autorater-customization, anthropic-agent-evals, tailscale-agent-identity, nubank-for-agents, stripe-controlled-agent-access
 
 ## Signals / シグナル
 
@@ -1378,9 +1400,11 @@ Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context
 - Trade-offs / トレードオフ:
   - Lunar Airlock, GitHub Copilot managed permissions, Airlock.bot, and HashiCorp Consul independently converge on identity-aware policy, tool scope, human escalation, and decision records. / Lunar Airlock、GitHub Copilot managed permissions、Airlock.bot、HashiCorp Consulはidentity-aware policy、tool scope、人間escalation、decision recordへ独立に収束する。
   - The implementations are not equivalent: policy attachment, credential issuance, approval binding, enforcement location, client coverage, maturity, and fail-open behavior differ; no common bypass or outcome benchmark exists. / 実装は同等ではない。policy付与、credential発行、approval binding、enforcement位置、client coverage、成熟度、fail-open挙動が異なり、共通bypass・成果benchmarkもない。
+  - Tailscale, Nubank for Agents, and Stripe add identity-aware or permission-bound implementations; Tailscale tests identity and denial controls, Nubank leaves full scopes and revocation unpublished, and Stripe supports convergence rather than a universal standard. / Tailscale、Nubank for Agents、Stripeはidentity-awareまたはpermission-bound実装を追加する。Tailscaleはidentity・denial controlを検証し、Nubankは完全なscope・revocationを未公開、Stripeはuniversal standardではなく収束を補強する。
 - Provenance / 来歴: discovery; partially-verified; 2026-11-09
 - History / 履歴:
   - 2026-11-09: Spawned as a durable PILOT category after four independent implementations converged on identity-aware policy, scoped tools, human approval, and decision evidence. / 4つの独立実装がidentity-aware policy、限定tool、人間承認、decision evidenceへ収束したため、持続的PILOT categoryとして追加。
+  - 2026-12-15: Strengthened without changing scores or PILOT status by adding Tailscale agent identity/policy, Nubank permission-bound OAuth/MCP, and Stripe controlled access as explicitly non-equivalent implementations. / scoreとPILOT statusを変更せず、Tailscale agent identity・policy、Nubank permission-bound OAuth・MCP、Stripe controlled accessを非同等実装として追加し強化。
 
 ### ZTHR / ZTHR
 - Adoption stage / 導入段階: PILOT (20/100)
@@ -1558,9 +1582,11 @@ Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context
 - Trade-offs / トレードオフ:
   - pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone / 最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。
   - RELAI/MergeReady-Bench and AdhereBench provide two independent organizations, but both remain benchmark-scoped; EGM is sibling review control, not outcome evidence / RELAI／MergeReady-BenchとAdhereBenchは2つの独立組織による証拠だが、いずれもベンチマークの範囲に限られる。EGMは姉妹的なレビュー制御であり、成果の証拠ではない。
+  - Google Agent Platform AutoRater Customization makes failure-derived exact Python checks or calibrated step judges, human labels, and pinned read-only metrics concrete; one vendor example and cloud coupling limit transfer. / Google Agent Platform AutoRater Customizationはfailure由来のexact Python checkまたはcalibrated step judge、人手label、固定read-only metricを具体化するが、vendor一例とcloud couplingがtransferを制限する。
 - Provenance / 来歴: discovery; partially-verified; 2026-12-12
 - History / 履歴:
   - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
+  - 2026-12-15: Strengthened with Google AutoRater Customization as an implementation while retaining the same scores and PILOT status; deterministic checks, calibrated judges, human labels, and read-only metric provenance remain explicit. / 同じscoreとPILOT statusを維持したままGoogle AutoRater Customizationを実装として追加し、強化。決定論的check、calibrated judge、人手label、read-only metricの来歴を明示。
 
 ### Superpowers benchmark / Superpowers benchmark
 - Adoption stage / 導入段階: PILOT (18/100)
@@ -1598,20 +1624,32 @@ Evidence: context-mode-2-2-20, context-mode-600-task-comparison, caveman-context
 - History / 履歴:
   - 2026-12-14: Created at bounded PILOT after four independent implementations converged on worktree isolation, durable sessions, visible coordination, and explicit integration lifecycles; outcome and security gains remain unproven. / 4独立実装がworktree隔離、durable session、visible coordination、明示integration lifecycleへ収束したため限定PILOT category化。成果・security gainは未証明。
 
+### Programmatic Inference / Programmatic Inference
+- Adoption stage / 導入段階: WATCH (38/100)
+- Scores / スコア: frontier 88, fit 78, confidence 62
+- Recommendation / 推奨: WATCH; track generated-check coverage, requirement omissions or misreads, semantic-judge calibration, adapter/toolkit release, and independent reproduction before any pilot. / WATCH。pilot前にgenerated checkのcoverage、要件の欠落・誤読、semantic judgeのcalibration、adapter・toolkit release、独立再現を追跡する。
+- Compatibility / 互換性: UNKNOWN — No local benchmark or adapter reproduction has been performed. / local benchmarkやadapter再現は実施していない。
+- Trade-offs / トレードオフ:
+  - IBM reports author-run Granite instruction-following macro gains of +4.7 and +5.3 points from generated programmatic checks. / IBMはgenerated programmatic checkによりGranite instruction-following macroが+4.7、+5.3 point向上したと作者実施で報告する。
+  - Generated checks can omit or misread requirements; semantic checks remain model judgments, the adapter/toolkit is forthcoming, and no software was installed or benchmark reproduced. / generated checkは要件を欠落・誤読し得る。semantic checkはmodel judgmentのままで、adapter・toolkitはforthcoming。software導入・benchmark再現はしていない。
+- Provenance / 来歴: discovery; partially-verified; 2026-12-15
+- History / 履歴:
+  - 2026-12-15: Added as a named WATCH record; reported Granite gains are interesting but insufficient for a PILOT without adapter, toolkit, semantic-judge, and independent-reproduction evidence. / 名前付きWATCH記録として追加。報告されたGranite gainは注目に値するが、adapter、toolkit、semantic judge、独立再現の証拠なしにPILOTへ進めない。
+
 ## GitHub discovery input / GitHub発見入力
 
 Public observation input only. Living candidates live in discovery-candidates.json. Absence of a repository is not a negative finding. Queries may be phenomenon-based and need not match Core Atlas terms. / 公開観測の入力のみ。生きた候補は discovery-candidates.json にある。リポジトリがないことは否定的発見ではない。クエリは現象ベースでよく、コア・アトラス用語と一致する必要はない。
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (not-collected)
-- agent-skills: topic:agent-skills (not-collected)
-- mcp-apps: topic:mcp-apps (not-collected)
-- a2a: topic:agent-to-agent (failed)
-- agentic-resource-discovery-ard: topic:agentic-resource-discovery (not-collected)
-- ponytail: ponytail (not-collected)
-- caveman: caveman (not-collected)
+- typed-decision-models: typed probabilistic decision model System One (collected)
+- agent-skills: topic:agent-skills (collected)
+- mcp-apps: topic:mcp-apps (collected)
+- a2a: topic:agent-to-agent (collected)
+- agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
+- ponytail: ponytail (collected)
+- caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 0
+Collected signals / 収集済みシグナル: 35
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.

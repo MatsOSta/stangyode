@@ -2638,5 +2638,61 @@
       "en": "First-party sibling implementation and limitation guide: worktrees isolate working copies but are not access controls, and shared ports, databases, resources, and integration conflicts remain.",
       "ja": "同等実装の一次資料兼制約guide。worktreeはworking copyを隔離するがaccess controlではなく、port、database、resource、integration conflictは共有され得る。"
     }
+  },
+  "ibm-programmatic-inference": {
+    "title": "IBM Research Programmatic Inference blog",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "note": {
+      "en": "IBM Research first-party explanation of Programmatic Inference and its reported Granite instruction-following gains; the author-run result is not reproduced here.",
+      "ja": "Programmatic Inferenceと報告されたGranite instruction-following gainに関するIBM Research一次説明。作者実施結果はここで再現していない。"
+    }
+  },
+  "programmatic-inference-paper": {
+    "title": "Programmatic Inference paper, arXiv 2612.08326",
+    "url": "https://arxiv.org/html/2612.08326v1",
+    "note": {
+      "en": "Preprint describing generated executable checks for instruction following; semantic checks still rely on model judgments and the adapter/toolkit is forthcoming.",
+      "ja": "instruction following向け生成実行可能checkを説明するpreprint。semantic checkは依然model judgmentに依存し、adapter・toolkitはforthcoming。"
+    }
+  },
+  "google-autorater-customization": {
+    "title": "Google Agent Platform AutoRater Customization",
+    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
+    "note": {
+      "en": "Google first-party implementation of domain-tuned agent metrics, including failure-derived exact checks or calibrated step judges, human labels, and pinned read-only metrics; cloud coupling remains a limitation.",
+      "ja": "failure由来のexact checkまたはcalibrated step judge、人手label、固定read-only metricを含むdomain-tuned agent metricのGoogle一次実装。cloud couplingは制約。"
+    }
+  },
+  "anthropic-agent-evals": {
+    "title": "Anthropic demystifying evals for AI agents",
+    "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "note": {
+      "en": "Anthropic first-party evaluation guidance: deterministic checks are preferable where possible, while model judges require calibration and path graders can be brittle.",
+      "ja": "Anthropic一次のevaluation guidance。可能な限り決定論的checkを優先し、model judgeはcalibrationが必要で、path graderは脆弱になり得る。"
+    }
+  },
+  "tailscale-agent-identity": {
+    "title": "Tailscale agent identity, tags, and policy",
+    "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+    "note": {
+      "en": "Tailscale first-party tested agent identity and policy: Muse inherited human identity, then used a tagged auth-key identity with grants, policy denial tests, and device approval; downstream authority is not proved.",
+      "ja": "Tailscale一次検証はagent identityとpolicyを扱い、Museがhuman identityを継承後、tagged auth-key identity、grant、policy denial test、device approvalを示す。downstream authorityは未証明。"
+    }
+  },
+  "nubank-for-agents": {
+    "title": "Nubank for Agents guide",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "note": {
+      "en": "Nubank public guide lets users choose an agent name and permissions for OAuth/MCP access; full scopes, revocation, and transaction contract are not public in the guide.",
+      "ja": "Nubank公開guideはOAuth・MCP access向けagent名とpermissionを選べるが、完全なscope、revocation、transaction contractはguideで公開されていない。"
+    }
+  },
+  "stripe-controlled-agent-access": {
+    "title": "Stripe controlled agent access",
+    "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+    "note": {
+      "en": "Stripe first-party controlled access pattern for agents analyzing data and moving funds; it supports cross-vendor convergence but does not prove a universal standard.",
+      "ja": "data分析と資金移動を行うagent向けStripe一次のcontrolled access pattern。vendor横断の収束を補強するが、universal standardは証明しない。"
+    }
   }
 }
