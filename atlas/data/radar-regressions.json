@@ -604,6 +604,30 @@
         "dmux-repo",
         "parallel-code-worktree-isolation"
       ]
+    },
+    {
+      "id": "governed-agent-authority-strengthened-implementations",
+      "type": "category-evidence-threshold",
+      "signalId": "governed-agent-fleet-authority",
+      "minimumIndependentOrganizations": 7,
+      "requiredOrganizationIds": [
+        "lunareng",
+        "github",
+        "airlock-bot",
+        "hashicorp",
+        "tailscale",
+        "nubank",
+        "stripe"
+      ],
+      "requiredSourceIds": [
+        "lunar-airlock-actions",
+        "github-copilot-managed-agent-permissions",
+        "airlockbot-permissions",
+        "hashicorp-consul-mcp-sidecar",
+        "tailscale-agent-identity",
+        "nubank-for-agents",
+        "stripe-controlled-agent-access"
+      ]
     }
   ]
 }

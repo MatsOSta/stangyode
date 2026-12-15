@@ -352,5 +352,11 @@
     "label": "radar-daily-2026-12-14",
     "en": "Daily Radar: Ponytail 5.4.0 advances from WATCH to bounded paired PILOT; Context Mode remains a workload-specific PILOT with current release evidence and independent counterevidence; isolated, observable parallel agent work becomes a four-implementation PILOT category. Broad attention discovery is partial at 3/3 feeds and 0/3 broad GitHub queries, fixed-query GitHub failed at 0/7, pipeline health remains partial, and Core Atlas is unchanged.",
     "ja": "日次Radar：Ponytail 5.4.0をWATCHから限定対比較PILOTへ進める。Context Modeは現行release証拠と独立反証を伴うworkload固有PILOTを維持。隔離・観測可能なparallel agent workを4実装のPILOT category化。広範attention discoveryはfeed 3/3・広範GitHub query 0/3でpartial、固定GitHubは0/7で失敗。pipeline healthはpartialを維持し、Core Atlasは不変。"
+  },
+  {
+    "date": "2026-12-15",
+    "label": "radar-daily-2026-12-15",
+    "en": "Daily Radar: Programmatic Inference enters named WATCH with author-run Granite gains and explicit generated-check limits; Google AutoRater Customization strengthens evaluation beyond final tests, while Tailscale, Nubank for Agents, and Stripe strengthen governed agent authority without score or status changes. Hype discovery succeeded across 3/3 feeds and 3/3 broad GitHub queries with 70 fetched mentions, 1,409 retained mentions, 83 rolling-72-hour mentions, 228 repositories, and 20 active repositories; fixed-query GitHub succeeded 7/7 with 35 unverified signals. Stage 2 accounting is exact at 37 items, but 10 post-briefing mention IDs keep pipeline health partial. Core Atlas is unchanged.",
+    "ja": "日次Radar：Programmatic Inferenceを作者実施Granite gainとgenerated checkの制約を明示した名前付きWATCHへ追加。Google AutoRater Customizationで最終testを越える評価を強化し、Tailscale、Nubank for Agents、Stripeで統治agent権限をscore・status変更なく強化。hype discoveryはfeed 3/3・広範GitHub query 3/3成功、取得mention 70件、保持mention 1,409件、rolling 72時間mention 83件、repository 228件、active 20件。固定GitHubは7/7成功・未検証signal 35件。Stage 2 accountingは37 itemで正確だが、briefing後のmention ID 10件によりpipeline healthはpartialを維持。Core Atlasは不変。"
   }
 ]

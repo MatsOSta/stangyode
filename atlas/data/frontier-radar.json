@@ -9,37 +9,33 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-14",
+    "snapshot": "2026-12-15",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-14T07:02:18.031Z",
+    "asOf": "2026-12-15T07:12:31.285Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
-        "status": "partial",
-        "lastAttemptAt": "2026-12-14T07:02:18.031Z",
-        "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 26,
-        "lastFailure": {
-          "at": "2026-12-14T07:02:18.031Z",
-          "class": "rate_limit",
-          "resolved": false
-        }
+        "status": "success",
+        "lastAttemptAt": "2026-12-15T07:12:31.285Z",
+        "lastSuccessfulRunAt": "2026-12-15T07:12:31.285Z",
+        "failureStreak": 0,
+        "lastFailure": null
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-14T07:02:18.031Z",
+        "lastAttemptAt": "2026-12-15T07:12:31.285Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 26,
+        "failureStreak": 28,
         "lastFailure": {
-          "at": "2026-12-14T07:02:18.031Z",
-          "class": "rate_limit",
+          "at": "2026-12-15T07:12:31.285Z",
+          "class": "unknown",
           "resolved": false
         }
       }
@@ -858,6 +854,41 @@
       {
         "sourceId": "parallel-code-worktree-isolation",
         "checkedAt": "2026-12-14",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "ibm-programmatic-inference",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "programmatic-inference-paper",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "google-autorater-customization",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "anthropic-agent-evals",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "tailscale-agent-identity",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "nubank-for-agents",
+        "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "stripe-controlled-agent-access",
+        "checkedAt": "2026-12-15",
         "outcome": "relevant"
       }
     ],
@@ -1781,6 +1812,39 @@
           "Qwen Code AgentSCM dmux Parallel Code isolated parallel agent work sessions overlap transcripts",
           "worktree isolation security boundary shared resources accepted-work outcomes"
         ]
+      },
+      {
+        "id": "frontier-editorial-2026-12-15",
+        "label": {
+          "en": "Programmatic inference and governed agent authority implementations",
+          "ja": "Programmatic Inferenceと統治agent権限実装の検証"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "programmatic-inference",
+          "agent-system-evaluation-beyond-final-test-passing",
+          "governed-agent-fleet-authority"
+        ],
+        "sourceIds": [
+          "ibm-programmatic-inference",
+          "programmatic-inference-paper",
+          "google-autorater-customization",
+          "anthropic-agent-evals",
+          "tailscale-agent-identity",
+          "nubank-for-agents",
+          "stripe-controlled-agent-access"
+        ],
+        "resultSummary": {
+          "en": "Programmatic Inference enters named WATCH with author-run Granite gains and explicit generated-check failure modes. Google AutoRater Customization, Tailscale, Nubank, and Stripe strengthen existing categories without score or status changes; implementation claims and transfer limits remain explicit.",
+          "ja": "Programmatic Inferenceを作者実施Granite gainとgenerated checkのfailure modeを明示した名前付きWATCHへ追加。Google AutoRater Customization、Tailscale、Nubank、Stripeで既存categoryをscore・status変更なく強化し、実装主張とtransfer制約を明示。"
+        },
+        "queries": [
+          "Programmatic Inference Granite instruction following generated checks IBM Mellea benchmark",
+          "Google Agent Platform AutoRater Customization domain tuned metrics deterministic checks model judges",
+          "Tailscale AI agent identity tags policy Muse auth key grants denial tests",
+          "Nubank for Agents OAuth MCP permissions revocation scopes",
+          "Stripe controlled agent access analyze data move funds permissions"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1861,7 +1925,8 @@
       "agent-system-evaluation-beyond-final-test-passing",
       "superpowers-benchmark",
       "open-factory-spec",
-      "isolated-observable-parallel-agent-work"
+      "isolated-observable-parallel-agent-work",
+      "programmatic-inference"
     ],
     "changelogEntriesChecked": [
       "v0",
@@ -1922,7 +1987,8 @@
       "radar-daily-2026-12-11",
       "radar-daily-2026-12-12",
       "radar-daily-2026-12-13",
-      "radar-daily-2026-12-14"
+      "radar-daily-2026-12-14",
+      "radar-daily-2026-12-15"
     ],
     "sensors": [
       {
@@ -1935,11 +2001,7 @@
       },
       {
         "id": "github-public",
-        "state": "failed",
-        "reason": {
-          "en": "The fixed-query public GitHub fetch hit rate limiting before completing any of seven queries; current signals were cleared and prior results are not presented as current.",
-          "ja": "固定queryの公開GitHub取得は7件を1件も完了する前にrate limitへ到達。現在のsignalを消去し、過去の結果をcurrentとして提示しない。"
-        }
+        "state": "checked"
       },
       {
         "id": "preprint",
@@ -2703,40 +2765,70 @@
           "en": "Keep Context Mode at bounded PILOT, advance Ponytail from WATCH to a plain-versus-skill paired PILOT without score churn, and create a four-implementation isolated observable parallel-work PILOT category. Require prompt, transcript, diff, tests, external verification, resource isolation, merge/discard review, and successful-task cost; do not promote Core Atlas.",
           "ja": "Context Modeは限定PILOTを維持し、Ponytailはscore変更なしでWATCHからplain-versus-skill対比較PILOTへ進め、4実装の隔離・観測可能parallel-work PILOT categoryを作成。prompt、transcript、diff、test、外部verification、resource隔離、merge/discard review、successful-task costを必須とし、Core Atlasへ昇格しない。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "programmatic-inference"
+        ],
+        "sourceIds": [
+          "ibm-programmatic-inference",
+          "programmatic-inference-paper"
+        ],
+        "summary": {
+          "en": "Programmatic Inference is a named WATCH: IBM reports author-run Granite instruction-following macro gains of +4.7 and +5.3 points, but generated checks can omit or misread requirements, semantic checks remain model judgments, the adapter/toolkit is forthcoming, and no software or benchmark was reproduced.",
+          "ja": "Programmatic Inferenceは名前付きWATCH。IBMはGranite instruction-following macro +4.7・+5.3 pointを作者実施で報告するが、generated checkは要件を欠落・誤読し得てsemantic checkはmodel judgmentのまま。adapter・toolkitはforthcomingでsoftware・benchmarkは再現していない。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "agent-system-evaluation-beyond-final-test-passing",
+          "governed-agent-fleet-authority"
+        ],
+        "sourceIds": [
+          "google-autorater-customization",
+          "anthropic-agent-evals",
+          "tailscale-agent-identity",
+          "nubank-for-agents",
+          "stripe-controlled-agent-access"
+        ],
+        "summary": {
+          "en": "Strengthen the existing evaluation and governed-authority records without changing scores or statuses: Google provides one cloud-coupled AutoRater implementation; Tailscale supplies identity and denial tests, Nubank exposes permission-bound agent setup but not full scopes or revocation, and Stripe supports cross-vendor convergence rather than a universal standard.",
+          "ja": "既存のevaluation・governed-authority記録をscore・status変更なく強化。Googleはcloud couplingを伴う一実装、Tailscaleはidentity・denial test、Nubankはpermission-bound agent setupを示すが完全scope・revocationは未公開、Stripeはuniversal standardではなくvendor横断収束を補強する。"
+        }
       }
     ],
     "pipelineHealth": {
       "status": "partial",
       "hype": {
-        "status": "partial",
+        "status": "success",
         "feedsSucceeded": 3,
         "feedsExpected": 3,
-        "broadGithubQueriesSucceeded": 2,
+        "broadGithubQueriesSucceeded": 3,
         "broadGithubQueriesExpected": 3,
-        "failedSensor": "broad-llm",
         "freshMentions": 70,
-        "retainedMentions": 1336,
-        "rolling72Mentions": 61,
-        "repositories": 225,
-        "activeRepositories": 12
+        "retainedMentions": 1409,
+        "rolling72Mentions": 83,
+        "repositories": 228,
+        "activeRepositories": 20
       },
       "fixedGithub": {
-        "status": "failed",
-        "queriesSucceeded": 0,
+        "status": "success",
+        "queriesSucceeded": 7,
         "queriesExpected": 7,
-        "failure": "rate_limit",
-        "currentResultsCleared": true
+        "unverifiedSignals": 35
       },
       "coverageNote": {
-        "en": "The publication scrape is later than the injected briefings, broad LLM repository discovery failed, and 22 mentions were first seen after the injected run; some overlap the supplemental sweep and some lack targeted accounting, so full coverage is not claimed.",
-        "ja": "公開用scrapeは注入briefingより後で、broad LLM repository discoveryが失敗し、注入run後に22 mentionをfirst-seenとした。一部はsupplemental sweepと重複し、一部はtargeted accounting対象外のため、完全coverageとは主張しない。"
+        "en": "The publication scrape happened after the injected briefings and succeeded across all three feeds and three broad GitHub queries; fixed GitHub also succeeded 7/7 with 35 unverified signals. Stage 2 accounting is exact for the injected 37 items, but 10 mention IDs were first observed after that briefing and lack targeted accounting, so publication coverage remains partial.",
+        "ja": "公開用scrapeは注入briefing後に実施し、3 feedと広範GitHub query 3件をすべて成功。固定GitHubも7/7成功・未検証signal 35件。注入済み37 itemのStage 2 accountingは正確だが、そのbriefing後にmention ID 10件をfirst-seenとしtargeted accounting未実施のため、公開coverageはpartialを維持する。"
       }
     },
     "stage2Accounting": {
-      "total": 43,
-      "investigate": 7,
-      "monitor": 28,
-      "outside": 7,
+      "total": 37,
+      "investigate": 5,
+      "monitor": 25,
+      "outside": 6,
       "inaccessible": 0,
       "duplicates": 1
     }
@@ -3236,6 +3328,12 @@
       "signalId": "isolated-observable-parallel-agent-work",
       "stage": "pilot",
       "score": 50,
+      "compatibility": "unknown"
+    },
+    {
+      "signalId": "programmatic-inference",
+      "stage": "watch",
+      "score": 38,
       "compatibility": "unknown"
     }
   ],
@@ -8820,6 +8918,10 @@
         {
           "en": "The implementations are not equivalent: policy attachment, credential issuance, approval binding, enforcement location, client coverage, maturity, and fail-open behavior differ; no common bypass or outcome benchmark exists.",
           "ja": "実装は同等ではない。policy付与、credential発行、approval binding、enforcement位置、client coverage、成熟度、fail-open挙動が異なり、共通bypass・成果benchmarkもない。"
+        },
+        {
+          "en": "Tailscale, Nubank for Agents, and Stripe add identity-aware or permission-bound implementations; Tailscale tests identity and denial controls, Nubank leaves full scopes and revocation unpublished, and Stripe supports convergence rather than a universal standard.",
+          "ja": "Tailscale、Nubank for Agents、Stripeはidentity-awareまたはpermission-bound実装を追加する。Tailscaleはidentity・denial controlを検証し、Nubankは完全なscope・revocationを未公開、Stripeはuniversal standardではなく収束を補強する。"
         }
       ],
       "implementations": [
@@ -8858,6 +8960,33 @@
           "sourceIds": [
             "hashicorp-consul-mcp-sidecar"
           ]
+        },
+        {
+          "name": "Tailscale agent identity and policy",
+          "vendor": "Tailscale",
+          "organizationId": "tailscale",
+          "access": "first-party Muse test with inherited human identity, tagged auth-key identity, grants, policy-denial tests, and device approval; one connector only",
+          "sourceIds": [
+            "tailscale-agent-identity"
+          ]
+        },
+        {
+          "name": "Nubank for Agents OAuth/MCP permissions",
+          "vendor": "Nubank",
+          "organizationId": "nubank",
+          "access": "public guide for user-selected agent name and permissions; full scopes, revocation, and transaction contract not public",
+          "sourceIds": [
+            "nubank-for-agents"
+          ]
+        },
+        {
+          "name": "Stripe controlled agent access",
+          "vendor": "Stripe",
+          "organizationId": "stripe",
+          "access": "first-party controlled access pattern for data analysis and fund movement; supporting convergence, not universal-standard proof",
+          "sourceIds": [
+            "stripe-controlled-agent-access"
+          ]
         }
       ],
       "compatibility": {
@@ -8876,7 +9005,10 @@
           "lunar-airlock-actions",
           "github-copilot-managed-agent-permissions",
           "airlockbot-permissions",
-          "hashicorp-consul-mcp-sidecar"
+          "hashicorp-consul-mcp-sidecar",
+          "tailscale-agent-identity",
+          "nubank-for-agents",
+          "stripe-controlled-agent-access"
         ],
         "collectedAt": "2026-11-09",
         "method": {
@@ -8890,6 +9022,19 @@
           "event": {
             "en": "Spawned as a durable PILOT category after four independent implementations converged on identity-aware policy, scoped tools, human approval, and decision evidence.",
             "ja": "4つの独立実装がidentity-aware policy、限定tool、人間承認、decision evidenceへ収束したため、持続的PILOT categoryとして追加。"
+          },
+          "scores": {
+            "frontier": 94,
+            "adoption": 56,
+            "fit": 98,
+            "confidence": 88
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "event": {
+            "en": "Strengthened without changing scores or PILOT status by adding Tailscale agent identity/policy, Nubank permission-bound OAuth/MCP, and Stripe controlled access as explicitly non-equivalent implementations.",
+            "ja": "scoreとPILOT statusを変更せず、Tailscale agent identity・policy、Nubank permission-bound OAuth・MCP、Stripe controlled accessを非同等実装として追加し強化。"
           },
           "scores": {
             "frontier": 94,
@@ -9916,6 +10061,10 @@
         {
           "en": "RELAI/MergeReady-Bench and AdhereBench provide two independent organizations, but both remain benchmark-scoped; EGM is sibling review control, not outcome evidence",
           "ja": "RELAI／MergeReady-BenchとAdhereBenchは2つの独立組織による証拠だが、いずれもベンチマークの範囲に限られる。EGMは姉妹的なレビュー制御であり、成果の証拠ではない。"
+        },
+        {
+          "en": "Google Agent Platform AutoRater Customization makes failure-derived exact Python checks or calibrated step judges, human labels, and pinned read-only metrics concrete; one vendor example and cloud coupling limit transfer.",
+          "ja": "Google Agent Platform AutoRater Customizationはfailure由来のexact Python checkまたはcalibrated step judge、人手label、固定read-only metricを具体化するが、vendor一例とcloud couplingがtransferを制限する。"
         }
       ],
       "compatibility": {
@@ -9932,7 +10081,9 @@
         "sourceIds": [
           "relai-ai-repo",
           "relai-ai-paper",
-          "adherebench-paper"
+          "adherebench-paper",
+          "google-autorater-customization",
+          "anthropic-agent-evals"
         ],
         "collectedAt": "2026-12-12",
         "method": {
@@ -9946,6 +10097,19 @@
           "event": {
             "en": "Added in the Dec 12 editorial audit with bounded evidence and conservative scores.",
             "ja": "限定的な証拠と保守的なscoreで12月12日の編集auditに追加。"
+          },
+          "scores": {
+            "frontier": 87,
+            "adoption": 22,
+            "fit": 90,
+            "confidence": 70
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "event": {
+            "en": "Strengthened with Google AutoRater Customization as an implementation while retaining the same scores and PILOT status; deterministic checks, calibrated judges, human labels, and read-only metric provenance remain explicit.",
+            "ja": "同じscoreとPILOT statusを維持したままGoogle AutoRater Customizationを実装として追加し、強化。決定論的check、calibrated judge、人手label、read-only metricの来歴を明示。"
           },
           "scores": {
             "frontier": 87,
@@ -9973,6 +10137,15 @@
           "access": "benchmark and evaluation artifact described in the paper (no public implementation established)",
           "sourceIds": [
             "adherebench-paper"
+          ]
+        },
+        {
+          "name": "Google Agent Platform AutoRater Customization",
+          "vendor": "Google",
+          "organizationId": "google",
+          "access": "domain-tuned metrics with failure-derived exact checks or calibrated step judges, human labels, and pinned read-only metrics",
+          "sourceIds": [
+            "google-autorater-customization"
           ]
         }
       ]
@@ -10221,6 +10394,85 @@
             "fit": 97,
             "confidence": 84
           }
+        }
+      ]
+    },
+    {
+      "id": "programmatic-inference",
+      "name": {
+        "en": "Programmatic Inference",
+        "ja": "Programmatic Inference"
+      },
+      "kind": "discovery-candidate",
+      "atlasTermIds": [
+        "eval-evaluation"
+      ],
+      "scores": {
+        "frontier": 88,
+        "adoption": 18,
+        "fit": 78,
+        "confidence": 62
+      },
+      "recommendation": {
+        "en": "WATCH; track generated-check coverage, requirement omissions or misreads, semantic-judge calibration, adapter/toolkit release, and independent reproduction before any pilot.",
+        "ja": "WATCH。pilot前にgenerated checkのcoverage、要件の欠落・誤読、semantic judgeのcalibration、adapter・toolkit release、独立再現を追跡する。"
+      },
+      "tradeoffs": [
+        {
+          "en": "IBM reports author-run Granite instruction-following macro gains of +4.7 and +5.3 points from generated programmatic checks.",
+          "ja": "IBMはgenerated programmatic checkによりGranite instruction-following macroが+4.7、+5.3 point向上したと作者実施で報告する。"
+        },
+        {
+          "en": "Generated checks can omit or misread requirements; semantic checks remain model judgments, the adapter/toolkit is forthcoming, and no software was installed or benchmark reproduced.",
+          "ja": "generated checkは要件を欠落・誤読し得る。semantic checkはmodel judgmentのままで、adapter・toolkitはforthcoming。software導入・benchmark再現はしていない。"
+        }
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "rationale": {
+          "en": "No local benchmark or adapter reproduction has been performed.",
+          "ja": "local benchmarkやadapter再現は実施していない。"
+        },
+        "checkedAgainst": []
+      },
+      "provenance": {
+        "kind": "discovery",
+        "status": "partially-verified",
+        "sourceIds": [
+          "ibm-programmatic-inference",
+          "programmatic-inference-paper"
+        ],
+        "collectedAt": "2026-12-15",
+        "method": {
+          "en": "Reviewed IBM first-party material and the public preprint; kept author-run gains and generated-check failure modes separate from local evidence. No software was installed and no benchmark was reproduced.",
+          "ja": "IBM一次資料と公開preprintを確認し、作者実施gainとgenerated checkのfailure modeをlocal evidenceから分離した。software導入・benchmark再現はしていない。"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "event": {
+            "en": "Added as a named WATCH record; reported Granite gains are interesting but insufficient for a PILOT without adapter, toolkit, semantic-judge, and independent-reproduction evidence.",
+            "ja": "名前付きWATCH記録として追加。報告されたGranite gainは注目に値するが、adapter、toolkit、semantic judge、独立再現の証拠なしにPILOTへ進めない。"
+          },
+          "scores": {
+            "frontier": 88,
+            "adoption": 18,
+            "fit": 78,
+            "confidence": 62
+          }
+        }
+      ],
+      "implementations": [
+        {
+          "name": "IBM Programmatic Inference",
+          "vendor": "IBM Research",
+          "organizationId": "ibm-research",
+          "access": "public demo, Mellea materials, and paper; adapter/toolkit forthcoming",
+          "sourceIds": [
+            "ibm-programmatic-inference",
+            "programmatic-inference-paper"
+          ]
         }
       ]
     }
