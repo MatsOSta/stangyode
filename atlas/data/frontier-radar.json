@@ -9,33 +9,37 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-15",
+    "snapshot": "2026-12-16",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-15T07:12:31.285Z",
+    "asOf": "2026-12-16T07:05:52Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
-        "status": "success",
-        "lastAttemptAt": "2026-12-15T07:12:31.285Z",
+        "status": "partial",
+        "lastAttemptAt": "2026-12-16T07:05:52Z",
         "lastSuccessfulRunAt": "2026-12-15T07:12:31.285Z",
-        "failureStreak": 0,
-        "lastFailure": null
+        "failureStreak": 1,
+        "lastFailure": {
+          "at": "2026-12-16T07:05:52Z",
+          "class": "rate_limit",
+          "resolved": false
+        }
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-15T07:12:31.285Z",
+        "lastAttemptAt": "2026-12-16T07:05:52Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 28,
+        "failureStreak": 29,
         "lastFailure": {
-          "at": "2026-12-15T07:12:31.285Z",
-          "class": "unknown",
+          "at": "2026-12-16T07:05:52Z",
+          "class": "validation",
           "resolved": false
         }
       }
@@ -248,7 +252,7 @@
       },
       {
         "sourceId": "openshell-security-best-practices",
-        "checkedAt": "2026-10-23",
+        "checkedAt": "2026-12-16",
         "outcome": "relevant"
       },
       {
@@ -889,6 +893,16 @@
       {
         "sourceId": "stripe-controlled-agent-access",
         "checkedAt": "2026-12-15",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "netflix-agent-isolation",
+        "checkedAt": "2026-12-16",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "openshell-release-0-1-9",
+        "checkedAt": "2026-12-16",
         "outcome": "relevant"
       }
     ],
@@ -1845,6 +1859,31 @@
           "Nubank for Agents OAuth MCP permissions revocation scopes",
           "Stripe controlled agent access analyze data move funds permissions"
         ]
+      },
+      {
+        "id": "frontier-health-2026-12-16",
+        "label": {
+          "en": "Harness-agnostic containment challenge and pipeline validation",
+          "ja": "harness非依存containmentの反証確認とpipeline validation"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "policy-enforced-agent-execution"
+        ],
+        "sourceIds": [
+          "netflix-agent-isolation",
+          "openshell-release-0-1-9",
+          "openshell-security-best-practices"
+        ],
+        "resultSummary": {
+          "en": "Netflix first-party evidence and the OpenShell sibling implementation support containment below the harness, but Netflix publishes no implementation or quantitative fleet outcome, permits workload opt-outs, and describes failed policy approaches; OpenShell has different boundaries and explicit validation limits. No substantive Radar finding is published because Stage 2 omitted ten named Stage 1 objects, added Skydive outside the inbox, and grouped other dispositions too broadly for exact-once validation. The broad scrape succeeded, nine retained mentions arrived after the briefing, and fixed-query GitHub failed after five of seven queries.",
+          "ja": "Netflix一次証拠と同等実装OpenShellはharness下でのcontainmentを支持するが、Netflixは実装・定量fleet成果を公開せず、workload opt-outを許容し、失敗したpolicy方式も記録する。OpenShellは境界が異なりvalidation制約も明示する。Stage 2がStage 1の名前付きobject 10件を欠落し、inbox外のSkydiveを追加し、他のdispositionもexact-once検証不能な粒度でまとめたため、実質的Radar findingは公開しない。広範scrapeは成功し、briefing後に保持mention 9件が追加され、固定GitHubは7 query中5件後に失敗した。"
+        },
+        "queries": [
+          "Netflix agent isolation wrapper first-party architecture policy failures opt-out limitations",
+          "harness agnostic agent isolation identity network policy observability sibling implementation",
+          "OpenShell v0.1.9 policy audit lifecycle observability validation limitations"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -1988,7 +2027,8 @@
       "radar-daily-2026-12-12",
       "radar-daily-2026-12-13",
       "radar-daily-2026-12-14",
-      "radar-daily-2026-12-15"
+      "radar-daily-2026-12-15",
+      "radar-daily-2026-12-16"
     ],
     "sensors": [
       {
@@ -2001,7 +2041,11 @@
       },
       {
         "id": "github-public",
-        "state": "checked"
+        "state": "failed",
+        "reason": {
+          "en": "The fixed-query public GitHub fetch hit rate limiting after completing five of seven queries; current results were cleared, the typed-decision query was not collected, the Ponytail query failed, and no prior signals are presented as current.",
+          "ja": "固定queryの公開GitHub取得は7件中5件完了後にrate limitへ到達。current resultを消去し、typed-decision queryは未収集、Ponytail queryは失敗、過去signalをcurrentとして提示しない。"
+        }
       },
       {
         "id": "preprint",
@@ -2808,29 +2852,52 @@
         "broadGithubQueriesSucceeded": 3,
         "broadGithubQueriesExpected": 3,
         "freshMentions": 70,
-        "retainedMentions": 1409,
+        "retainedMentions": 1436,
         "rolling72Mentions": 83,
         "repositories": 228,
         "activeRepositories": 20
       },
       "fixedGithub": {
-        "status": "success",
-        "queriesSucceeded": 7,
+        "status": "failed",
+        "queriesSucceeded": 5,
         "queriesExpected": 7,
-        "unverifiedSignals": 35
+        "failure": "rate_limit",
+        "failedQueryId": "ponytail-query",
+        "currentResultsCleared": true
       },
       "coverageNote": {
-        "en": "The publication scrape happened after the injected briefings and succeeded across all three feeds and three broad GitHub queries; fixed GitHub also succeeded 7/7 with 35 unverified signals. Stage 2 accounting is exact for the injected 37 items, but 10 mention IDs were first observed after that briefing and lack targeted accounting, so publication coverage remains partial.",
-        "ja": "公開用scrapeは注入briefing後に実施し、3 feedと広範GitHub query 3件をすべて成功。固定GitHubも7/7成功・未検証signal 35件。注入済み37 itemのStage 2 accountingは正確だが、そのbriefing後にmention ID 10件をfirst-seenとしtargeted accounting未実施のため、公開coverageはpartialを維持する。"
+        "en": "The publication scrape succeeded across all three feeds and three broad GitHub queries, but nine retained mentions arrived after the injected briefing. Fixed-query GitHub failed after five of seven queries and cleared current results. More importantly, Stage 2 omitted ten named Stage 1 objects, added Skydive outside the inbox, and grouped other dispositions too broadly for exact-once validation; substantive findings are therefore withheld.",
+        "ja": "公開用scrapeは3 feed・3 broad GitHub queryをすべて成功したが、注入briefing後に保持mention 9件が追加された。固定GitHubは7 query中5件後に失敗しcurrent resultを消去。さらにStage 2はStage 1の名前付きobject 10件を欠落し、inbox外のSkydiveを追加し、他のdispositionもexact-once検証不能な粒度でまとめたため、実質的findingを保留する。"
       }
     },
     "stage2Accounting": {
-      "total": 37,
+      "status": "invalid",
+      "total": 47,
       "investigate": 5,
-      "monitor": 25,
-      "outside": 6,
+      "monitor": 29,
+      "outside": 12,
       "inaccessible": 0,
-      "duplicates": 1
+      "duplicates": 1,
+      "exactOnceValidated": false,
+      "omittedStage1NamedObjects": [
+        "Omega Sandbox and Deployment v1.0.1",
+        "GitHub Copilot cloud sandbox workbench",
+        "AvaBench",
+        "ToolVisor",
+        "AEIF / aeif_tracer / SAFEHOOK V2",
+        "Hugging Face SafeAgents",
+        "Superpowers benchmark / skill ablation",
+        "Claude Code /eval-builder for REVIEW.md",
+        "AmpUp Memory",
+        "BitterSecurity/Decepticon"
+      ],
+      "extraneousObjects": [
+        "OpenAI Skydive"
+      ],
+      "groupingNote": {
+        "en": "The total counts the 47 semicolon-separated entries or grouped phrases presented by Stage 2, not 47 independently identifiable Stage 1 objects; broad outside-practical-AI phrases prevent entity-level exactness.",
+        "ja": "totalはStage 2が示したsemicolon区切りentryまたはgrouped phrase 47件を数えたもので、独立識別可能なStage 1 object 47件ではない。outside-practical-AIの広いgroupingによりentity単位のexactnessは成立しない。"
+      }
     }
   },
   "scoreScale": {
