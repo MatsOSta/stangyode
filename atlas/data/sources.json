@@ -2694,5 +2694,21 @@
       "en": "Stripe first-party controlled access pattern for agents analyzing data and moving funds; it supports cross-vendor convergence but does not prove a universal standard.",
       "ja": "data分析と資金移動を行うagent向けStripe一次のcontrolled access pattern。vendor横断の収束を補強するが、universal standardは証明しない。"
     }
+  },
+  "netflix-agent-isolation": {
+    "title": "Netflix agent isolation, observability, and control",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+    "note": {
+      "en": "Netflix first-party architecture and rollout account for a harness-agnostic wrapper, external identity and network mediation, central telemetry, policy-management failures, and opt-out gaps; implementation and fleet metrics are not public.",
+      "ja": "harness非依存wrapper、外部identity・network mediation、central telemetry、policy管理の失敗、opt-out gapに関するNetflix一次のarchitecture・rollout報告。実装とfleet metricは未公開。"
+    }
+  },
+  "openshell-release-0-1-9": {
+    "title": "OpenShell v0.1.9 release",
+    "url": "https://github.com/NVIDIA/OpenShell/releases/tag/v0.1.9",
+    "note": {
+      "en": "First-party sibling release with policy, audit, lifecycle, and observability changes plus explicit Windows validation limits; a release record is not independent containment proof.",
+      "ja": "policy、audit、lifecycle、observability変更とWindows validation制約を明示する同等実装の一次release。release記録は独立したcontainment証明ではない。"
+    }
   }
 }

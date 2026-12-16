@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-15
+Snapshot / スナップショット: 2026-12-16
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-15T07:12:31.285Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-16T07:05:52Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-15T07:12:31.285Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 28; last failure unknown at 2026-12-15T07:12:31.285Z (unresolved)
+- scout: PARTIAL; last success 2026-12-15T07:12:31.285Z; failure streak 1; last failure rate_limit at 2026-12-16T07:05:52Z (unresolved)
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 29; last failure validation at 2026-12-16T07:05:52Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after completing five of seven queries; current results were cleared, the typed-decision query was not collected, the Ponytail query failed, and no prior signals are presented as current. / 固定queryの公開GitHub取得は7件中5件完了後にrate limitへ到達。current resultを消去し、typed-decision queryは未収集、Ponytail queryは失敗、過去signalをcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -62,7 +62,7 @@ As of / 基準時刻: 2026-12-15T07:12:31.285Z; cadence / 頻度: daily; data / 
 - [Custom skills, agents, and MCP servers in GitHub usage metrics](https://github.blog/changelog/2026-10-22-custom-skills-agents-and-mcp-servers-in-usage-metrics-api): relevant; checked 2026-10-23; source github-customization-usage-metrics
 - [NVIDIA OpenShell repository](https://github.com/NVIDIA/OpenShell): relevant; checked 2026-10-23; source openshell-repo
 - [OpenShell v0.1.5 release](https://github.com/NVIDIA/OpenShell/releases/tag/v0.1.5): relevant; checked 2026-10-23; source openshell-release-0-1-5
-- [OpenShell security best practices](https://docs.nvidia.com/openshell/latest/security/best-practices): relevant; checked 2026-10-23; source openshell-security-best-practices
+- [OpenShell security best practices](https://docs.nvidia.com/openshell/latest/security/best-practices): relevant; checked 2026-12-16; source openshell-security-best-practices
 - [Codex sandboxing and approvals](https://learn.chatgpt.com/docs/sandboxing): relevant; checked 2026-10-23; source codex-sandbox
 - [E2B sandbox documentation](https://e2b.dev/docs): relevant; checked 2026-10-23; source e2b-docs
 - [Modal Sandboxes](https://modal.com/docs/guide/sandboxes): relevant; checked 2026-10-23; source modal-sandboxes
@@ -191,6 +191,8 @@ As of / 基準時刻: 2026-12-15T07:12:31.285Z; cadence / 頻度: daily; data / 
 - [Tailscale agent identity, tags, and policy](https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy): relevant; checked 2026-12-15; source tailscale-agent-identity
 - [Nubank for Agents guide](https://nu-mcp.nubank.com.br/?lang=en): relevant; checked 2026-12-15; source nubank-for-agents
 - [Stripe controlled agent access](https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds): relevant; checked 2026-12-15; source stripe-controlled-agent-access
+- [Netflix agent isolation, observability, and control](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7): relevant; checked 2026-12-16; source netflix-agent-isolation
+- [OpenShell v0.1.9 release](https://github.com/NVIDIA/OpenShell/releases/tag/v0.1.9): relevant; checked 2026-12-16; source openshell-release-0-1-9
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -562,11 +564,22 @@ Evidence: ibm-programmatic-inference, programmatic-inference-paper, google-autor
 - `Nubank for Agents OAuth MCP permissions revocation scopes`
 - `Stripe controlled agent access analyze data move funds permissions`
 
+### Harness-agnostic containment challenge and pipeline validation / harness非依存containmentの反証確認とpipeline validation
+Netflix first-party evidence and the OpenShell sibling implementation support containment below the harness, but Netflix publishes no implementation or quantitative fleet outcome, permits workload opt-outs, and describes failed policy approaches; OpenShell has different boundaries and explicit validation limits. No substantive Radar finding is published because Stage 2 omitted ten named Stage 1 objects, added Skydive outside the inbox, and grouped other dispositions too broadly for exact-once validation. The broad scrape succeeded, nine retained mentions arrived after the briefing, and fixed-query GitHub failed after five of seven queries. / Netflix一次証拠と同等実装OpenShellはharness下でのcontainmentを支持するが、Netflixは実装・定量fleet成果を公開せず、workload opt-outを許容し、失敗したpolicy方式も記録する。OpenShellは境界が異なりvalidation制約も明示する。Stage 2がStage 1の名前付きobject 10件を欠落し、inbox外のSkydiveを追加し、他のdispositionもexact-once検証不能な粒度でまとめたため、実質的Radar findingは公開しない。広範scrapeは成功し、briefing後に保持mention 9件が追加され、固定GitHubは7 query中5件後に失敗した。
+
+Targets: policy-enforced-agent-execution
+
+Evidence: netflix-agent-isolation, openshell-release-0-1-9, openshell-security-best-practices
+
+- `Netflix agent isolation wrapper first-party architecture policy failures opt-out limitations`
+- `harness agnostic agent isolation identity network policy observability sibling implementation`
+- `OpenShell v0.1.9 policy audit lifecycle observability validation limitations`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1642,14 +1655,14 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
+- typed-decision-models: typed probabilistic decision model System One (not-collected)
 - agent-skills: topic:agent-skills (collected)
 - mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
 - agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
-- ponytail: ponytail (collected)
+- ponytail: ponytail (failed)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.
