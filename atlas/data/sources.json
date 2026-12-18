@@ -2710,5 +2710,29 @@
       "en": "First-party sibling release with policy, audit, lifecycle, and observability changes plus explicit Windows validation limits; a release record is not independent containment proof.",
       "ja": "policy、audit、lifecycle、observability変更とWindows validation制約を明示する同等実装の一次release。release記録は独立したcontainment証明ではない。"
     }
+  },
+  "google-managed-harbor-evaluation": {
+    "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+    "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
+    "note": {
+      "en": "Google first-party Public Preview account of managed Harbor tasks, gVisor sandboxes in customer projects, versioned datasets, final-state tests, trajectory metrics, and skill ablation; BYO-agent support and additional security controls are still rolling out, and the published outcome is vendor-run.",
+      "ja": "customer project内のmanaged Harbor task、gVisor sandbox、version管理dataset、final-state test、trajectory metric、skill ablationに関するGoogle一次のPublic Preview報告。BYO-agent対応と追加security controlは展開途中で、公開成果はvendor実施。"
+    }
+  },
+  "harbor-framework-repo": {
+    "title": "Harbor framework repository",
+    "url": "https://github.com/harbor-framework/harbor",
+    "note": {
+      "en": "Apache-2.0 first-party implementation for evaluating agents across task environments, harnesses, and sandbox providers; repository capability does not establish managed-service reliability.",
+      "ja": "task environment、harness、sandbox providerを横断してagentを評価するApache-2.0一次実装。repository capabilityはmanaged serviceの信頼性を証明しない。"
+    }
+  },
+  "inspect-ai-sandboxing": {
+    "title": "Inspect AI sandboxing documentation",
+    "url": "https://inspect.aisi.org.uk/sandboxing.html",
+    "note": {
+      "en": "UK AI Security Institute first-party sibling implementation with Docker and extensible per-sample sandboxes; evaluator code remains in the main process and only operations requested through the sandbox interface execute inside the container.",
+      "ja": "Dockerと拡張可能なsample別sandboxを備えるUK AI Security Institute一次の同等実装。evaluator codeはmain processに残り、sandbox interface経由で要求したoperationだけがcontainer内で実行される。"
+    }
   }
 }
