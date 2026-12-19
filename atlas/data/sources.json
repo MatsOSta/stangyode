@@ -2734,5 +2734,45 @@
       "en": "UK AI Security Institute first-party sibling implementation with Docker and extensible per-sample sandboxes; evaluator code remains in the main process and only operations requested through the sandbox interface execute inside the container.",
       "ja": "Dockerと拡張可能なsample別sandboxを備えるUK AI Security Institute一次の同等実装。evaluator codeはmain processに残り、sandbox interface経由で要求したoperationだけがcontainer内で実行される。"
     }
+  },
+  "uber-swe-benchmark": {
+    "title": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+    "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+    "note": {
+      "en": "Uber first-party account of 1,075 merged-PR tasks from three private monorepos, hidden tests, 19 models from five vendors, and cost-per-task measurement; private tasks and producer-run results limit independent reproduction.",
+      "ja": "3つのprivate monorepoから得たmerged-PR task 1,075件、hidden test、5 vendor・19 model、task当たりcost測定に関するUber一次報告。private taskと作者実施結果により独立再現は制限される。"
+    }
+  },
+  "stripe-forge-repo": {
+    "title": "Stripe Forge repository",
+    "url": "https://github.com/stripe/forge",
+    "note": {
+      "en": "Stripe first-party benchmark implementation with 69 multi-turn integration cases, private role-player requirements, and criterion grading; produced code is not executed, so runtime correctness remains outside the harness.",
+      "ja": "multi-turn integration case 69件、private role-player要件、criterion採点を持つStripe一次benchmark実装。生成codeは実行されず、runtime correctnessはharness外に残る。"
+    }
+  },
+  "agent-arena-paper": {
+    "title": "Agent Arena: A Longitudinal Benchmark for Coding Agents",
+    "url": "https://arxiv.org/abs/2612.27331",
+    "note": {
+      "en": "Primary paper describing randomized real-work assignment and 10,000 traces; results remain paper-author operated and need independent replication.",
+      "ja": "randomized real-work assignmentとtrace 10,000件を記述する一次論文。結果は論文作者実施で独立再現が必要。"
+    }
+  },
+  "spec2repo-paper": {
+    "title": "Spec2Repo benchmark",
+    "url": "https://arxiv.org/abs/2612.13254v2",
+    "note": {
+      "en": "Primary paper for 150 repository-construction tasks starting from empty workspaces and graded against externally stated behavior; task construction and grading choices constrain transfer.",
+      "ja": "empty workspaceから始め外部記述behaviorで採点するrepository construction task 150件の一次論文。task構築と採点選択がtransferを制約する。"
+    }
+  },
+  "tinkerbench-announcement": {
+    "title": "TinkerBench: Evaluating agents that train models",
+    "url": "https://thinkingmachines.ai/news/tinkerbench",
+    "note": {
+      "en": "Thinking Machines first-party benchmark announcement for agents that train smaller models; owner-shaped tasks and limited independent replication constrain readiness claims.",
+      "ja": "小規模modelを訓練するagent向けThinking Machines一次benchmark発表。owner-shaped taskと独立再現不足がreadiness主張を制限する。"
+    }
   }
 }

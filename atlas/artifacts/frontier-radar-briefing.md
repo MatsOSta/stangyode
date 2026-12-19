@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-18
+Snapshot / スナップショット: 2026-12-19
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-18T07:05:54Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-19T07:04:36Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: PARTIAL; last success 2026-12-15T07:12:31.285Z; failure streak 2; last failure rate_limit at 2026-12-18T07:05:54Z (unresolved)
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 30; last failure validation at 2026-12-18T07:05:54Z (unresolved)
+- scout: SUCCESS; last success 2026-12-19T07:01:45.051Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 31; last failure validation at 2026-12-19T07:04:36Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting on a2a-query before completing any of seven queries; current results were cleared and no prior signals are presented as current. / 固定queryの公開GitHub取得は7件を1件も完了する前にa2a-queryでrate limitへ到達。current resultを消去し、過去signalをcurrentとして提示しない。
+- github-public: FAILED — The fixed-query public GitHub fetch completed six of seven queries, then hit public rate limiting on typed-decision-query; current results were cleared and no prior or partial signals are presented as current. / 固定queryの公開GitHub取得は7件中6件を完了後、typed-decision-queryで公開rate limitへ到達。current resultを消去し、過去またはpartial signalをcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -196,6 +196,11 @@ As of / 基準時刻: 2026-12-18T07:05:54Z; cadence / 頻度: daily; data / デ�
 - [Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform): relevant; checked 2026-12-18; source google-managed-harbor-evaluation
 - [Harbor framework repository](https://github.com/harbor-framework/harbor): relevant; checked 2026-12-18; source harbor-framework-repo
 - [Inspect AI sandboxing documentation](https://inspect.aisi.org.uk/sandboxing.html): relevant; checked 2026-12-18; source inspect-ai-sandboxing
+- [Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests](https://www.uber.com/us/en/blog/uber-swe-benchmark/): relevant; checked 2026-12-19; source uber-swe-benchmark
+- [Stripe Forge repository](https://github.com/stripe/forge): relevant; checked 2026-12-19; source stripe-forge-repo
+- [Agent Arena: A Longitudinal Benchmark for Coding Agents](https://arxiv.org/abs/2612.27331): relevant; checked 2026-12-19; source agent-arena-paper
+- [Spec2Repo benchmark](https://arxiv.org/abs/2612.13254v2): relevant; checked 2026-12-19; source spec2repo-paper
+- [TinkerBench: Evaluating agents that train models](https://thinkingmachines.ai/news/tinkerbench): relevant; checked 2026-12-19; source tinkerbench-announcement
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -589,11 +594,22 @@ Evidence: google-managed-harbor-evaluation, harbor-framework-repo, inspect-ai-sa
 - `Harbor framework first-party repository agents environments providers`
 - `agent evaluation sandbox sibling implementation Inspect AI Docker extension boundary limitations`
 
+### Lifecycle-aware agent evaluation convergence challenge / lifecycle-aware agent評価収束の反証確認
+Six independently operated evaluation programs converge on realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost. The pattern strengthens the existing PILOT category, but private tasks, owner-shaped grading, Forge's lack of code execution, and limited independent replication prevent portable rankings or readiness claims. / 独立運営の評価program 6件は現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costへ収束する。このpatternは既存PILOT categoryを補強するが、private task、owner-shaped採点、Forgeのcode非実行、独立再現不足によりranking移植やreadiness主張はできない。
+
+Targets: agent-system-evaluation-beyond-final-test-passing
+
+Evidence: uber-swe-benchmark, stripe-forge-repo, agent-arena-paper, spec2repo-paper, relai-ai-repo, relai-ai-paper, tinkerbench-announcement
+
+- `Uber SWE Benchmark merged pull requests hidden tests cost first-party`
+- `lifecycle-aware coding agent evaluation hidden verification repeated runs cost sibling implementations`
+- `Stripe Forge Agent Arena Spec2Repo MergeReady-Bench TinkerBench limitations replication`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -639,6 +655,8 @@ Evidence: google-managed-harbor-evaluation, harbor-framework-repo, inspect-ai-sa
 - editorial-decision; context-mode, ponytail, isolated-observable-parallel-agent-work: Keep Context Mode at bounded PILOT, advance Ponytail from WATCH to a plain-versus-skill paired PILOT without score churn, and create a four-implementation isolated observable parallel-work PILOT category. Require prompt, transcript, diff, tests, external verification, resource isolation, merge/discard review, and successful-task cost; do not promote Core Atlas. / Context Modeは限定PILOTを維持し、Ponytailはscore変更なしでWATCHからplain-versus-skill対比較PILOTへ進め、4実装の隔離・観測可能parallel-work PILOT categoryを作成。prompt、transcript、diff、test、外部verification、resource隔離、merge/discard review、successful-task costを必須とし、Core Atlasへ昇格しない。; evidence: context-mode-2-2-20, context-mode-600-task-comparison, ponytail-5-4-0, qwen-code-0-30-0, agentscm-0-15-0, dmux-repo, parallel-code-worktree-isolation
 - material-finding; programmatic-inference: Programmatic Inference is a named WATCH: IBM reports author-run Granite instruction-following macro gains of +4.7 and +5.3 points, but generated checks can omit or misread requirements, semantic checks remain model judgments, the adapter/toolkit is forthcoming, and no software or benchmark was reproduced. / Programmatic Inferenceは名前付きWATCH。IBMはGranite instruction-following macro +4.7・+5.3 pointを作者実施で報告するが、generated checkは要件を欠落・誤読し得てsemantic checkはmodel judgmentのまま。adapter・toolkitはforthcomingでsoftware・benchmarkは再現していない。; evidence: ibm-programmatic-inference, programmatic-inference-paper
 - editorial-decision; agent-system-evaluation-beyond-final-test-passing, governed-agent-fleet-authority: Strengthen the existing evaluation and governed-authority records without changing scores or statuses: Google provides one cloud-coupled AutoRater implementation; Tailscale supplies identity and denial tests, Nubank exposes permission-bound agent setup but not full scopes or revocation, and Stripe supports cross-vendor convergence rather than a universal standard. / 既存のevaluation・governed-authority記録をscore・status変更なく強化。Googleはcloud couplingを伴う一実装、Tailscaleはidentity・denial test、Nubankはpermission-bound agent setupを示すが完全scope・revocationは未公開、Stripeはuniversal standardではなくvendor横断収束を補強する。; evidence: google-autorater-customization, anthropic-agent-evals, tailscale-agent-identity, nubank-for-agents, stripe-controlled-agent-access
+- material-finding; agent-system-evaluation-beyond-final-test-passing: UberBench, Stripe Forge, Agent Arena, Spec2Repo, MergeReady-Bench, and TinkerBench establish cross-vendor convergence on evaluating full agent lifecycles through realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost. Private tasks, owner-shaped grading, missing execution in Forge, and limited independent replication prevent cross-benchmark ranking claims. / UberBench、Stripe Forge、Agent Arena、Spec2Repo、MergeReady-Bench、TinkerBenchは、現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costによるagent lifecycle全体の評価へvendor横断で収束する。private task、owner-shaped採点、Forgeの実行欠如、独立再現不足によりbenchmark横断rankingは主張できない。; evidence: uber-swe-benchmark, stripe-forge-repo, agent-arena-paper, spec2repo-paper, relai-ai-repo, relai-ai-paper, tinkerbench-announcement
+- editorial-decision; agent-system-evaluation-beyond-final-test-passing: Add five implementation records to the existing bounded PILOT category without changing its scores or status. Pilot one project-local merged change with repeated runs, evaluator-owned hidden checks, merge-readiness, cost, and reviewer disagreement; do not import a leaderboard or promote Core Atlas. / 既存の限定PILOT categoryへ実装record 5件を追加しscore・statusは変更しない。project-local merged change 1件で反復run、評価者所有hidden check、merge-readiness、cost、reviewer不一致を試し、leaderboard輸入やCore Atlas昇格は行わない。; evidence: uber-swe-benchmark, stripe-forge-repo, agent-arena-paper, spec2repo-paper, relai-ai-repo, relai-ai-paper, tinkerbench-announcement
 
 ## Signals / シグナル
 
@@ -1610,10 +1628,12 @@ Evidence: google-managed-harbor-evaluation, harbor-framework-repo, inspect-ai-sa
   - pilot evaluator-owned acceptance checks that inspect merge state, adherence, side effects, and reviewer disagreement rather than final tests alone / 最終テストだけでなく、マージ状態、遵守、作用、副作用、レビュアー間の不一致を検査する評価者所有の受入れチェックを試す。
   - RELAI/MergeReady-Bench and AdhereBench provide two independent organizations, but both remain benchmark-scoped; EGM is sibling review control, not outcome evidence / RELAI／MergeReady-BenchとAdhereBenchは2つの独立組織による証拠だが、いずれもベンチマークの範囲に限られる。EGMは姉妹的なレビュー制御であり、成果の証拠ではない。
   - Google Agent Platform AutoRater Customization makes failure-derived exact Python checks or calibrated step judges, human labels, and pinned read-only metrics concrete; one vendor example and cloud coupling limit transfer. / Google Agent Platform AutoRater Customizationはfailure由来のexact Python checkまたはcalibrated step judge、人手label、固定read-only metricを具体化するが、vendor一例とcloud couplingがtransferを制限する。
+  - UberBench, Stripe Forge, Agent Arena, Spec2Repo, MergeReady-Bench, and TinkerBench converge on realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost; private tasks, owner-shaped grading, missing execution in Forge, and limited independent replication prevent portable rankings. / UberBench、Stripe Forge、Agent Arena、Spec2Repo、MergeReady-Bench、TinkerBenchは現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costへ収束するが、private task、owner-shaped採点、Forgeの実行欠如、独立再現不足によりrankingの移植はできない。
 - Provenance / 来歴: discovery; partially-verified; 2026-12-12
 - History / 履歴:
   - 2026-12-12: Added in the Dec 12 editorial audit with bounded evidence and conservative scores. / 限定的な証拠と保守的なscoreで12月12日の編集auditに追加。
   - 2026-12-15: Strengthened with Google AutoRater Customization as an implementation while retaining the same scores and PILOT status; deterministic checks, calibrated judges, human labels, and read-only metric provenance remain explicit. / 同じscoreとPILOT statusを維持したままGoogle AutoRater Customizationを実装として追加し、強化。決定論的check、calibrated judge、人手label、read-only metricの来歴を明示。
+  - 2026-12-19: Strengthened the unchanged PILOT category with five independent lifecycle-aware evaluation implementations spanning private merged work, multi-turn integrations, longitudinal assignment, empty-workspace construction, and model-training agents; no benchmark was reproduced and no ranking was imported. / score・PILOT statusを変えず、private merged work、multi-turn integration、longitudinal assignment、empty-workspace構築、model-training agentを扱う独立したlifecycle-aware評価実装5件でcategoryを補強。benchmarkは再現せずrankingも輸入しない。
 
 ### Superpowers benchmark / Superpowers benchmark
 - Adoption stage / 導入段階: PILOT (18/100)
@@ -1669,13 +1689,13 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (not-collected)
-- agent-skills: topic:agent-skills (not-collected)
-- mcp-apps: topic:mcp-apps (not-collected)
-- a2a: topic:agent-to-agent (failed)
-- agentic-resource-discovery-ard: topic:agentic-resource-discovery (not-collected)
-- ponytail: ponytail (not-collected)
-- caveman: caveman (not-collected)
+- typed-decision-models: typed probabilistic decision model System One (failed)
+- agent-skills: topic:agent-skills (collected)
+- mcp-apps: topic:mcp-apps (collected)
+- a2a: topic:agent-to-agent (collected)
+- agentic-resource-discovery-ard: topic:agentic-resource-discovery (collected)
+- ponytail: ponytail (collected)
+- caveman: caveman (collected)
 
 Collected signals / 収集済みシグナル: 0
 
