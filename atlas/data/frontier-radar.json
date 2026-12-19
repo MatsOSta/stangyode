@@ -9,36 +9,32 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-18",
+    "snapshot": "2026-12-19",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-18T07:05:54Z",
+    "asOf": "2026-12-19T07:04:36Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
-        "status": "partial",
-        "lastAttemptAt": "2026-12-18T07:05:54Z",
-        "lastSuccessfulRunAt": "2026-12-15T07:12:31.285Z",
-        "failureStreak": 2,
-        "lastFailure": {
-          "at": "2026-12-18T07:05:54Z",
-          "class": "rate_limit",
-          "resolved": false
-        }
+        "status": "success",
+        "lastAttemptAt": "2026-12-19T07:01:45.051Z",
+        "lastSuccessfulRunAt": "2026-12-19T07:01:45.051Z",
+        "failureStreak": 0,
+        "lastFailure": null
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-18T07:05:54Z",
+        "lastAttemptAt": "2026-12-19T07:04:36Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 30,
+        "failureStreak": 31,
         "lastFailure": {
-          "at": "2026-12-18T07:05:54Z",
+          "at": "2026-12-19T07:04:36Z",
           "class": "validation",
           "resolved": false
         }
@@ -918,6 +914,31 @@
       {
         "sourceId": "inspect-ai-sandboxing",
         "checkedAt": "2026-12-18",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "uber-swe-benchmark",
+        "checkedAt": "2026-12-19",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "stripe-forge-repo",
+        "checkedAt": "2026-12-19",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "agent-arena-paper",
+        "checkedAt": "2026-12-19",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "spec2repo-paper",
+        "checkedAt": "2026-12-19",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "tinkerbench-announcement",
+        "checkedAt": "2026-12-19",
         "outcome": "relevant"
       }
     ],
@@ -1924,6 +1945,35 @@
           "Harbor framework first-party repository agents environments providers",
           "agent evaluation sandbox sibling implementation Inspect AI Docker extension boundary limitations"
         ]
+      },
+      {
+        "id": "frontier-editorial-2026-12-19",
+        "label": {
+          "en": "Lifecycle-aware agent evaluation convergence challenge",
+          "ja": "lifecycle-aware agent評価収束の反証確認"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "agent-system-evaluation-beyond-final-test-passing"
+        ],
+        "sourceIds": [
+          "uber-swe-benchmark",
+          "stripe-forge-repo",
+          "agent-arena-paper",
+          "spec2repo-paper",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "tinkerbench-announcement"
+        ],
+        "resultSummary": {
+          "en": "Six independently operated evaluation programs converge on realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost. The pattern strengthens the existing PILOT category, but private tasks, owner-shaped grading, Forge's lack of code execution, and limited independent replication prevent portable rankings or readiness claims.",
+          "ja": "独立運営の評価program 6件は現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costへ収束する。このpatternは既存PILOT categoryを補強するが、private task、owner-shaped採点、Forgeのcode非実行、独立再現不足によりranking移植やreadiness主張はできない。"
+        },
+        "queries": [
+          "Uber SWE Benchmark merged pull requests hidden tests cost first-party",
+          "lifecycle-aware coding agent evaluation hidden verification repeated runs cost sibling implementations",
+          "Stripe Forge Agent Arena Spec2Repo MergeReady-Bench TinkerBench limitations replication"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -2069,7 +2119,8 @@
       "radar-daily-2026-12-14",
       "radar-daily-2026-12-15",
       "radar-daily-2026-12-16",
-      "radar-daily-2026-12-18"
+      "radar-daily-2026-12-18",
+      "radar-daily-2026-12-19"
     ],
     "sensors": [
       {
@@ -2084,8 +2135,8 @@
         "id": "github-public",
         "state": "failed",
         "reason": {
-          "en": "The fixed-query public GitHub fetch hit rate limiting on a2a-query before completing any of seven queries; current results were cleared and no prior signals are presented as current.",
-          "ja": "固定queryの公開GitHub取得は7件を1件も完了する前にa2a-queryでrate limitへ到達。current resultを消去し、過去signalをcurrentとして提示しない。"
+          "en": "The fixed-query public GitHub fetch completed six of seven queries, then hit public rate limiting on typed-decision-query; current results were cleared and no prior or partial signals are presented as current.",
+          "ja": "固定queryの公開GitHub取得は7件中6件を完了後、typed-decision-queryで公開rate limitへ到達。current resultを消去し、過去またはpartial signalをcurrentとして提示しない。"
         }
       },
       {
@@ -2882,60 +2933,88 @@
           "en": "Strengthen the existing evaluation and governed-authority records without changing scores or statuses: Google provides one cloud-coupled AutoRater implementation; Tailscale supplies identity and denial tests, Nubank exposes permission-bound agent setup but not full scopes or revocation, and Stripe supports cross-vendor convergence rather than a universal standard.",
           "ja": "既存のevaluation・governed-authority記録をscore・status変更なく強化。Googleはcloud couplingを伴う一実装、Tailscaleはidentity・denial test、Nubankはpermission-bound agent setupを示すが完全scope・revocationは未公開、Stripeはuniversal standardではなくvendor横断収束を補強する。"
         }
+      },
+      {
+        "kind": "material-finding",
+        "targetIds": [
+          "agent-system-evaluation-beyond-final-test-passing"
+        ],
+        "sourceIds": [
+          "uber-swe-benchmark",
+          "stripe-forge-repo",
+          "agent-arena-paper",
+          "spec2repo-paper",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "tinkerbench-announcement"
+        ],
+        "summary": {
+          "en": "UberBench, Stripe Forge, Agent Arena, Spec2Repo, MergeReady-Bench, and TinkerBench establish cross-vendor convergence on evaluating full agent lifecycles through realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost. Private tasks, owner-shaped grading, missing execution in Forge, and limited independent replication prevent cross-benchmark ranking claims.",
+          "ja": "UberBench、Stripe Forge、Agent Arena、Spec2Repo、MergeReady-Bench、TinkerBenchは、現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costによるagent lifecycle全体の評価へvendor横断で収束する。private task、owner-shaped採点、Forgeの実行欠如、独立再現不足によりbenchmark横断rankingは主張できない。"
+        }
+      },
+      {
+        "kind": "editorial-decision",
+        "targetIds": [
+          "agent-system-evaluation-beyond-final-test-passing"
+        ],
+        "sourceIds": [
+          "uber-swe-benchmark",
+          "stripe-forge-repo",
+          "agent-arena-paper",
+          "spec2repo-paper",
+          "relai-ai-repo",
+          "relai-ai-paper",
+          "tinkerbench-announcement"
+        ],
+        "summary": {
+          "en": "Add five implementation records to the existing bounded PILOT category without changing its scores or status. Pilot one project-local merged change with repeated runs, evaluator-owned hidden checks, merge-readiness, cost, and reviewer disagreement; do not import a leaderboard or promote Core Atlas.",
+          "ja": "既存の限定PILOT categoryへ実装record 5件を追加しscore・statusは変更しない。project-local merged change 1件で反復run、評価者所有hidden check、merge-readiness、cost、reviewer不一致を試し、leaderboard輸入やCore Atlas昇格は行わない。"
+        }
       }
     ],
     "pipelineHealth": {
       "status": "partial",
       "hype": {
-        "status": "partial",
+        "status": "success",
         "feedsSucceeded": 3,
         "feedsExpected": 3,
-        "broadGithubQueriesSucceeded": 0,
+        "broadGithubQueriesSucceeded": 3,
         "broadGithubQueriesExpected": 3,
         "freshMentions": 70,
-        "retainedMentions": 1469,
+        "retainedMentions": 1498,
         "rolling72Mentions": 62,
-        "repositories": 228,
-        "activeRepositories": 0,
-        "failures": [
-          "broad-ai:rate_limit",
-          "broad-ai-agents:rate_limit",
-          "broad-llm:rate_limit"
-        ]
+        "repositories": 236,
+        "activeRepositories": 18,
+        "failures": []
       },
       "fixedGithub": {
         "status": "failed",
-        "queriesSucceeded": 0,
+        "queriesSucceeded": 6,
         "queriesExpected": 7,
         "failure": "rate_limit",
-        "failedQueryId": "a2a-query",
+        "failedQueryId": "typed-decision-query",
         "currentResultsCleared": true
       },
       "coverageNote": {
-        "en": "The publication scrape retained the attention ledger and collected all three feeds, but all three broad GitHub queries were rate-limited, so no repository is current; 33 mention IDs were first observed after the injected briefing. Fixed-query GitHub failed before completing any query and cleared current results. Stage 2 also omitted three material Stage 1 inbox objects and overstated the accessible ServiceNow advisory, so substantive findings are withheld.",
-        "ja": "公開用scrapeはattention ledgerを保持し3 feedをすべて収集したが、広範GitHub query 3件はすべてrate limitでcurrent repositoryは0件。注入briefing後にmention ID 33件をfirst-seenした。固定GitHubはquery完了前に失敗しcurrent resultを消去。Stage 2は重要なStage 1 inbox object 3件を欠落し、閲覧可能なServiceNow advisoryを過大記述したため、実質的findingを保留する。"
+        "en": "The publication scrape succeeded across all three feeds and broad GitHub queries on the canonical branch. Its ledger differs from the preceding injected Stage 1 file by 27 added and 18 absent mention IDs because that preceding cron state was based on a different local ledger; the material Stage 1 inbox remains exactly dispositioned, but mention-level continuity between jobs is not clean. Fixed-query GitHub completed six of seven queries before rate limiting and cleared all current results. Pipeline health therefore remains partial.",
+        "ja": "canonical branch上の公開用scrapeは3 feed・3 broad GitHub queryをすべて成功。先行cron stateが異なるlocal ledgerを基礎としていたため、公開ledgerは注入済みStage 1 fileと比べmention IDが27件追加・18件欠落する。重要Stage 1 inboxはすべてexact dispositionだが、job間のmention-level continuityは不完全。固定GitHubは7 query中6件完了後にrate limitとなりcurrent resultをすべて消去。よってpipeline healthはpartialを維持する。"
       }
     },
     "stage2Accounting": {
-      "status": "invalid",
-      "total": 41,
+      "status": "valid",
+      "total": 42,
       "investigate": 5,
-      "monitor": 24,
-      "outside": 11,
+      "monitor": 21,
+      "outside": 15,
       "inaccessible": 0,
       "duplicates": 1,
-      "exactOnceValidated": false,
-      "omittedStage1NamedObjects": [
-        "Awesome AI Sandboxes",
-        "Who checks the code? verification/formal-methods cluster",
-        "Orchestration as attention work"
-      ],
-      "unsupportedClaims": [
-        "ServiceNow advisory described as arbitrary instance code execution although the accessible first-party text only confirmed unauthenticated XSS with possible further unauthorized access"
-      ],
+      "exactOnceValidated": true,
+      "omittedStage1NamedObjects": [],
+      "unsupportedClaims": [],
       "groupingNote": {
-        "en": "The counts describe the 41 semicolon-separated disposition phrases presented by Stage 2: five investigate groups, 24 monitoring entries, 11 outside-practical-AI groups, and one duplicate mapping covering two articles. Several groups contain multiple objects, so the counts are not entity-level totals.",
-        "ja": "countはStage 2が示したsemicolon区切りdisposition phrase 41件（investigate group 5、monitor entry 24、outside-practical-AI group 11、2記事を含むduplicate mapping 1）を表す。複数objectを含むgroupがあるためentity単位のtotalではない。"
+        "en": "The counts describe the 42 semicolon-separated disposition phrases presented by Stage 2: five investigate groups, 21 monitoring entries, 15 outside-practical-AI groups, and one duplicate mapping covering two articles. Several groups contain multiple objects, so the counts are not entity-level totals.",
+        "ja": "countはStage 2が示したsemicolon区切りdisposition phrase 42件（investigate group 5、monitor entry 21、outside-practical-AI group 15、2記事を含むduplicate mapping 1）を表す。複数objectを含むgroupがあるためentity単位のtotalではない。"
       }
     }
   },
@@ -10171,6 +10250,10 @@
         {
           "en": "Google Agent Platform AutoRater Customization makes failure-derived exact Python checks or calibrated step judges, human labels, and pinned read-only metrics concrete; one vendor example and cloud coupling limit transfer.",
           "ja": "Google Agent Platform AutoRater Customizationはfailure由来のexact Python checkまたはcalibrated step judge、人手label、固定read-only metricを具体化するが、vendor一例とcloud couplingがtransferを制限する。"
+        },
+        {
+          "en": "UberBench, Stripe Forge, Agent Arena, Spec2Repo, MergeReady-Bench, and TinkerBench converge on realistic task distributions, hidden or independent verification, repeated or longitudinal runs, artifact quality, and cost; private tasks, owner-shaped grading, missing execution in Forge, and limited independent replication prevent portable rankings.",
+          "ja": "UberBench、Stripe Forge、Agent Arena、Spec2Repo、MergeReady-Bench、TinkerBenchは現実的task distribution、hidden・独立verification、反復・longitudinal run、artifact品質、costへ収束するが、private task、owner-shaped採点、Forgeの実行欠如、独立再現不足によりrankingの移植はできない。"
         }
       ],
       "compatibility": {
@@ -10189,7 +10272,12 @@
           "relai-ai-paper",
           "adherebench-paper",
           "google-autorater-customization",
-          "anthropic-agent-evals"
+          "anthropic-agent-evals",
+          "uber-swe-benchmark",
+          "stripe-forge-repo",
+          "agent-arena-paper",
+          "spec2repo-paper",
+          "tinkerbench-announcement"
         ],
         "collectedAt": "2026-12-12",
         "method": {
@@ -10216,6 +10304,19 @@
           "event": {
             "en": "Strengthened with Google AutoRater Customization as an implementation while retaining the same scores and PILOT status; deterministic checks, calibrated judges, human labels, and read-only metric provenance remain explicit.",
             "ja": "同じscoreとPILOT statusを維持したままGoogle AutoRater Customizationを実装として追加し、強化。決定論的check、calibrated judge、人手label、read-only metricの来歴を明示。"
+          },
+          "scores": {
+            "frontier": 87,
+            "adoption": 22,
+            "fit": 90,
+            "confidence": 70
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "event": {
+            "en": "Strengthened the unchanged PILOT category with five independent lifecycle-aware evaluation implementations spanning private merged work, multi-turn integrations, longitudinal assignment, empty-workspace construction, and model-training agents; no benchmark was reproduced and no ranking was imported.",
+            "ja": "score・PILOT statusを変えず、private merged work、multi-turn integration、longitudinal assignment、empty-workspace構築、model-training agentを扱う独立したlifecycle-aware評価実装5件でcategoryを補強。benchmarkは再現せずrankingも輸入しない。"
           },
           "scores": {
             "frontier": 87,
@@ -10252,6 +10353,51 @@
           "access": "domain-tuned metrics with failure-derived exact checks or calibrated step judges, human labels, and pinned read-only metrics",
           "sourceIds": [
             "google-autorater-customization"
+          ]
+        },
+        {
+          "name": "Uber SWE Benchmark",
+          "vendor": "Uber",
+          "organizationId": "uber",
+          "access": "private 1,075-task merged-PR benchmark with hidden tests and cost-per-task measurement",
+          "sourceIds": [
+            "uber-swe-benchmark"
+          ]
+        },
+        {
+          "name": "Stripe Forge",
+          "vendor": "Stripe",
+          "organizationId": "stripe",
+          "access": "public 69-case multi-turn integration benchmark with private role-player requirements and criterion grading",
+          "sourceIds": [
+            "stripe-forge-repo"
+          ]
+        },
+        {
+          "name": "Agent Arena",
+          "vendor": "Agent Arena paper authors",
+          "organizationId": "agent-arena-authors",
+          "access": "longitudinal randomized real-work benchmark described in the primary paper",
+          "sourceIds": [
+            "agent-arena-paper"
+          ]
+        },
+        {
+          "name": "Spec2Repo",
+          "vendor": "Spec2Repo paper authors",
+          "organizationId": "spec2repo-authors",
+          "access": "150-task empty-workspace repository-construction benchmark described in the primary paper",
+          "sourceIds": [
+            "spec2repo-paper"
+          ]
+        },
+        {
+          "name": "TinkerBench",
+          "vendor": "Thinking Machines Lab",
+          "organizationId": "thinking-machines-lab",
+          "access": "model-training-agent benchmark described in the first-party announcement",
+          "sourceIds": [
+            "tinkerbench-announcement"
           ]
         }
       ]

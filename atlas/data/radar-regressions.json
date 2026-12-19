@@ -628,6 +628,33 @@
         "nubank-for-agents",
         "stripe-controlled-agent-access"
       ]
+    },
+    {
+      "id": "agent-evaluation-lifecycle-implementations",
+      "type": "category-evidence-threshold",
+      "signalId": "agent-system-evaluation-beyond-final-test-passing",
+      "minimumIndependentOrganizations": 8,
+      "requiredOrganizationIds": [
+        "relai-ai",
+        "university-of-alberta",
+        "google",
+        "uber",
+        "stripe",
+        "agent-arena-authors",
+        "spec2repo-authors",
+        "thinking-machines-lab"
+      ],
+      "requiredSourceIds": [
+        "relai-ai-repo",
+        "relai-ai-paper",
+        "adherebench-paper",
+        "google-autorater-customization",
+        "uber-swe-benchmark",
+        "stripe-forge-repo",
+        "agent-arena-paper",
+        "spec2repo-paper",
+        "tinkerbench-announcement"
+      ]
     }
   ]
 }
