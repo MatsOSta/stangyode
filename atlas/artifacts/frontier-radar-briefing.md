@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-19
+Snapshot / スナップショット: 2026-12-20
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-19T07:04:36Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-20T07:03:42Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-19T07:01:45.051Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 31; last failure validation at 2026-12-19T07:04:36Z (unresolved)
+- scout: SUCCESS; last success 2026-12-20T07:02:23.596Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 32; last failure validation at 2026-12-20T07:03:42Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: FAILED — The fixed-query public GitHub fetch completed six of seven queries, then hit public rate limiting on typed-decision-query; current results were cleared and no prior or partial signals are presented as current. / 固定queryの公開GitHub取得は7件中6件を完了後、typed-decision-queryで公開rate limitへ到達。current resultを消去し、過去またはpartial signalをcurrentとして提示しない。
+- github-public: CHECKED
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -201,6 +201,9 @@ As of / 基準時刻: 2026-12-19T07:04:36Z; cadence / 頻度: daily; data / デ�
 - [Agent Arena: A Longitudinal Benchmark for Coding Agents](https://arxiv.org/abs/2612.27331): relevant; checked 2026-12-19; source agent-arena-paper
 - [Spec2Repo benchmark](https://arxiv.org/abs/2612.13254v2): relevant; checked 2026-12-19; source spec2repo-paper
 - [TinkerBench: Evaluating agents that train models](https://thinkingmachines.ai/news/tinkerbench): relevant; checked 2026-12-19; source tinkerbench-announcement
+- [AI observability vs evals: Why you need both](https://posthog.com/blog/ai-observability-vs-ai-evals): relevant; checked 2026-12-20; source posthog-observability-evals
+- [The Best AI Model Depends on What You Measure](https://engineering.monday.com/best-ai-model-depends-on-what-you-measure/): relevant; checked 2026-12-20; source monday-agent-offline-evaluation
+- [Langfuse experiments via SDK](https://langfuse.com/docs/evaluation/experiments/experiments-via-sdk): relevant; checked 2026-12-20; source langfuse-evaluation-experiments
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -605,11 +608,22 @@ Evidence: uber-swe-benchmark, stripe-forge-repo, agent-arena-paper, spec2repo-pa
 - `lifecycle-aware coding agent evaluation hidden verification repeated runs cost sibling implementations`
 - `Stripe Forge Agent Arena Spec2Repo MergeReady-Bench TinkerBench limitations replication`
 
+### Production trace-to-regression loop challenge and pipeline validation / production trace-to-regression loopの反証確認とpipeline validation
+PostHog and monday.com provide first-party operational evidence that traces, outcome checks, tool budgets, cost, and latency must be evaluated together; Langfuse is an independent sibling implementation of dataset experiments, tracing, evaluators, comparison, and CI regression checks. This supports the Stage 2 direction, but no substantive Radar finding is published because 22 mentions were first observed after the injected briefing and lack targeted accounting. No benchmark was reproduced. / PostHogとmonday.comの一次運用証拠は、trace、outcome check、tool budget、cost、latencyを併せて評価すべきことを示し、Langfuseはdataset experiment、tracing、evaluator、比較、CI regression checkの独立同等実装となる。Stage 2の方向性は支持されるが、注入briefing後にfirst-seenとなったmention 22件はtargeted accountingがないため、実質的Radar findingは公開しない。benchmarkは再現していない。
+
+Targets: agent-system-evaluation-beyond-final-test-passing
+
+Evidence: posthog-observability-evals, monday-agent-offline-evaluation, langfuse-evaluation-experiments
+
+- `production traces offline evaluation regression datasets AI official Langfuse LangSmith Braintrust Phoenix`
+- `PostHog observability evals production traces regression CI outcome cost latency`
+- `monday agent offline evaluation tool-call budget ranking limitations`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1689,7 +1703,7 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (failed)
+- typed-decision-models: typed probabilistic decision model System One (collected)
 - agent-skills: topic:agent-skills (collected)
 - mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
@@ -1697,6 +1711,6 @@ Provider / プロバイダー: github; mode / モード: public-api; live fetch 
 - ponytail: ponytail (collected)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 0
+Collected signals / 収集済みシグナル: 35
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.

@@ -2774,5 +2774,29 @@
       "en": "Thinking Machines first-party benchmark announcement for agents that train smaller models; owner-shaped tasks and limited independent replication constrain readiness claims.",
       "ja": "小規模modelを訓練するagent向けThinking Machines一次benchmark発表。owner-shaped taskと独立再現不足がreadiness主張を制限する。"
     }
+  },
+  "posthog-observability-evals": {
+    "title": "AI observability vs evals: Why you need both",
+    "url": "https://posthog.com/blog/ai-observability-vs-ai-evals",
+    "note": {
+      "en": "PostHog first-party account of promoting production traces into offline CI cases and online checks; its 89% token reduction increased total cost 11% and latency 21%, illustrating why outcome, cost, and latency must be evaluated together.",
+      "ja": "production traceをoffline CI caseとonline checkへ昇格するPostHog一次報告。tokenを89%削減しても総costが11%、latencyが21%増えた例は、成果・cost・latencyを同時評価すべきことを示す。"
+    }
+  },
+  "monday-agent-offline-evaluation": {
+    "title": "The Best AI Model Depends on What You Measure",
+    "url": "https://engineering.monday.com/best-ai-model-depends-on-what-you-measure/",
+    "note": {
+      "en": "monday.com first-party 75-task, three-trial staging evaluation across nine models; removing only the tool-call budget changed one model from 60.9% to 81.3%, showing evaluator design can reverse rankings.",
+      "ja": "monday.comによる9 model・75 task・各3 trialのstaging一次評価。tool-call budgetだけを外すと1 modelが60.9%から81.3%へ変化し、evaluator設計がrankingを反転し得ることを示す。"
+    }
+  },
+  "langfuse-evaluation-experiments": {
+    "title": "Langfuse experiments via SDK",
+    "url": "https://langfuse.com/docs/evaluation/experiments/experiments-via-sdk",
+    "note": {
+      "en": "First-party sibling implementation for dataset experiments, custom item- and run-level evaluators, automatic tracing, comparison, and CI regression checks; documentation establishes capability, not comparative outcome quality.",
+      "ja": "dataset experiment、item・run level evaluator、automatic tracing、比較、CI regression checkを備える一次の同等実装。documentationはcapabilityを示すが比較成果品質は証明しない。"
+    }
   }
 }
