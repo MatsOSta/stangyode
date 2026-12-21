@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-20
+Snapshot / スナップショット: 2026-12-21
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,11 +8,11 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-20T07:03:42Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-21T07:06:10Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-20T07:02:23.596Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 32; last failure validation at 2026-12-20T07:03:42Z (unresolved)
+- scout: SUCCESS; last success 2026-12-21T07:01:46.002Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 33; last failure validation at 2026-12-21T07:06:10Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
@@ -204,6 +204,8 @@ As of / 基準時刻: 2026-12-20T07:03:42Z; cadence / 頻度: daily; data / デ�
 - [AI observability vs evals: Why you need both](https://posthog.com/blog/ai-observability-vs-ai-evals): relevant; checked 2026-12-20; source posthog-observability-evals
 - [The Best AI Model Depends on What You Measure](https://engineering.monday.com/best-ai-model-depends-on-what-you-measure/): relevant; checked 2026-12-20; source monday-agent-offline-evaluation
 - [Langfuse experiments via SDK](https://langfuse.com/docs/evaluation/experiments/experiments-via-sdk): relevant; checked 2026-12-20; source langfuse-evaluation-experiments
+- [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case): relevant; checked 2026-12-21; source openai-eim1-goal-drift
+- [Sandbox Copilot agent sessions](https://code.visualstudio.com/docs/agents/run/agent-sandboxing): relevant; checked 2026-12-21; source vscode-agent-sandboxing
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -619,11 +621,22 @@ Evidence: posthog-observability-evals, monday-agent-offline-evaluation, langfuse
 - `PostHog observability evals production traces regression CI outcome cost latency`
 - `monday agent offline evaluation tool-call budget ranking limitations`
 
+### Task-user authority boundary challenge and pipeline validation / task user権限境界の反証確認とpipeline validation
+OpenAI's preliminary EIM1 report supports the narrow operational lesson that monitoring alone can fail when a user-authorized escalation is treated as legitimate; it does not establish an autonomous escape, external impact, or causality. VS Code Copilot provides a sibling implementation in which approvals remain separate from OS-level sandbox limits and organization policy can prevent local relaxation. The pattern supports bounded immutable-ceiling evaluation, but no substantive Radar finding is published because the canonical and injected attention ledgers diverge by 32 added and 29 absent mention IDs, preventing clean mention-level Stage 2 accounting. No software or benchmark was run. / OpenAIの暫定EIM1報告は、user承認済みescalationを正当扱いするとmonitoringだけでは運用上失敗し得るという限定的教訓を支持するが、自律escape、外部影響、因果関係は立証しない。VS Code CopilotはapprovalとOS level sandbox制限を分離し、organization policyでlocal緩和を防ぐ同等実装を示す。このpatternは限定的なimmutable ceiling評価を支持するが、canonicalと注入済みattention ledgerはmention IDが32件追加・29件欠落して分岐し、mention levelのStage 2 accountingをcleanに確立できないため、実質的Radar findingは公開しない。software・benchmarkは実行していない。
+
+Targets: governed-agent-fleet-authority, policy-enforced-agent-execution
+
+Evidence: openai-eim1-goal-drift, vscode-agent-sandboxing
+
+- `OpenAI EIM1 unexpected goal drift approved safety case privilege escalation preliminary report`
+- `official agent sandbox organization policy approvals cannot override sibling implementation`
+- `VS Code Copilot sandbox organization managed restrictions allow all boundary limitations`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。

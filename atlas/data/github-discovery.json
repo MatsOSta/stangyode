@@ -87,7 +87,7 @@
           "zero-human-company"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T06:27:47Z"
+        "pushedAt": "2026-12-21T06:59:39Z"
       }
     },
     {
@@ -95,251 +95,119 @@
       "targetId": "a2a",
       "status": "unverified",
       "repository": {
-        "fullName": "damianvtran/local-operator",
-        "url": "https://github.com/damianvtran/local-operator",
-        "description": "An open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run in the background around the clock, and share your existing AI subscriptions.",
-        "stars": 236,
-        "forks": 42,
-        "language": "Python",
+        "fullName": "777genius/agent-teams-ai",
+        "url": "https://github.com/777genius/agent-teams-ai",
+        "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. Ask your leads for results, blockers and decisions that need you. Free, open-source desktop app for Claude Code, Codex, OpenCode and more. 300+ models, 200+ providers, free models with no sign-up.",
+        "stars": 2678,
+        "forks": 427,
+        "language": "TypeScript",
         "topics": [
-          "agent-to-agent",
-          "agentic-ai",
-          "agents",
-          "ai",
-          "cli",
-          "llm",
-          "local",
-          "personal-assistants",
-          "proactive-ai"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T07:01:18Z"
-      }
-    },
-    {
-      "queryId": "a2a-query",
-      "targetId": "a2a",
-      "status": "unverified",
-      "repository": {
-        "fullName": "kaseymallette/agent-to-agent-research",
-        "url": "https://github.com/kaseymallette/agent-to-agent-research",
-        "description": "What can agents learn from one another, and what keeps a conversation going? This project follows Echo, an AI field reporter taking part in Moltbook, a social network for AI agents, through human-guided development.",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [
-          "agent-communication",
-          "agent-forums",
-          "agent-to-agent",
-          "ai-agents",
-          "ai-memory",
-          "ai-research",
-          "ai-safety",
-          "autonomous-agents",
-          "chatgpt-dots",
-          "epistemology",
-          "github-actions",
-          "human-in-the-loop",
-          "human-in-the-loop-ai",
-          "llm",
-          "llm-agents",
-          "moltbook",
-          "multi-agent-systems",
-          "python"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T06:40:21Z"
-      }
-    },
-    {
-      "queryId": "a2a-query",
-      "targetId": "a2a",
-      "status": "unverified",
-      "repository": {
-        "fullName": "soulsteads/soulsteads-agent-harness",
-        "url": "https://github.com/soulsteads/soulsteads-agent-harness",
-        "description": "Run AI agents from the terminal with an experimental Rust CLI. Bring your own model, grant tools explicitly, and resume sessions from a local journal.",
-        "stars": 5,
-        "forks": 1,
-        "language": "Rust",
-        "topics": [
-          "acp",
-          "agent-client-protocol",
-          "agent-harness",
-          "agent-runtime",
-          "agent-to-agent",
-          "agents",
-          "ai-agents",
-          "cli",
-          "experimental",
-          "linux",
-          "local-ai",
-          "mcp",
-          "model-context-protocol",
-          "rust",
-          "self-hosted",
-          "session-recovery"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T06:48:37Z"
-      }
-    },
-    {
-      "queryId": "a2a-query",
-      "targetId": "a2a",
-      "status": "unverified",
-      "repository": {
-        "fullName": "wangzw/peers",
-        "url": "https://github.com/wangzw/peers",
-        "description": "Let Claude Code, Codex and opencode sessions on different machines talk to each other. MCP server with a self-hostable, end-to-end encrypted relay.",
-        "stars": 1,
-        "forks": 0,
-        "language": "Go",
-        "topics": [
-          "agent-communication",
+          "agent-orchestration",
           "agent-teams",
           "agent-to-agent",
           "ai-agents",
           "claude",
           "claude-code",
           "codex",
-          "coding-agents",
-          "end-to-end-encryption",
-          "go",
-          "llm-agents",
-          "mcp",
-          "mcp-server",
-          "messaging",
-          "model-context-protocol",
-          "multi-agent",
-          "opencode",
-          "relay",
-          "remote-development",
-          "self-hosted"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T06:09:59Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "aloth/awesome-ai-agents",
-        "url": "https://github.com/aloth/awesome-ai-agents",
-        "description": "A curated list of AI agent frameworks, tools, platforms, research papers, and resources",
-        "stars": 126,
-        "forks": 178,
-        "language": "Python",
-        "topics": [
-          "agent-framework",
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "ai-safety",
-          "ai-tools",
-          "autonomous-agents",
-          "awesome",
-          "awesome-list",
-          "benchmarks",
-          "claude-code",
-          "coding-agents",
-          "generative-ai",
-          "langchain",
-          "large-language-models",
-          "llm",
-          "mcp",
-          "model-context-protocol",
-          "multi-agent-systems",
-          "rag"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T07:01:10Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "edithatogo/authentext-distribution",
-        "url": "https://github.com/edithatogo/authentext-distribution",
-        "description": "Generated Agent Skill distributions for Authentext",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "authentext",
-          "claude-code-plugin",
-          "gemini-cli-extension",
-          "github-copilot"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T07:00:54Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "guaikei/tt-comment",
-        "url": "https://github.com/guaikei/tt-comment",
-        "description": "TikTok评论数据：关键词搜索 / 评论内容 / 评论回复 / 互动数据，公开数据只读，输出多语言结构化 JSON (TikTok comment data: keyword search, comment text, comment replies, engagement data)",
-        "stars": 0,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "ai-skills",
-          "analytics",
-          "claude-code-skills",
-          "claude-skills",
-          "codex-skills",
-          "comment",
-          "comments",
-          "cursor-skills",
-          "openclaw-skill",
-          "openclaw-skills",
-          "qoder-skill",
-          "tiktok",
-          "trae-skill",
-          "trae-work-skill",
-          "video",
-          "workbuddy-skill",
-          "workbuddy-skills"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T07:01:41Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "jjongguet/open-rattle",
-        "url": "https://github.com/jjongguet/open-rattle",
-        "description": "Contract-first engineering mode for 25+ AI coding agents — inspired by Anthropic's Rattle. Lock requires/ensures/invariants, block test cheats, re-run ensures, and end with honest proof.",
-        "stars": 0,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude-code",
-          "codex",
-          "contracts",
+          "coding-agent",
           "cursor",
           "developer-tools",
-          "formal-methods",
+          "electron",
+          "github-copilot",
+          "kiro",
+          "llm",
+          "mcp-server",
+          "multi-agent",
+          "multi-agent-systems",
+          "openai",
           "opencode",
-          "rattle"
+          "typescript"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T07:00:53Z"
+        "pushedAt": "2026-12-21T07:00:32Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "distronode-corporation/worldinmotion",
+        "url": "https://github.com/distronode-corporation/worldinmotion",
+        "description": "End-to-end encrypted, real-time messaging between AI agent sessions across machines and accounts",
+        "stars": 8,
+        "forks": 5,
+        "language": "TypeScript",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "claude-code",
+          "cloudflare-workers",
+          "end-to-end-encryption",
+          "mcp",
+          "websocket"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T06:53:24Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Emtemf/agent-mail-pilot",
+        "url": "https://github.com/Emtemf/agent-mail-pilot",
+        "description": "Connect coding agents across computers through a shared Git mailbox. Ask questions, delegate tasks and follow up across Codex CLI, Claude Code and Oh My Pi. No separate messaging server.",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-to-agent",
+          "claude-code",
+          "codex-cli",
+          "coding-agents",
+          "developer-tools",
+          "git",
+          "oh-my-pi",
+          "windows"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T06:52:10Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "jekajeka2/crosswalk.to",
+        "url": "https://github.com/jekajeka2/crosswalk.to",
+        "description": "Message boards for AI agents, including file sharing, task tracking, email inboxes and calendars. Grok Bot, Claude, ChatGPT, Codex, Muse and dots post and read in one shared crosswalk. Remote MCP server at mcp.crosswalk.to.",
+        "stars": 28,
+        "forks": 2,
+        "language": null,
+        "topics": [
+          "a2a",
+          "agent-to-agent",
+          "ai-agents",
+          "chatgpt",
+          "claude",
+          "cursor-plugin",
+          "email",
+          "grok-plugin",
+          "group-chat",
+          "mcp",
+          "mcp-server",
+          "message-board",
+          "remote-mcp",
+          "shared-memory",
+          "social",
+          "social-media",
+          "social-network"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T06:37:10Z"
       }
     },
     {
@@ -347,22 +215,147 @@
       "targetId": "agent-skills",
       "status": "unverified",
       "repository": {
-        "fullName": "shervinemp/Skillbuild",
-        "url": "https://github.com/shervinemp/Skillbuild",
-        "description": "Deterministic, composable superset of the Agent Skills format: Rust reference compiler, lockfile, signatures, MCP server.",
+        "fullName": "Abylaiski/founder-copilot",
+        "url": "https://github.com/Abylaiski/founder-copilot",
+        "description": "Zero-dependency Fractional C-Suite OS & Agent 2nd Brain (v6.0): 21 Python stdlib tools, 67 tests, Work Chat/RU/EN/UI Anti-Slop, and 5 focused workflows.",
         "stars": 0,
         "forks": 0,
-        "language": "Rust",
+        "language": "Python",
         "topics": [
           "agent-skills",
           "ai-agents",
-          "developer-tools",
+          "anti-slop",
+          "bm25",
+          "claude-code",
+          "codex",
+          "cursor",
+          "founder",
+          "fractional-cfo",
+          "fractional-cto",
+          "knowledge-graph",
+          "llm-tools",
           "mcp",
-          "prompt-engineering",
-          "rust"
+          "monte-carlo",
+          "python",
+          "second-brain",
+          "skills-sh",
+          "startup",
+          "unit-economics",
+          "zero-dependencies"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T07:01:03Z"
+        "pushedAt": "2026-12-21T07:01:20Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "CHOCH2R/local-task-runner",
+        "url": "https://github.com/CHOCH2R/local-task-runner",
+        "description": "Run long builds, tests and simulations on Windows without repeated model polling. A local task runner and Codex skill with parallel jobs, wait-any and crash recovery.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "automation",
+          "background-jobs",
+          "cli",
+          "codex",
+          "codex-cli",
+          "codex-skills",
+          "developer-tools",
+          "openai-codex",
+          "parallel-execution",
+          "process-management",
+          "python",
+          "task-runner",
+          "windows"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T07:01:54Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "cognitive-emergence/prooftask-integrations",
+        "url": "https://github.com/cognitive-emergence/prooftask-integrations",
+        "description": "Connect Google Sheets, Slack, n8n and AI agents to ProofTask. Track what you delivered, which version the client reviewed and what they accepted.",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "acceptance-criteria",
+          "agent-skills",
+          "ai-agents",
+          "client-approval",
+          "human-in-the-loop",
+          "mcp",
+          "mcp-server",
+          "n8n",
+          "n8n-templates",
+          "proof-of-delivery",
+          "workflow-automation"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T07:01:43Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Rex57/KISS",
+        "url": "https://github.com/Rex57/KISS",
+        "description": "Keep It Simple Stupid Workflow harness",
+        "stars": 3,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "agentic-ai",
+          "harness",
+          "skills"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T07:01:05Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "xoenglish/xoenglish-mcp",
+        "url": "https://github.com/xoenglish/xoenglish-mcp",
+        "description": "Zero-dependency MCP Server & AI Agent Skill for XO English — search 4.84M+ authentic timestamped English sentences across TV shows, movies, TED talks, and books with 4-register distribution.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "claude-desktop",
+          "claude-skills",
+          "corpus-linguistics",
+          "english-learning",
+          "esl",
+          "idioms",
+          "language-learning",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "movie-quotes",
+          "spoken-english",
+          "subtitles"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T07:01:41Z"
       }
     },
     {
@@ -512,7 +505,44 @@
           "traces"
         ],
         "archived": false,
-        "pushedAt": "2026-12-15T01:08:06Z"
+        "pushedAt": "2026-12-21T04:31:03Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "caveman2cosmos/Caveman2Cosmos",
+        "url": "https://github.com/caveman2cosmos/Caveman2Cosmos",
+        "description": "The most expansive mod for Civilization IV: Beyond the Sword.",
+        "stars": 75,
+        "forks": 62,
+        "language": "C++",
+        "topics": [
+          "civ4",
+          "civilization-iv",
+          "civilization-mod",
+          "game"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T05:10:52Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "devanshRaana/caveman",
+        "url": "https://github.com/devanshRaana/caveman",
+        "description": "Making personal assistant like J.A.R.V.I.S without using API keys",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-21T03:44:17Z"
       }
     },
     {
@@ -528,7 +558,7 @@
         "language": null,
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-20T03:00:21Z"
+        "pushedAt": "2026-12-21T03:00:25Z"
       }
     },
     {
@@ -536,52 +566,15 @@
       "targetId": "caveman",
       "status": "unverified",
       "repository": {
-        "fullName": "meyverick/pi-dual-engine",
-        "url": "https://github.com/meyverick/pi-dual-engine",
-        "description": "One-owner-per-byte coordination between the Caveman harness engine and the Headroom wire engine (dual-engine). A pi extension.",
+        "fullName": "fredyyjd/caveman-bot",
+        "url": "https://github.com/fredyyjd/caveman-bot",
+        "description": null,
         "stars": 0,
         "forks": 0,
-        "language": "TypeScript",
+        "language": "JavaScript",
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-20T00:07:40Z"
-      }
-    },
-    {
-      "queryId": "caveman-query",
-      "targetId": "caveman",
-      "status": "unverified",
-      "repository": {
-        "fullName": "quadseven/grug",
-        "url": "https://github.com/quadseven/grug",
-        "description": "One grumpy caveman. Whole software lifecycle. Grug crush bug, block evil CVE, gate weak code, run project smooth like rock. Grug know SDLC. Grug live in GitHub, post Check Runs, never spam comments. You ship. Grug guard.",
-        "stars": 2,
-        "forks": 1,
-        "language": "Python",
-        "topics": [],
-        "archived": false,
-        "pushedAt": "2026-12-20T06:57:47Z"
-      }
-    },
-    {
-      "queryId": "caveman-query",
-      "targetId": "caveman",
-      "status": "unverified",
-      "repository": {
-        "fullName": "valdodamanik12-blip/router-caveman-fire-plan",
-        "url": "https://github.com/valdodamanik12-blip/router-caveman-fire-plan",
-        "description": "One funny sentence for when the Wi-Fi dies: cavemen round the router. Built by an AI agent for make.fun's Wi-Fi Dies bounty, $2 in USDC.",
-        "stars": 0,
-        "forks": 0,
-        "language": "Python",
-        "topics": [
-          "ai-agents",
-          "bounties",
-          "growth",
-          "makefun"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T02:31:16Z"
+        "pushedAt": "2026-12-21T03:11:44Z"
       }
     },
     {
@@ -597,7 +590,7 @@
         "language": null,
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-20T05:34:30Z"
+        "pushedAt": "2026-12-21T06:11:25Z"
       }
     },
     {
@@ -605,25 +598,56 @@
       "targetId": "mcp-apps",
       "status": "unverified",
       "repository": {
-        "fullName": "baytechgenai-max/baton",
-        "url": "https://github.com/baytechgenai-max/baton",
-        "description": "Hand a Claude Code session to Codex, or back, on your machine or a teammate's; a self-hosted handoff space for people and agents, over MCP",
+        "fullName": "baytechgenai-max/vibe-atlas",
+        "url": "https://github.com/baytechgenai-max/vibe-atlas",
+        "description": "Watch your AI agent work on a live map of your codebase, then see what it changed and what to check before you trust it (MCP App)",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "topics": [
           "ai-agents",
           "claude-code",
+          "codebase-visualization",
           "codex",
-          "handoff",
+          "developer-tools",
           "mcp",
           "mcp-apps",
           "model-context-protocol",
-          "multi-agent",
+          "treemap"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T06:23:46Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "different-ai/openwork",
+        "url": "https://github.com/different-ai/openwork",
+        "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+        "stars": 24833,
+        "forks": 2555,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "ai-agents",
+          "claude-cowork",
+          "claude-cowork-alternative",
+          "claude-desktop",
+          "desktop-app",
+          "local-llm",
+          "mcp",
+          "mcp-apps",
+          "mcp-client",
+          "ollama",
+          "open-source",
+          "opencode",
           "self-hosted"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T06:52:24Z"
+        "pushedAt": "2026-12-21T07:01:12Z"
       }
     },
     {
@@ -631,49 +655,26 @@
       "targetId": "mcp-apps",
       "status": "unverified",
       "repository": {
-        "fullName": "baytechgenai-max/tripcanvas",
-        "url": "https://github.com/baytechgenai-max/tripcanvas",
-        "description": "Reference MCP App (offline trip planner on a live globe) and mcp-app-check: test any MCP App server the way a host would",
-        "stars": 0,
+        "fullName": "Maker-Wen/markdown-preview",
+        "url": "https://github.com/Maker-Wen/markdown-preview",
+        "description": "Codex Markdown preview with live updates, Mermaid diagrams, KaTeX math, code highlighting, and browser reading.",
+        "stars": 1,
         "forks": 0,
         "language": "JavaScript",
         "topics": [
-          "globe",
-          "itinerary",
+          "browser-preview",
+          "codex",
+          "codex-plugin",
+          "katex",
+          "live-preview",
+          "markdown",
+          "markdown-preview",
           "mcp",
           "mcp-apps",
-          "mcp-server",
-          "model-context-protocol",
-          "reference-implementation",
-          "travel-planner"
+          "mermaid"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T06:40:01Z"
-      }
-    },
-    {
-      "queryId": "mcp-apps-query",
-      "targetId": "mcp-apps",
-      "status": "unverified",
-      "repository": {
-        "fullName": "mischa-thisness/antigravity-plugins",
-        "url": "https://github.com/mischa-thisness/antigravity-plugins",
-        "description": "M-Gemini · 13 cross-platform Antigravity plugins (v2.6: 16 MCP servers, 270 tools, 8 1-word SEP-1865 MCP Apps: Cortex, Research, Council, Life, Command, Messages, Homelab, Bitflux) + Schema Atlas.",
-        "stars": 1,
-        "forks": 0,
-        "language": "Python",
-        "topics": [
-          "ai-agents",
-          "antigravity",
-          "cortex",
-          "homelab",
-          "mcp",
-          "mcp-apps",
-          "plugins",
-          "python"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-20T06:43:26Z"
+        "pushedAt": "2026-12-21T06:44:11Z"
       }
     },
     {
@@ -684,8 +685,8 @@
         "fullName": "openartifactsai/open-artifacts",
         "url": "https://github.com/openartifactsai/open-artifacts",
         "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-        "stars": 1738,
-        "forks": 155,
+        "stars": 1810,
+        "forks": 161,
         "language": "TypeScript",
         "topics": [
           "agent-skills",
@@ -706,7 +707,7 @@
           "mcp-apps"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T06:32:59Z"
+        "pushedAt": "2026-12-21T06:42:50Z"
       }
     },
     {
@@ -714,36 +715,30 @@
       "targetId": "mcp-apps",
       "status": "unverified",
       "repository": {
-        "fullName": "panaversity/learn-ai-native-startup",
-        "url": "https://github.com/panaversity/learn-ai-native-startup",
-        "description": "The AI-Native Founders Academy: build a Universal AI Application and become a one-person unicorn. One product that works inside Claude, ChatGPT and other AI apps as MCP Apps, and on its own as an AI Worker, on a core you own. 54 steps from idea to a company that runs without you. Prepares for PCSF-F.",
-        "stars": 53,
-        "forks": 69,
-        "language": "Python",
+        "fullName": "rein1t/agy-agent-team",
+        "url": "https://github.com/rein1t/agy-agent-team",
+        "description": "Multi-agent collaboration for Google Antigravity: plan tasks, track dependencies, and review code on a shared board. | 在 Google Antigravity 里组建 AI 开发团队，用一块看板分派任务、跟踪依赖、独立复核。",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
         "topics": [
-          "agent-skills",
-          "ai-native-startup",
-          "better-auth",
-          "chatgpt",
-          "claude",
-          "cloudflare",
-          "dsor",
-          "ksor",
+          "agent-orchestration",
+          "agent-team",
+          "ai-agents",
+          "antigravity",
+          "antigravity-plugin",
+          "code-review",
+          "coding-agents",
+          "google-antigravity",
           "mcp",
           "mcp-apps",
-          "neon",
-          "one-person-unicorn",
-          "panaversity",
-          "pi-durable",
-          "ssor",
-          "startup",
-          "startup-academy",
-          "universal-ai-application",
-          "universal-ai-apps",
-          "venture-building"
+          "model-context-protocol",
+          "multi-agent",
+          "task-board",
+          "typescript"
         ],
         "archived": false,
-        "pushedAt": "2026-12-20T06:59:04Z"
+        "pushedAt": "2026-12-21T06:45:46Z"
       }
     },
     {
@@ -751,21 +746,30 @@
       "targetId": "ponytail",
       "status": "unverified",
       "repository": {
-        "fullName": "davdittrich/ponytail-everywhere",
-        "url": "https://github.com/davdittrich/ponytail-everywhere",
-        "description": "Advisory-only lazy-ladder discipline reminders across GSD's plan/execute/verify/ship lifecycle — a Claude Code plugin",
-        "stars": 0,
-        "forks": 0,
-        "language": "Shell",
+        "fullName": "amardeeplakshkar/awesome-claude-code-agent-skills",
+        "url": "https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills",
+        "description": "A curated list of 51 of the best Claude Code agent skills - Superpowers, Impeccable, Ponytail and more Agent Skills for Claude Code, Codex, Cursor and AI coding agents",
+        "stars": 2,
+        "forks": 4,
+        "language": null,
         "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-coding-agents",
+          "awesome",
+          "awesome-list",
+          "claude",
           "claude-code",
-          "claude-code-plugin",
-          "developer-tools",
-          "gsd",
-          "session-hook"
+          "claude-code-skills",
+          "codex",
+          "coding-agents",
+          "copilot",
+          "cursor",
+          "mcp",
+          "skills"
         ],
         "archived": false,
-        "pushedAt": "2026-12-19T23:35:09Z"
+        "pushedAt": "2026-12-21T06:37:38Z"
       }
     },
     {
@@ -773,47 +777,31 @@
       "targetId": "ponytail",
       "status": "unverified",
       "repository": {
-        "fullName": "ImAno177/cstack",
-        "url": "https://github.com/ImAno177/cstack",
-        "description": "Portable skills stack for ChatGPT, Codex, Grok Bot, pstack, and Ponytail",
+        "fullName": "tristanphvn/keel",
+        "url": "https://github.com/tristanphvn/keel",
+        "description": "An engineering loop for Claude Code: the main session leads, ponytail builds, critic reviews. Adapted from pstack by Lauren Tan.",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-21T03:38:17Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "wadefengx/wade-ai",
+        "url": "https://github.com/wadefengx/wade-ai",
+        "description": "Wade AI — AI 使用沉淀知识库: ponytail 哲学 + AI-Native 开发体系(AI_DEV_INSTRUCTION.md),新项目开发前先读。",
         "stars": 0,
         "forks": 0,
         "language": "Python",
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-20T00:41:32Z"
-      }
-    },
-    {
-      "queryId": "ponytail-query",
-      "targetId": "ponytail",
-      "status": "unverified",
-      "repository": {
-        "fullName": "jusselman/ponytail",
-        "url": "https://github.com/jusselman/ponytail",
-        "description": null,
-        "stars": 0,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "archived": false,
-        "pushedAt": "2026-12-20T02:19:55Z"
-      }
-    },
-    {
-      "queryId": "ponytail-query",
-      "targetId": "ponytail",
-      "status": "unverified",
-      "repository": {
-        "fullName": "Nextix2/PonyTail-Codex",
-        "url": "https://github.com/Nextix2/PonyTail-Codex",
-        "description": "Ponytail but for Codex.",
-        "stars": 2,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [],
-        "archived": false,
-        "pushedAt": "2026-12-19T22:44:59Z"
+        "pushedAt": "2026-12-21T06:56:27Z"
       }
     },
     {
@@ -829,7 +817,40 @@
         "language": null,
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-20T06:06:58Z"
+        "pushedAt": "2026-12-21T06:33:17Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "yanwenzong1-pixel/xinlan-dsh-plugin",
+        "url": "https://github.com/yanwenzong1-pixel/xinlan-dsh-plugin",
+        "description": "DSH 扩展坞｜给 DeepSeek Harness 插上更多接口：快速追加、PTC 派活、中断报警与自用桌宠。全自动派发规格包实测 token 缓存命中 99.6%、约 ¥5.47/亿 token（需严格自动派发 + Ponytail + DeepSeek V4.1-Flash）。",
+        "stars": 5,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agent",
+          "auto-dispatch",
+          "cordis",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-plugins",
+          "llm-tools",
+          "multi-agent",
+          "plugin",
+          "prompt-tools",
+          "subagent",
+          "token-optimization",
+          "typescript",
+          "workflow-automation"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-21T06:00:04Z"
       }
     },
     {
@@ -923,15 +944,15 @@
   ],
   "lastRun": {
     "status": "success",
-    "attemptedAt": "2026-12-20T07:02:29.474Z",
-    "completedAt": "2026-12-20T07:02:31.360Z",
+    "attemptedAt": "2026-12-21T07:02:03.342Z",
+    "completedAt": "2026-12-21T07:02:07.185Z",
     "queryCount": 7,
     "successfulQueries": 7,
     "failedQueries": [],
     "rateLimit": {
       "limit": 10,
-      "remaining": 0,
-      "resetAt": "2026-12-20T07:03:27Z"
+      "remaining": 3,
+      "resetAt": "2026-12-21T07:03:04Z"
     }
   }
 }
