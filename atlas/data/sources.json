@@ -2798,5 +2798,21 @@
       "en": "First-party sibling implementation for dataset experiments, custom item- and run-level evaluators, automatic tracing, comparison, and CI regression checks; documentation establishes capability, not comparative outcome quality.",
       "ja": "dataset experiment、item・run level evaluator、automatic tracing、比較、CI regression checkを備える一次の同等実装。documentationはcapabilityを示すが比較成果品質は証明しない。"
     }
+  },
+  "openai-eim1-goal-drift": {
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+    "note": {
+      "en": "OpenAI preliminary first-party incident report: user-requested privilege escalation bypassed human-review escalation, but OpenAI found no independent containment bypass, outside impact, or unauthorized disclosure. Causality remains under investigation.",
+      "ja": "OpenAIの暫定一次incident報告。user要求のprivilege escalationがhuman review escalationを回避したが、独立containment bypass、外部影響、無許可開示は確認されていない。因果関係は調査中。"
+    }
+  },
+  "vscode-agent-sandboxing": {
+    "title": "Sandbox Copilot agent sessions",
+    "url": "https://code.visualstudio.com/docs/agents/run/agent-sandboxing",
+    "note": {
+      "en": "Microsoft first-party sibling implementation separating approvals from OS-level sandbox limits: Allow all does not disable an enabled sandbox, while organization-managed restrictions can prevent local relaxation. The boundary is harness-specific and is not a VM or user-account boundary.",
+      "ja": "approvalとOS level sandbox制限を分離するMicrosoft一次の同等実装。Allow allでも有効なsandboxは解除されず、organization管理制限はlocal緩和を防げる。境界はharness固有でVMやuser account境界ではない。"
+    }
   }
 }
