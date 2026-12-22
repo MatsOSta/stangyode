@@ -9,32 +9,32 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-21",
+    "snapshot": "2026-12-22",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-21T07:06:10Z",
+    "asOf": "2026-12-22T07:04:08Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "success",
-        "lastAttemptAt": "2026-12-21T07:01:46.002Z",
-        "lastSuccessfulRunAt": "2026-12-21T07:01:46.002Z",
+        "lastAttemptAt": "2026-12-22T07:01:41.986Z",
+        "lastSuccessfulRunAt": "2026-12-22T07:01:41.986Z",
         "failureStreak": 0,
         "lastFailure": null
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-21T07:06:10Z",
+        "lastAttemptAt": "2026-12-22T07:04:08Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 33,
+        "failureStreak": 34,
         "lastFailure": {
-          "at": "2026-12-21T07:06:10Z",
+          "at": "2026-12-22T07:04:08Z",
           "class": "validation",
           "resolved": false
         }
@@ -964,6 +964,16 @@
       {
         "sourceId": "vscode-agent-sandboxing",
         "checkedAt": "2026-12-21",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "anthropic-claude-5-6-system-card",
+        "checkedAt": "2026-12-22",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "openai-gpt-ada-system-card",
+        "checkedAt": "2026-12-22",
         "outcome": "relevant"
       }
     ],
@@ -2049,6 +2059,30 @@
           "official agent sandbox organization policy approvals cannot override sibling implementation",
           "VS Code Copilot sandbox organization managed restrictions allow all boundary limitations"
         ]
+      },
+      {
+        "id": "frontier-health-2026-12-22",
+        "label": {
+          "en": "Claude 5.6 safeguard and sibling-deployment challenge",
+          "ja": "Claude 5.6 safeguardと同等deploymentの反証確認"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "gpt-6-3-astra"
+        ],
+        "sourceIds": [
+          "anthropic-claude-5-6-system-card",
+          "openai-gpt-ada-system-card"
+        ],
+        "resultSummary": {
+          "en": "Anthropic's system card supports stronger capability and conservative high-risk safeguards, while also documenting benign-work obstruction, fallback-specific benchmark effects, jailbreak gaps, and regressions. OpenAI's GPT-Ada deployment is a sibling implementation of capability-triggered restrictions, but it uses invitation-only enterprise access rather than Claude's broadly available classifier-and-fallback design. This supports a bounded workload pilot for Sonnet 5.6, not universal superiority or interchangeable safeguards. No substantive Radar finding is published because the canonical and injected attention ledgers diverge by 36 added and 33 absent mention IDs, preventing clean mention-level Stage 2 continuity. No model, software, or benchmark was run.",
+          "ja": "Anthropicのsystem cardは能力向上と保守的な高リスクsafeguardを支持する一方、正当作業の阻害、fallback固有のbenchmark影響、jailbreakの抜け、regressionも記録する。OpenAIのGPT-Ada deploymentは能力trigger型制限の同等実装だが、Claudeの広範提供classifier・fallback設計ではなく招待制enterprise accessを使う。これはSonnet 5.6の限定workload pilotを支持するが、普遍的優位性やsafeguardの互換性は示さない。canonicalと注入済みattention ledgerはmention IDが36件追加・33件欠落して分岐し、mention levelのStage 2 continuityをcleanに確立できないため、実質的Radar findingは公開しない。model・software・benchmarkは実行していない。"
+        },
+        "queries": [
+          "Claude Opus Sonnet 5.6 official system card safeguards false positives limitations",
+          "frontier model capability-triggered restricted deployment official sibling implementation",
+          "OpenAI GPT-Ada system card invitation-only enterprise safeguards"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -2197,7 +2231,8 @@
       "radar-daily-2026-12-18",
       "radar-daily-2026-12-19",
       "radar-daily-2026-12-20",
-      "radar-daily-2026-12-21"
+      "radar-daily-2026-12-21",
+      "radar-daily-2026-12-22"
     ],
     "sensors": [
       {
@@ -3055,10 +3090,10 @@
         "broadGithubQueriesSucceeded": 3,
         "broadGithubQueriesExpected": 3,
         "freshMentions": 70,
-        "retainedMentions": 1539,
-        "rolling72Mentions": 72,
+        "retainedMentions": 1565,
+        "rolling72Mentions": 68,
         "repositories": 241,
-        "activeRepositories": 18,
+        "activeRepositories": 17,
         "failures": []
       },
       "fixedGithub": {
@@ -3070,24 +3105,24 @@
         "currentResultsCleared": false
       },
       "coverageNote": {
-        "en": "The canonical publication scrape succeeded across all three feeds and broad GitHub queries, and fixed-query GitHub completed all seven bounded queries with 35 explicitly unverified signals. Stage 2 exactly dispositioned the material injected Stage 1 inbox, but the canonical and injected attention ledgers diverge by 32 added and 29 absent mention IDs. Mention-level continuity is therefore not clean, so substantive findings are withheld and pipeline health remains partial.",
-        "ja": "canonical公開scrapeは3 feed・3 broad GitHub queryをすべて成功し、固定GitHubも範囲限定query 7件を完了して明示的に未検証のsignal 35件を保持。Stage 2は注入済みStage 1の重要inboxをexact dispositionしたが、canonicalと注入済みattention ledgerはmention IDが32件追加・29件欠落して分岐した。mention levelのcontinuityはcleanでないため、実質的findingを保留しpipeline healthはpartialを維持する。"
+        "en": "The canonical publication scrape succeeded across all three feeds and broad GitHub queries, and fixed-query GitHub completed all seven bounded queries with 35 explicitly unverified signals. Stage 2 exactly dispositioned the material injected Stage 1 inbox, but the canonical and injected attention ledgers diverge by 36 added and 33 absent mention IDs. Mention-level continuity is therefore not clean, so substantive findings are withheld and pipeline health remains partial.",
+        "ja": "canonical公開scrapeは3 feed・3 broad GitHub queryをすべて成功し、固定GitHubも範囲限定query 7件を完了して明示的に未検証のsignal 35件を保持。Stage 2は注入済みStage 1の重要inboxをexact dispositionしたが、canonicalと注入済みattention ledgerはmention IDが36件追加・33件欠落して分岐した。mention levelのcontinuityはcleanでないため、実質的findingを保留しpipeline healthはpartialを維持する。"
       }
     },
     "stage2Accounting": {
       "status": "valid",
-      "total": 29,
-      "investigate": 11,
-      "monitor": 10,
-      "outside": 5,
-      "inaccessible": 1,
-      "duplicates": 2,
+      "total": 35,
+      "investigate": 12,
+      "monitor": 12,
+      "outside": 8,
+      "inaccessible": 0,
+      "duplicates": 3,
       "exactOnceValidated": true,
       "omittedStage1NamedObjects": [],
       "unsupportedClaims": [],
       "groupingNote": {
-        "en": "The counts describe 29 semicolon-separated grouped disposition phrases in Stage 2: 11 investigate-now, 10 continue-monitoring, five outside-practical-AI, two duplicate, and one inaccessible. Several phrases contain multiple objects, so these are not entity-level totals.",
-        "ja": "countはStage 2のsemicolon区切りgrouped disposition phrase 29件（investigate-now 11、continue-monitoring 10、outside-practical-AI 5、duplicate 2、inaccessible 1）を表す。複数objectを含むphraseがあるためentity単位のtotalではない。"
+        "en": "The counts describe 35 semicolon-separated grouped disposition phrases in Stage 2: 12 investigate-now, 12 continue-monitoring, eight outside-practical-AI, three duplicate, and no inaccessible phrase. Several phrases contain multiple objects, so these are not entity-level totals.",
+        "ja": "countはStage 2のsemicolon区切りgrouped disposition phrase 35件（investigate-now 12、continue-monitoring 12、outside-practical-AI 8、duplicate 3、inaccessible 0）を表す。複数objectを含むphraseがあるためentity単位のtotalではない。"
       }
     }
   },
