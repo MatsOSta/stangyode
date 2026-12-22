@@ -2814,5 +2814,21 @@
       "en": "Microsoft first-party sibling implementation separating approvals from OS-level sandbox limits: Allow all does not disable an enabled sandbox, while organization-managed restrictions can prevent local relaxation. The boundary is harness-specific and is not a VM or user-account boundary.",
       "ja": "approvalとOS level sandbox制限を分離するMicrosoft一次の同等実装。Allow allでも有効なsandboxは解除されず、organization管理制限はlocal緩和を防げる。境界はharness固有でVMやuser account境界ではない。"
     }
+  },
+  "anthropic-claude-5-6-system-card": {
+    "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "note": {
+      "en": "Anthropic first-party model and safeguard evaluation. It reports capability gains alongside conservative classifiers, acknowledged benign-work obstruction, fallback-dependent benchmark effects, jailbreak gaps, overcaution, and task regressions; it does not establish universal superiority.",
+      "ja": "Anthropicの一次model・safeguard評価。能力向上と併せ、保守的classifier、正当作業の阻害、fallback依存のbenchmark影響、jailbreakの抜け、過度な慎重さ、task regressionを記録し、普遍的優位性は立証しない。"
+    }
+  },
+  "openai-gpt-ada-system-card": {
+    "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+    "url": "https://deploymentsafety.openai.com/gpt-ada",
+    "note": {
+      "en": "OpenAI first-party sibling deployment for a higher-risk frontier model. It combines capability-triggered safeguards with invitation-only vetted-enterprise access, so it supports convergence on restricted deployment but is not equivalent to Claude's broadly available classifier-and-fallback mechanism.",
+      "ja": "高リスクfrontier modelに対するOpenAI一次の同等deployment。能力trigger型safeguardと招待制の審査済みenterprise accessを組み合わせるため、制限付きdeploymentへの収束は支持するが、Claudeの広範提供classifier・fallback機構とは同一でない。"
+    }
   }
 }

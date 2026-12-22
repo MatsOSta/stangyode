@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-21
+Snapshot / スナップショット: 2026-12-22
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,11 +8,11 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-21T07:06:10Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-22T07:04:08Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-21T07:01:46.002Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 33; last failure validation at 2026-12-21T07:06:10Z (unresolved)
+- scout: SUCCESS; last success 2026-12-22T07:01:41.986Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 34; last failure validation at 2026-12-22T07:04:08Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
@@ -206,6 +206,8 @@ As of / 基準時刻: 2026-12-21T07:06:10Z; cadence / 頻度: daily; data / デ�
 - [Langfuse experiments via SDK](https://langfuse.com/docs/evaluation/experiments/experiments-via-sdk): relevant; checked 2026-12-20; source langfuse-evaluation-experiments
 - [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case): relevant; checked 2026-12-21; source openai-eim1-goal-drift
 - [Sandbox Copilot agent sessions](https://code.visualstudio.com/docs/agents/run/agent-sandboxing): relevant; checked 2026-12-21; source vscode-agent-sandboxing
+- [Claude Opus 5.6 and Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card): relevant; checked 2026-12-22; source anthropic-claude-5-6-system-card
+- [Addendum to GPT-6.3 Astra System Card: GPT-Ada](https://deploymentsafety.openai.com/gpt-ada): relevant; checked 2026-12-22; source openai-gpt-ada-system-card
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -632,11 +634,22 @@ Evidence: openai-eim1-goal-drift, vscode-agent-sandboxing
 - `official agent sandbox organization policy approvals cannot override sibling implementation`
 - `VS Code Copilot sandbox organization managed restrictions allow all boundary limitations`
 
+### Claude 5.6 safeguard and sibling-deployment challenge / Claude 5.6 safeguardと同等deploymentの反証確認
+Anthropic's system card supports stronger capability and conservative high-risk safeguards, while also documenting benign-work obstruction, fallback-specific benchmark effects, jailbreak gaps, and regressions. OpenAI's GPT-Ada deployment is a sibling implementation of capability-triggered restrictions, but it uses invitation-only enterprise access rather than Claude's broadly available classifier-and-fallback design. This supports a bounded workload pilot for Sonnet 5.6, not universal superiority or interchangeable safeguards. No substantive Radar finding is published because the canonical and injected attention ledgers diverge by 36 added and 33 absent mention IDs, preventing clean mention-level Stage 2 continuity. No model, software, or benchmark was run. / Anthropicのsystem cardは能力向上と保守的な高リスクsafeguardを支持する一方、正当作業の阻害、fallback固有のbenchmark影響、jailbreakの抜け、regressionも記録する。OpenAIのGPT-Ada deploymentは能力trigger型制限の同等実装だが、Claudeの広範提供classifier・fallback設計ではなく招待制enterprise accessを使う。これはSonnet 5.6の限定workload pilotを支持するが、普遍的優位性やsafeguardの互換性は示さない。canonicalと注入済みattention ledgerはmention IDが36件追加・33件欠落して分岐し、mention levelのStage 2 continuityをcleanに確立できないため、実質的Radar findingは公開しない。model・software・benchmarkは実行していない。
+
+Targets: gpt-6-3-astra
+
+Evidence: anthropic-claude-5-6-system-card, openai-gpt-ada-system-card
+
+- `Claude Opus Sonnet 5.6 official system card safeguards false positives limitations`
+- `frontier model capability-triggered restricted deployment official sibling implementation`
+- `OpenAI GPT-Ada system card invitation-only enterprise safeguards`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21, radar-daily-2026-12-22
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
