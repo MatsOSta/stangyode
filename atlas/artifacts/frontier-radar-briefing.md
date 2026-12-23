@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-22
+Snapshot / スナップショット: 2026-12-23
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,11 +8,11 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-22T07:04:08Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-23T07:01:47.982Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-22T07:01:41.986Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 34; last failure validation at 2026-12-22T07:04:08Z (unresolved)
+- scout: SUCCESS; last success 2026-12-23T07:01:32.709Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 35; last failure validation at 2026-12-23T07:01:47.982Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
@@ -208,6 +208,8 @@ As of / 基準時刻: 2026-12-22T07:04:08Z; cadence / 頻度: daily; data / デ�
 - [Sandbox Copilot agent sessions](https://code.visualstudio.com/docs/agents/run/agent-sandboxing): relevant; checked 2026-12-21; source vscode-agent-sandboxing
 - [Claude Opus 5.6 and Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card): relevant; checked 2026-12-22; source anthropic-claude-5-6-system-card
 - [Addendum to GPT-6.3 Astra System Card: GPT-Ada](https://deploymentsafety.openai.com/gpt-ada): relevant; checked 2026-12-22; source openai-gpt-ada-system-card
+- [CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](https://cveawg.mitre.org/api/cve/CVE-2026-138442): relevant; checked 2026-12-23; source servicenow-cve-2026-138442-cve-record
+- [OpenAI Sandbox Agents](https://developers.openai.com/api/docs/guides/agents/sandboxes): relevant; checked 2026-12-23; source openai-sandbox-agents
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -645,11 +647,22 @@ Evidence: anthropic-claude-5-6-system-card, openai-gpt-ada-system-card
 - `frontier model capability-triggered restricted deployment official sibling implementation`
 - `OpenAI GPT-Ada system card invitation-only enterprise safeguards`
 
+### ServiceNow sandbox-escape boundary challenge and pipeline validation / ServiceNow sandbox escape境界の反証確認とpipeline validation
+The ServiceNow-assigned CVE record confirms an unauthenticated unsafe-reflection path that bypassed script-sandbox restrictions, arbitrary code execution, limited exploitation before remediation, and the need to verify patched releases; it does not disclose the exploit chain. OpenAI Sandbox Agents is a sibling implementation that separates harness control from sandbox execution and keeps credential injection in the runtime, but that different architecture does not prove ServiceNow remediation efficacy. This supports a bounded inventory-and-patch verification exercise, not a product-wide safety claim. No substantive Radar finding is published because the canonical and injected attention ledgers diverge by 37 added and 34 absent mention IDs, preventing clean mention-level Stage 2 continuity. No platform, model, gateway, exploit, or benchmark was run. / ServiceNow割当CVE記録は、未認証のunsafe reflection経路がscript sandbox制限を回避したこと、任意code実行、修正前の限定的悪用、patched release確認の必要性を裏付けるが、exploit chainは公開していない。OpenAI Sandbox Agentsはharness制御とsandbox実行を分離しcredential注入をruntime側へ置く同等実装だが、異なるarchitectureはServiceNow修正の有効性を証明しない。従って製品全体の安全性主張ではなく、限定的なinventory・patch verificationを支持する。canonicalと注入済みattention ledgerはmention IDが37件追加・34件欠落して分岐し、mention levelのStage 2 continuityをcleanに確立できないため、実質的Radar findingは公開しない。platform、model、gateway、exploit、benchmarkは実行していない。
+
+Targets: policy-enforced-agent-execution, effective-agency-controls
+
+Evidence: servicenow-cve-2026-138442-cve-record, openai-sandbox-agents
+
+- `ServiceNow CVE-2026-138442 official advisory unsafe reflection sandbox escape patched releases limitations`
+- `agent sandbox independent execution boundary official sibling implementation`
+- `OpenAI Sandbox Agents harness control plane execution plane credential injection limitations`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21, radar-daily-2026-12-22
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21, radar-daily-2026-12-22, radar-daily-2026-12-23
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
