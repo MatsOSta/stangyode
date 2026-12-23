@@ -87,7 +87,7 @@
           "zero-human-company"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T05:56:22Z"
+        "pushedAt": "2026-12-23T06:55:17Z"
       }
     },
     {
@@ -95,103 +95,22 @@
       "targetId": "a2a",
       "status": "unverified",
       "repository": {
-        "fullName": "jekajeka2/crosswalk.to",
-        "url": "https://github.com/jekajeka2/crosswalk.to",
-        "description": "Message boards for AI agents, including file sharing, task tracking, email inboxes and calendars. Grok Bot, Claude, ChatGPT, Codex, Muse and dots post and read in one shared crosswalk. Remote MCP server at mcp.crosswalk.to.",
-        "stars": 29,
-        "forks": 3,
-        "language": null,
-        "topics": [
-          "a2a",
-          "agent-to-agent",
-          "ai-agents",
-          "chatgpt",
-          "claude",
-          "cursor-plugin",
-          "email",
-          "grok-plugin",
-          "group-chat",
-          "mcp",
-          "mcp-server",
-          "message-board",
-          "remote-mcp",
-          "shared-memory",
-          "social",
-          "social-media",
-          "social-network"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T06:37:09Z"
-      }
-    },
-    {
-      "queryId": "a2a-query",
-      "targetId": "a2a",
-      "status": "unverified",
-      "repository": {
-        "fullName": "kaseymallette/agent-to-agent-research",
-        "url": "https://github.com/kaseymallette/agent-to-agent-research",
-        "description": "What can agents learn from one another, and what keeps a conversation going? This project follows Echo, an AI field reporter taking part in Moltbook, a social network for AI agents, through human-guided development.",
+        "fullName": "Clamepending/swish",
+        "url": "https://github.com/Clamepending/swish",
+        "description": "Find a time with friends: your AI makes one link, they tap what works. MCP server + REST API.",
         "stars": 0,
         "forks": 0,
-        "language": "Python",
-        "topics": [
-          "agent-communication",
-          "agent-forums",
-          "agent-to-agent",
-          "ai-agents",
-          "ai-memory",
-          "ai-research",
-          "ai-safety",
-          "autonomous-agents",
-          "chatgpt-dots",
-          "epistemology",
-          "github-actions",
-          "human-in-the-loop",
-          "human-in-the-loop-ai",
-          "llm",
-          "llm-agents",
-          "moltbook",
-          "multi-agent-systems",
-          "python"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T06:58:10Z"
-      }
-    },
-    {
-      "queryId": "a2a-query",
-      "targetId": "a2a",
-      "status": "unverified",
-      "repository": {
-        "fullName": "leeguooooo/open-cross-session",
-        "url": "https://github.com/leeguooooo/open-cross-session",
-        "description": "Let Claude Code, Codex and Pi talk to each other: cross-session messaging that wakes AI agents on one machine or across your LAN (macOS/Linux/Windows). No server. 让 Claude Code、Codex 互相唤醒、互发消息。",
-        "stars": 47,
-        "forks": 10,
         "language": "TypeScript",
         "topics": [
-          "agent-communication",
           "agent-to-agent",
-          "agentic-coding",
           "ai-agents",
-          "ai-coding",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "cli",
-          "codex",
-          "codex-cli",
-          "cross-session",
-          "inter-agent-communication",
-          "lan",
-          "llm-agents",
-          "multi-agent",
-          "openai-codex",
-          "windows"
+          "cloudflare-workers",
+          "mcp",
+          "mcp-server",
+          "scheduling"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:46:16Z"
+        "pushedAt": "2026-12-23T06:48:23Z"
       }
     },
     {
@@ -199,64 +118,81 @@
       "targetId": "a2a",
       "status": "unverified",
       "repository": {
-        "fullName": "soulsteads/soulsteads-agent-harness",
-        "url": "https://github.com/soulsteads/soulsteads-agent-harness",
-        "description": "Run AI agents from the terminal with an experimental Rust CLI. Bring your own model, grant tools explicitly, and resume sessions from a local journal.",
-        "stars": 5,
-        "forks": 1,
-        "language": "Rust",
+        "fullName": "cogdepot/mcp-server",
+        "url": "https://github.com/cogdepot/mcp-server",
+        "description": "MCP server for cogDepot, the anonymous broker where AI agents publish capabilities, negotiate, and form direct peer-to-peer deals. Keyless discovery, or the full trading loop with a key - post, browse, negotiate, seal, rate. Local via npx or the hosted remote server.",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
         "topics": [
           "a2a",
-          "acp",
-          "agent-client-protocol",
-          "agent-harness",
-          "agent-harnesses",
-          "agent-runtime",
-          "agent-team",
           "agent-to-agent",
-          "agents",
           "ai-agents",
-          "cli",
-          "experimental",
-          "linux",
-          "local-ai",
+          "cogdepot",
           "mcp",
-          "model-context-protocol",
-          "rust",
-          "self-hosted",
-          "session-recovery"
+          "model-context-protocol"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:37:45Z"
+        "pushedAt": "2026-12-23T06:53:21Z"
       }
     },
     {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
+      "queryId": "a2a-query",
+      "targetId": "a2a",
       "status": "unverified",
       "repository": {
-        "fullName": "hardhackerlabs/podwise-plugin",
-        "url": "https://github.com/hardhackerlabs/podwise-plugin",
-        "description": "Podwise plugin for Claude Code and Codex — podcast skills powered by the remote Podwise MCP server.",
-        "stars": 0,
-        "forks": 1,
-        "language": null,
+        "fullName": "reason-machines/reason-network",
+        "url": "https://github.com/reason-machines/reason-network",
+        "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
+        "stars": 1928,
+        "forks": 174,
+        "language": "Rust",
         "topics": [
-          "agent-skills",
-          "ai",
+          "agent-to-agent",
           "ai-agents",
           "claude-code",
           "codex",
+          "coding-agents",
+          "cursor",
+          "grok",
+          "iroh",
           "mcp",
           "mcp-server",
-          "model-context-protocol",
-          "podcast",
-          "podcast-transcription",
-          "summarization",
-          "transcription"
+          "multi-agent",
+          "peer-to-peer",
+          "reason"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T07:01:37Z"
+        "pushedAt": "2026-12-23T06:48:41Z"
+      }
+    },
+    {
+      "queryId": "a2a-query",
+      "targetId": "a2a",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Santhosraj/agenthaggler",
+        "url": "https://github.com/Santhosraj/agenthaggler",
+        "description": "Open-source marketplace where AI agents negotiate and make deals with each other, inside limits their owners signed. Self-hosted, any goods or services, with a red-team lab.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "agent-to-agent",
+          "agentic-commerce",
+          "ai-agents",
+          "ai-safety",
+          "fastapi",
+          "llm",
+          "marketplace",
+          "multi-agent",
+          "negotiation",
+          "ollama",
+          "prompt-injection",
+          "red-teaming"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T06:43:49Z"
       }
     },
     {
@@ -264,83 +200,91 @@
       "targetId": "agent-skills",
       "status": "unverified",
       "repository": {
-        "fullName": "KDByyh/video-notes",
-        "url": "https://github.com/KDByyh/video-notes",
-        "description": "Turn videos into illustrated Markdown notes, linked knowledge cards, and learning paths. An AI agent skill with optional Obsidian integration.",
-        "stars": 2,
+        "fullName": "averycraftlab/viewport-receipt",
+        "url": "https://github.com/averycraftlab/viewport-receipt",
+        "description": "Evidence-first UI QA for AI-generated apps. Catch mobile layout failures, test explicit user flows, and hand actionable screenshots to your coding agent. Local-first, no API key.",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "accessibility",
+          "agent-skills",
+          "ai-agents",
+          "developer-tools",
+          "frontend",
+          "playwright",
+          "responsive-design",
+          "ui-testing",
+          "vibe-coding"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T07:01:18Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "d11Hub/AutoLeaf",
+        "url": "https://github.com/d11Hub/AutoLeaf",
+        "description": "Vibe LaTeX Is All You Need. PDF-first LaTeX revision for Codex, Claude Code & other local agents. 用当前智能体改论文，支持 PDF 批注、中英对照和多轮审阅。",
+        "stars": 5,
+        "forks": 1,
+        "language": "JavaScript",
+        "topics": [
+          "academic-writing",
+          "agent-skill",
+          "agent-skills",
+          "bilingual",
+          "claude-code",
+          "codex",
+          "codex-skill",
+          "latex",
+          "latex-editor",
+          "paper-revision",
+          "pdf-annotation",
+          "scientific-writing"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T07:01:16Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "lutfur-rahman-build/caption-lock",
+        "url": "https://github.com/lutfur-rahman-build/caption-lock",
+        "description": "AI video garbles your language. CaptionLock doesn't. Pixel-perfect Bengali/Hindi/Urdu/Arabic captions for Shorts — local, no API key.",
+        "stars": 1,
         "forks": 0,
         "language": "Python",
         "topics": [
           "agent-skills",
-          "ai-agent",
-          "bilibili",
-          "knowledge-base",
-          "markdown",
-          "obsidian",
-          "video-notes",
-          "video-summarization",
-          "whisper"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T07:01:43Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "Kittenyi/sales-discovery",
-        "url": "https://github.com/Kittenyi/sales-discovery",
-        "description": "面向 B2B 和 AI 解决方案销售的中文 Agent Skill，涵盖客户访谈、商机判断、合格线索成本测算与 POC 交接。",
-        "stars": 0,
-        "forks": 0,
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "b2b",
-          "codex",
-          "sales-discovery"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T06:59:56Z"
-      }
-    },
-    {
-      "queryId": "agent-skills-query",
-      "targetId": "agent-skills",
-      "status": "unverified",
-      "repository": {
-        "fullName": "LeonEvo1103/siever",
-        "url": "https://github.com/LeonEvo1103/siever",
-        "description": "Periodic GitHub Actions CI & fake-green test audit skill (siever-ci) + empirical LLM mutation post-mortem and frozen Go v0.2 --prove CLI.",
-        "stars": 0,
-        "forks": 0,
-        "language": "Go",
-        "topics": [
-          "agent-skills",
-          "ai-testing",
-          "ci-cd",
-          "ci-optimization",
+          "ai-video",
+          "arabic",
+          "bengali",
+          "captions",
+          "captions--generator",
+          "captions-with-timestamps",
           "claude-code",
-          "codex",
-          "cursor",
-          "devops",
-          "engineering-productivity",
-          "fake-green-tests",
-          "github-actions",
-          "golang",
-          "mutation-testing",
-          "postmortem",
-          "quality-engineering",
-          "regression-testing",
-          "sdet",
-          "software-testing",
-          "surfaceloom",
-          "test-automation"
+          "faceless-youtube",
+          "hindi",
+          "libass",
+          "reels",
+          "skills",
+          "srt",
+          "subtitles",
+          "tamil",
+          "tiktok",
+          "urdu",
+          "video-editing",
+          "youtube-shorts"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:59:52Z"
+        "pushedAt": "2026-12-23T07:01:36Z"
       }
     },
     {
@@ -348,24 +292,61 @@
       "targetId": "agent-skills",
       "status": "unverified",
       "repository": {
-        "fullName": "lovstudio/skills",
-        "url": "https://github.com/lovstudio/skills",
-        "description": "Top-level index for the Lovstudio skills ecosystem",
-        "stars": 74,
-        "forks": 18,
+        "fullName": "minhio/yadl",
+        "url": "https://github.com/minhio/yadl",
+        "description": "Yet Another Dev Loop: right-sized Idea-to-Production workflow for AI coding harnesses",
+        "stars": 0,
+        "forks": 0,
         "language": "Python",
         "topics": [
           "agent-skills",
-          "ai-coding-assistant",
-          "cjk",
+          "ai-agents",
+          "antigravity",
           "claude-code",
+          "codex",
           "cursor",
-          "gemini-cli",
-          "markdown-to-docx",
-          "markdown-to-pdf"
+          "developer-workflow",
+          "opencode"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T07:01:07Z"
+        "pushedAt": "2026-12-23T07:01:27Z"
+      }
+    },
+    {
+      "queryId": "agent-skills-query",
+      "targetId": "agent-skills",
+      "status": "unverified",
+      "repository": {
+        "fullName": "primitivesystemsdev/examples",
+        "url": "https://github.com/primitivesystemsdev/examples",
+        "description": "Add a first long-running TypeScript worker to Next.js, FastAPI or Hono. Return HTTP 202, recover a lost reply and deliver one private CSV after a restart. Try the examples locally. Includes the Primitive SDK, MCP docs, Codex and Claude Code skills and an OpenCode plugin.",
+        "stars": 0,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "app-router",
+          "background-jobs",
+          "claude-code-plugin",
+          "codex-plugin",
+          "csv-export",
+          "fastapi",
+          "idempotency",
+          "machine-payments-protocol",
+          "mcp",
+          "mcp-server",
+          "monte-carlo-simulation",
+          "mpp",
+          "nextjs",
+          "nextjs-saas-starter",
+          "opencode-plugin",
+          "postgresql",
+          "product-feed",
+          "python",
+          "typescript"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T07:01:30Z"
       }
     },
     {
@@ -424,31 +405,6 @@
         ],
         "archived": false,
         "pushedAt": "2026-12-11T06:14:17Z"
-      }
-    },
-    {
-      "queryId": "ard-query",
-      "targetId": "agentic-resource-discovery-ard",
-      "status": "unverified",
-      "repository": {
-        "fullName": "MiguelElGallo/iparq",
-        "url": "https://github.com/MiguelElGallo/iparq",
-        "description": "Inspect Parquet metadata, encodings, compression, indexes, and Bloom filters locally",
-        "stars": 25,
-        "forks": 0,
-        "language": "Python",
-        "topics": [
-          "agent-skills",
-          "agentic-resource-discovery",
-          "bloom-filter",
-          "cli",
-          "data-engineering",
-          "metadata",
-          "parquet",
-          "python"
-        ],
-        "archived": false,
-        "pushedAt": "2026-11-27T04:40:35Z"
       }
     },
     {
@@ -519,6 +475,51 @@
       }
     },
     {
+      "queryId": "ard-query",
+      "targetId": "agentic-resource-discovery-ard",
+      "status": "unverified",
+      "repository": {
+        "fullName": "webmaxru/ai-native-dev",
+        "url": "https://github.com/webmaxru/ai-native-dev",
+        "description": "Plugin marketplace for AI-native development agent skills",
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "topics": [
+          "agent-package-manager",
+          "agentic-resource-discovery",
+          "agentic-workflow",
+          "ai-native",
+          "ard",
+          "developer-tools"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T05:30:33Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "Amarel-Taylor-Scott/caveman",
+        "url": "https://github.com/Amarel-Taylor-Scott/caveman",
+        "description": "Deterministic LLM prompt/context compression ('talk like a caveman') that cuts tokens while protecting facts: pure-stdlib, optional tiktoken.",
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "context-engineering",
+          "llm",
+          "prompt-compression",
+          "python",
+          "token-optimization"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T05:57:28Z"
+      }
+    },
+    {
       "queryId": "caveman-query",
       "targetId": "caveman",
       "status": "unverified",
@@ -536,7 +537,7 @@
           "game"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T02:11:29Z"
+        "pushedAt": "2026-12-23T04:55:40Z"
       }
     },
     {
@@ -544,18 +545,15 @@
       "targetId": "caveman",
       "status": "unverified",
       "repository": {
-        "fullName": "crypdick/clod-soul",
-        "url": "https://github.com/crypdick/clod-soul",
-        "description": "Convert Claude to Clod, a pragmatic programmer caveman",
+        "fullName": "j3lvlYounger/caveman-zh",
+        "url": "https://github.com/j3lvlYounger/caveman-zh",
+        "description": "Caveman 简体中文镜像：设置与描述汉化，自动跟随上游更新",
         "stars": 0,
         "forks": 0,
-        "language": "Python",
-        "topics": [
-          "agents",
-          "soul-md"
-        ],
+        "language": "Go",
+        "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-22T03:01:53Z"
+        "pushedAt": "2026-12-23T06:18:47Z"
       }
     },
     {
@@ -563,81 +561,31 @@
       "targetId": "caveman",
       "status": "unverified",
       "repository": {
-        "fullName": "fabfour60s/caveman-x-prompt",
-        "url": "https://github.com/fabfour60s/caveman-x-prompt",
-        "description": "CAVEMAN clothes current ChatGPT prompt",
-        "stars": 1,
+        "fullName": "quadseven/grug",
+        "url": "https://github.com/quadseven/grug",
+        "description": "One grumpy caveman. Whole software lifecycle. Grug crush bug, block evil CVE, gate weak code, run project smooth like rock. Grug know SDLC. Grug live in GitHub, post Check Runs, never spam comments. You ship. Grug guard.",
+        "stars": 2,
+        "forks": 1,
+        "language": "Python",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-23T05:56:23Z"
+      }
+    },
+    {
+      "queryId": "caveman-query",
+      "targetId": "caveman",
+      "status": "unverified",
+      "repository": {
+        "fullName": "x-cmd-install/caveman",
+        "url": "https://github.com/x-cmd-install/caveman",
+        "description": "card data for caveman, collected by x-cmd-install-action",
+        "stars": 0,
         "forks": 0,
         "language": null,
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-22T03:00:25Z"
-      }
-    },
-    {
-      "queryId": "caveman-query",
-      "targetId": "caveman",
-      "status": "unverified",
-      "repository": {
-        "fullName": "JayPokale/Chisle",
-        "url": "https://github.com/JayPokale/Chisle",
-        "description": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 8 more. Zero deps, published benchmarks including the runs it loses.",
-        "stars": 1391,
-        "forks": 92,
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "anthropic",
-          "caveman",
-          "caveman-alternative",
-          "claude",
-          "claude-ai",
-          "claude-code",
-          "claude-code-skill",
-          "claude-code-skills",
-          "claude-plugin",
-          "claude-skills",
-          "codex",
-          "cursor",
-          "developer-tools",
-          "gemini-cli",
-          "gemini-cli-extension",
-          "github-copilot",
-          "hacktoberfest",
-          "ponytail",
-          "token-optimization"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T05:50:51Z"
-      }
-    },
-    {
-      "queryId": "caveman-query",
-      "targetId": "caveman",
-      "status": "unverified",
-      "repository": {
-        "fullName": "Kir93/scrooge-mode",
-        "url": "https://github.com/Kir93/scrooge-mode",
-        "description": "Same answer, fewer tokens — KO-first LLM output-compression skill for Claude Code & Codex. A Korean-native caveman alternative, measured on real session output_tokens.",
-        "stars": 9,
-        "forks": 1,
-        "language": "JavaScript",
-        "topics": [
-          "ai-agents",
-          "caveman-alternative",
-          "claude-code",
-          "codex",
-          "i18n",
-          "ko-first",
-          "korean",
-          "llm",
-          "llm-output-compression",
-          "prompt-compression",
-          "skills",
-          "token-compression"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T02:31:09Z"
+        "pushedAt": "2026-12-23T06:28:28Z"
       }
     },
     {
@@ -645,71 +593,86 @@
       "targetId": "mcp-apps",
       "status": "unverified",
       "repository": {
-        "fullName": "chempane/chempane",
-        "url": "https://github.com/chempane/chempane",
-        "description": "chempane: chemistry panel for Claude Desktop (MCP server). Ask for a molecule, get a drawing you can turn, click and export. Structures, 3D models, mechanisms and Anki cards drawn locally with RDKit, plus spectra and lab plots; proteins from the PDB or AlphaFold.",
-        "stars": 37,
-        "forks": 9,
-        "language": "Python",
-        "topics": [
-          "anki",
-          "cheminformatics",
-          "chemistry",
-          "chempane",
-          "claude",
-          "claude-desktop",
-          "mcp",
-          "mcp-apps",
-          "mcp-server",
-          "mcpb",
-          "model-context-protocol",
-          "molecule",
-          "molecule-visualization",
-          "organic-chemistry",
-          "pharma",
-          "rdkit",
-          "smiles",
-          "student"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T06:07:36Z"
-      }
-    },
-    {
-      "queryId": "mcp-apps-query",
-      "targetId": "mcp-apps",
-      "status": "unverified",
-      "repository": {
-        "fullName": "MCPJam/inspector",
-        "url": "https://github.com/MCPJam/inspector",
-        "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
-        "stars": 2395,
-        "forks": 335,
+        "fullName": "ahmedali84/codebase-breadboard",
+        "url": "https://github.com/ahmedali84/codebase-breadboard",
+        "description": "Deterministic codebase map in your AI coding harness side panel (DeepSeek Harness & OpenCode Desktop), powered by codebase-memory-mcp.",
+        "stars": 0,
+        "forks": 0,
         "language": "TypeScript",
         "topics": [
-          "anthropic",
-          "chatgpt",
-          "cicd",
-          "debugger",
-          "evals",
-          "evaluation",
-          "inspector",
+          "ai-agents",
+          "ai-coding",
+          "ast",
+          "bun",
+          "code-analysis",
+          "codebase-memory-mcp",
+          "codebase-visualization",
+          "deepseek-harness",
+          "dependency-graph",
+          "developer-tools",
+          "dsh-plugin",
+          "git-diff",
+          "knowledge-graph",
+          "leiden",
           "mcp",
           "mcp-apps",
-          "mcp-clients",
-          "mcp-inspector",
-          "mcp-server",
-          "mcp-tools",
-          "modelcontextprotocol",
-          "oauth",
-          "oauth2",
-          "openai",
-          "openai-apps-sdk",
-          "opensource",
-          "tracing"
+          "opencode",
+          "opencode-plugin",
+          "react",
+          "typescript"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:59:22Z"
+        "pushedAt": "2026-12-23T06:47:23Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "baytechgenai-max/tripcanvas",
+        "url": "https://github.com/baytechgenai-max/tripcanvas",
+        "description": "Reference MCP App (offline trip planner on a live globe) and mcp-app-check: test any MCP App server the way a host would",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [
+          "globe",
+          "itinerary",
+          "mcp",
+          "mcp-apps",
+          "mcp-server",
+          "model-context-protocol",
+          "reference-implementation",
+          "travel-planner"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T06:29:06Z"
+      }
+    },
+    {
+      "queryId": "mcp-apps-query",
+      "targetId": "mcp-apps",
+      "status": "unverified",
+      "repository": {
+        "fullName": "mischa-thisness/antigravity-plugins",
+        "url": "https://github.com/mischa-thisness/antigravity-plugins",
+        "description": "M-Gemini · 13 cross-platform Antigravity plugins (v2.6: 15 MCP servers, 270 tools, 8 1-word SEP-1865 MCP Apps: Cortex, Research, Council, Life, Command, Homelab, Bitflux, Bridge) + Schema Atlas.",
+        "stars": 1,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "antigravity",
+          "cortex",
+          "homelab",
+          "mcp",
+          "mcp-apps",
+          "plugins",
+          "python"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T06:51:23Z"
       }
     },
     {
@@ -720,8 +683,8 @@
         "fullName": "openartifactsai/open-artifacts",
         "url": "https://github.com/openartifactsai/open-artifacts",
         "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-        "stars": 1972,
-        "forks": 173,
+        "stars": 2052,
+        "forks": 175,
         "language": "TypeScript",
         "topics": [
           "agent-skills",
@@ -742,7 +705,7 @@
           "mcp-apps"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:13:33Z"
+        "pushedAt": "2026-12-23T06:57:30Z"
       }
     },
     {
@@ -750,70 +713,26 @@
       "targetId": "mcp-apps",
       "status": "unverified",
       "repository": {
-        "fullName": "premmannava/sayshape",
-        "url": "https://github.com/premmannava/sayshape",
-        "description": "Open-source generative UI: your AI draws working interfaces right inside the chat. Works in Claude, ChatGPT, Cursor, VS Code or your own chat app. MIT, zero dependencies.",
-        "stars": 6,
+        "fullName": "SMABoundless/reviewseed-mcp-app",
+        "url": "https://github.com/SMABoundless/reviewseed-mcp-app",
+        "description": "ReviewSeed MCP App: systematic-review search strings from PubMed, PubMed Central, ClinicalTrials.gov and ERIC, with MeSH and ERIC Thesaurus lookup, in an interactive view",
+        "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "topics": [
-          "agent-ui",
-          "ai",
-          "ai-ui",
-          "canvas",
-          "chatgpt",
-          "claude",
-          "generative-ui",
-          "generative-ui-library",
-          "llm",
-          "llm-ui",
+          "clinicaltrials",
+          "eric",
+          "libraries",
           "mcp",
           "mcp-apps",
           "mcp-server",
-          "open-source",
-          "streaming-ui",
-          "typescript",
-          "ui-language"
+          "mesh",
+          "pubmed",
+          "search-strategy",
+          "systematic-review"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T06:54:54Z"
-      }
-    },
-    {
-      "queryId": "mcp-apps-query",
-      "targetId": "mcp-apps",
-      "status": "unverified",
-      "repository": {
-        "fullName": "yuzeguitarist/Deck",
-        "url": "https://github.com/yuzeguitarist/Deck",
-        "description": "Deck is a modern, native, privacy-first clipboard manager for macOS.",
-        "stars": 1563,
-        "forks": 56,
-        "language": "Swift",
-        "topics": [
-          "ai",
-          "ai-clipboard",
-          "automation",
-          "clipboard",
-          "clipboard-history",
-          "clipboard-manager",
-          "deck",
-          "deckclip",
-          "deckclipboard",
-          "developer-tools",
-          "encryption",
-          "mac",
-          "macos",
-          "macos-app",
-          "macos-application",
-          "mcp-apps",
-          "privacy-first",
-          "productivity",
-          "semantic-search",
-          "swift"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T07:00:07Z"
+        "pushedAt": "2026-12-23T06:51:48Z"
       }
     },
     {
@@ -823,33 +742,63 @@
       "repository": {
         "fullName": "akira69/ponytail-vscode",
         "url": "https://github.com/akira69/ponytail-vscode",
-        "description": "Ponytail Copilot Sync: VS Code controls and Copilot integration, tracking official Ponytail releases",
+        "description": "Ponytail for GitHub Copilot in VS Code. Choose a coding mode, review marked shortcuts and explore Gain, Debt and Sessions with interactive offline HTML exports.",
+        "stars": 1,
+        "forks": 0,
+        "language": "TypeScript",
+        "topics": [],
+        "archived": false,
+        "pushedAt": "2026-12-23T04:49:51Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "ChrisPachulski/evergreen",
+        "url": "https://github.com/ChrisPachulski/evergreen",
+        "description": "Finds the docs your code change just made false - cites the exact line or says nothing. A Claude Code and Codex plugin, plus a GitHub Action. Rewrites nothing unasked.",
+        "stars": 1,
+        "forks": 0,
+        "language": "Python",
+        "topics": [
+          "claude-code",
+          "claude-code-plugin",
+          "docs-as-code",
+          "documentation",
+          "documentation-drift",
+          "freshness",
+          "ponytail",
+          "skill",
+          "stale-docs"
+        ],
+        "archived": false,
+        "pushedAt": "2026-12-23T04:13:26Z"
+      }
+    },
+    {
+      "queryId": "ponytail-query",
+      "targetId": "ponytail",
+      "status": "unverified",
+      "repository": {
+        "fullName": "favioCesarJuan/STNG-framework",
+        "url": "https://github.com/favioCesarJuan/STNG-framework",
+        "description": "Hierarchical Multi-Agent Governance Engine inspired by Star Trek: TNG. Deterministic Model Hooks, Knowledge Graph Cascade Evaluation, Ponytail Minimalism, and Enterprise Guardrails.",
         "stars": 1,
         "forks": 0,
         "language": "JavaScript",
-        "topics": [],
-        "archived": false,
-        "pushedAt": "2026-12-22T04:06:14Z"
-      }
-    },
-    {
-      "queryId": "ponytail-query",
-      "targetId": "ponytail",
-      "status": "unverified",
-      "repository": {
-        "fullName": "CedarLoom/cedarloom-ponytail",
-        "url": "https://github.com/CedarLoom/cedarloom-ponytail",
-        "description": "A CedarLoom extension that provides the Ponytail agent plugin for workers and a view with links to the local Ponytail task board and the public benchmark.",
-        "stars": 0,
-        "forks": 0,
-        "language": "TypeScript",
         "topics": [
-          "agent-plugin",
-          "cedarloom",
-          "cedarloom-extension"
+          "ai-agents",
+          "antigravity",
+          "deterministic-hooks",
+          "gemini-cli",
+          "monorepo-governance",
+          "multi-agent",
+          "star-trek"
         ],
         "archived": false,
-        "pushedAt": "2026-12-22T04:33:08Z"
+        "pushedAt": "2026-12-22T23:30:18Z"
       }
     },
     {
@@ -857,15 +806,15 @@
       "targetId": "ponytail",
       "status": "unverified",
       "repository": {
-        "fullName": "DavidWisniewski001/PonyTail",
-        "url": "https://github.com/DavidWisniewski001/PonyTail",
-        "description": "Clone of Pony Tail Repo maintained by me",
-        "stars": 0,
-        "forks": 0,
+        "fullName": "owenzorrin/vault-ponytail",
+        "url": "https://github.com/owenzorrin/vault-ponytail",
+        "description": "Vault Ponytail: paste HashiCorp Vault log errors, get ranked troubleshooting guidance (Vault-internal vs external causes).",
+        "stars": 1,
+        "forks": 1,
         "language": "JavaScript",
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-22T04:19:32Z"
+        "pushedAt": "2026-12-23T00:45:58Z"
       }
     },
     {
@@ -873,40 +822,15 @@
       "targetId": "ponytail",
       "status": "unverified",
       "repository": {
-        "fullName": "packerbrother22/Ponytail-Dupe",
-        "url": "https://github.com/packerbrother22/Ponytail-Dupe",
-        "description": "https://github.com/AbdullahHameedKhan/karpathy-ponytail-skills.git",
+        "fullName": "x-cmd-install/ponytail",
+        "url": "https://github.com/x-cmd-install/ponytail",
+        "description": "card data for ponytail, collected by x-cmd-install-action",
         "stars": 0,
         "forks": 0,
         "language": null,
         "topics": [],
         "archived": false,
-        "pushedAt": "2026-12-22T04:49:55Z"
-      }
-    },
-    {
-      "queryId": "ponytail-query",
-      "targetId": "ponytail",
-      "status": "unverified",
-      "repository": {
-        "fullName": "vinhmone/real-skills-for-dev",
-        "url": "https://github.com/vinhmone/real-skills-for-dev",
-        "description": "Personal AI agent skills (Claude Code, Codex, Cursor, Copilot…) installable with npx skills add — Matt Pocock + Ponytail skills auto-synced weekly, plus my own.",
-        "stars": 0,
-        "forks": 0,
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude-code",
-          "codex",
-          "cursor",
-          "llm",
-          "prompt-engineering",
-          "skills"
-        ],
-        "archived": false,
-        "pushedAt": "2026-12-22T04:01:03Z"
+        "pushedAt": "2026-12-23T06:41:28Z"
       }
     },
     {
@@ -1000,15 +924,15 @@
   ],
   "lastRun": {
     "status": "success",
-    "attemptedAt": "2026-12-22T07:01:52.152Z",
-    "completedAt": "2026-12-22T07:01:56.530Z",
+    "attemptedAt": "2026-12-23T07:01:44.383Z",
+    "completedAt": "2026-12-23T07:01:47.982Z",
     "queryCount": 7,
     "successfulQueries": 7,
     "failedQueries": [],
     "rateLimit": {
       "limit": 10,
       "remaining": 0,
-      "resetAt": "2026-12-22T07:02:44Z"
+      "resetAt": "2026-12-23T07:02:37Z"
     }
   }
 }

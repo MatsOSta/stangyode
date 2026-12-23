@@ -2830,5 +2830,21 @@
       "en": "OpenAI first-party sibling deployment for a higher-risk frontier model. It combines capability-triggered safeguards with invitation-only vetted-enterprise access, so it supports convergence on restricted deployment but is not equivalent to Claude's broadly available classifier-and-fallback mechanism.",
       "ja": "高リスクfrontier modelに対するOpenAI一次の同等deployment。能力trigger型safeguardと招待制の審査済みenterprise accessを組み合わせるため、制限付きdeploymentへの収束は支持するが、Claudeの広範提供classifier・fallback機構とは同一でない。"
     }
+  },
+  "servicenow-cve-2026-138442-cve-record": {
+    "title": "CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform",
+    "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138442",
+    "note": {
+      "en": "ServiceNow-assigned CVE record confirming unsafe reflection, unauthenticated script-sandbox bypass, arbitrary code execution, limited pre-remediation exploitation, and patched release guidance; it does not publish an exploit chain.",
+      "ja": "ServiceNowが割り当てたCVE記録。unsafe reflection、未認証のscript sandbox bypass、任意code実行、修正前の限定的悪用、patched release案内を確認できるが、exploit chainは公開していない。"
+    }
+  },
+  "openai-sandbox-agents": {
+    "title": "OpenAI Sandbox Agents",
+    "url": "https://developers.openai.com/api/docs/guides/agents/sandboxes",
+    "note": {
+      "en": "First-party sibling implementation documentation separating the agent harness/control plane from sandbox execution and recommending runtime-injected credentials; it is a design comparison, not evidence about ServiceNow remediation efficacy.",
+      "ja": "agent harness・control planeとsandbox実行を分離し、runtimeによるcredential注入を推奨する一次の同等実装資料。設計比較であり、ServiceNow修正の有効性を示す証拠ではない。"
+    }
   }
 }
