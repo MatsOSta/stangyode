@@ -2846,5 +2846,29 @@
       "en": "First-party sibling implementation documentation separating the agent harness/control plane from sandbox execution and recommending runtime-injected credentials; it is a design comparison, not evidence about ServiceNow remediation efficacy.",
       "ja": "agent harness・control planeとsandbox実行を分離し、runtimeによるcredential注入を推奨する一次の同等実装資料。設計比較であり、ServiceNow修正の有効性を示す証拠ではない。"
     }
+  },
+  "rsibench-paper": {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://arxiv.org/html/2612.41450",
+    "note": {
+      "en": "First-party benchmark paper for frozen-weight agents revising inherited Pi harnesses across training and held-out tasks. It reports positive single-search point estimates but also small held-out sets, substantial baseline variance, and no control isolating recursion from repeated search.",
+      "ja": "固定weight agentが継承Pi harnessをtraining・held-out taskで改訂する一次benchmark論文。単一searchの正のpoint estimateを報告する一方、held-out setの小ささ、baseline varianceの大きさ、recursionを反復searchから分離するcontrol欠如も示す。"
+    }
+  },
+  "rsibench-repo": {
+    "title": "AgentExams RSIBench repository",
+    "url": "https://github.com/AgentExams/RSIBench",
+    "note": {
+      "en": "First-party executable benchmark repository with task splits, guards, container isolation, and dry-run guidance. Its current advertised domain and task counts differ from the paper protocol, so comparisons require a pinned commit and manifest.",
+      "ja": "task split、guard、container隔離、dry-run手順を持つ一次の実行可能benchmark repository。現行表示のdomain・task数は論文protocolと異なるため、比較にはcommitとmanifestの固定が必要。"
+    }
+  },
+  "boxbox-paper": {
+    "title": "BOXBOX: How to Build Your Own Coding Agent",
+    "url": "https://arxiv.org/html/2611.09218",
+    "note": {
+      "en": "Independent sibling implementation in which an agent revises and hot-reloads its executable harness during optimization work. It supports harness revision as a real mechanism but tests task-specific online optimization rather than RSIBench's cross-task held-out transfer.",
+      "ja": "agentがoptimization作業中に実行harnessを改訂・hot reloadする独立同等実装。harness改訂を実機構として支持するが、RSIBenchのtask横断held-out transferではなくtask固有online optimizationを評価する。"
+    }
   }
 }
