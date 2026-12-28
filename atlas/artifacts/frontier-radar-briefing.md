@@ -1,6 +1,6 @@
 # AI Frontier Radar and Adoption Intelligence / AIフロンティア・レーダーと導入インテリジェンス
 
-Snapshot / スナップショット: 2026-12-23
+Snapshot / スナップショット: 2026-12-28
 
 A bounded evidence inventory for deciding what to watch, test, or defer. / 何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。
 
@@ -8,16 +8,16 @@ A bounded evidence inventory for deciding what to watch, test, or defer. / 何�
 
 ## Radar health / レーダー健全性
 
-As of / 基準時刻: 2026-12-23T07:01:47.982Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
+As of / 基準時刻: 2026-12-28T03:05:25Z; cadence / 頻度: daily; data / データ: CURRENT; stale after / 期限: 48h
 
 ### Pipeline runs / パイプライン実行
-- scout: SUCCESS; last success 2026-12-23T07:01:32.709Z; failure streak 0
-- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 35; last failure validation at 2026-12-23T07:01:47.982Z (unresolved)
+- scout: SUCCESS; last success 2026-12-28T03:05:25Z; failure streak 0
+- editor: PARTIAL; last success 2026-11-08T07:02:36.160Z; failure streak 36; last failure validation at 2026-12-28T03:05:25Z (unresolved)
 
 ### Sensors / センサー
 - primary-docs: CHECKED
 - independent-press: CHECKED
-- github-public: CHECKED
+- github-public: FAILED — The fixed-query public GitHub fetch hit rate limiting after completing six of seven queries; current results were cleared, typed-decision was not collected, and no prior signals are presented as current. / 固定queryの公開GitHub取得は7件中6件完了後にrate limitへ到達。current resultを消去し、typed-decisionは未収集、過去signalをcurrentとして提示しない。
 - preprint: CHECKED
 
 ### First-party sources checked / 確認済み一次情報
@@ -210,6 +210,9 @@ As of / 基準時刻: 2026-12-23T07:01:47.982Z; cadence / 頻度: daily; data / 
 - [Addendum to GPT-6.3 Astra System Card: GPT-Ada](https://deploymentsafety.openai.com/gpt-ada): relevant; checked 2026-12-22; source openai-gpt-ada-system-card
 - [CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](https://cveawg.mitre.org/api/cve/CVE-2026-138442): relevant; checked 2026-12-23; source servicenow-cve-2026-138442-cve-record
 - [OpenAI Sandbox Agents](https://developers.openai.com/api/docs/guides/agents/sandboxes): relevant; checked 2026-12-23; source openai-sandbox-agents
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/html/2612.41450): relevant; checked 2026-12-28; source rsibench-paper
+- [AgentExams RSIBench repository](https://github.com/AgentExams/RSIBench): relevant; checked 2026-12-28; source rsibench-repo
+- [BOXBOX: How to Build Your Own Coding Agent](https://arxiv.org/html/2611.09218): relevant; checked 2026-12-28; source boxbox-paper
 
 ### Queries run / 実行クエリ
 ### Material hype intake and first-party verification / 重要ハイプ受入と一次情報検証
@@ -658,11 +661,22 @@ Evidence: servicenow-cve-2026-138442-cve-record, openai-sandbox-agents
 - `agent sandbox independent execution boundary official sibling implementation`
 - `OpenAI Sandbox Agents harness control plane execution plane credential injection limitations`
 
+### RSIBench recursive-harness challenge and pipeline validation / RSIBench再帰harnessの反証確認とpipeline validation
+RSIBench provides an executable frozen-weight benchmark in which inherited harness edits are evaluated on held-out tasks, with author-run gains ranging from +0.55 to +8.33 percentage points. The result remains single-search, uses only 8–15 held-out tasks per domain, shows substantial Terminal baseline variance, and does not isolate recursion from repeated search. BOXBOX independently demonstrates executable harness hot-revision, while HarnessDev reports unstable and model-dependent transfer. This supports WATCH and a pinned-manifest local benchmark design, not a claim of reliable recursive self-improvement. No substantive Radar finding is published because the canonical and available upstream attention ledgers diverge by 37 added and 54 absent mention IDs; fixed-query GitHub also failed after six of seven queries and cleared current results. No software, model, or benchmark was run. / RSIBenchは固定weightで継承harness editをheld-out task評価する実行可能benchmarkを提供し、作者実施で+0.55〜+8.33 percentage pointのgainを報告する。ただし結果は単一searchで、domainごとのheld-out taskは8〜15件に限られ、Terminal baseline varianceが大きく、recursionを反復searchから分離していない。BOXBOXは実行harnessのhot revisionを独立に示し、HarnessDevはtransferが不安定かつmodel依存と報告する。従って信頼できる再帰的自己改善の主張ではなく、WATCHとmanifest固定のlocal benchmark設計を支持する。canonicalと利用可能なupstream attention ledgerはmention IDが37件追加・54件欠落して分岐し、固定query GitHubも7件中6件後に失敗してcurrent resultを消去したため、実質的Radar findingは公開しない。software、model、benchmarkは実行していない。
+
+Targets: agent-harness-engineering
+
+Evidence: rsibench-paper, rsibench-repo, boxbox-paper, harnessdev-paper
+
+- `RSIBench first-party paper repository protocol held-out variance recursive harness limitations`
+- `recursive agent harness self-improvement sibling implementation BOXBOX HarnessDev`
+- `AI agent harness revision held-out transfer independent benchmark`
+
 ### Tracked named entities / 追跡中の名前付きエンティティ
 - jev, agent-skills, mcp-apps, mcp-use, vercel-skills, ponytail, caveman, gemini-agent, rea, claude-managed-agents, poppy-protocol, scion-antique, dyna-2, american-express-ace, intent-bound-agent-authorization, jevcrawl, tracely, context-mode, agent37, capsem, replayable-evaluator-owned-acceptance-artifacts, minos, space, figma-specs, lscbench, in-the-wild-agent-boundary-failures, rugsnare, mcp-contract-integrity, bounded-agentic-delivery, agent-engineering, graft-git-ai, esp32-iphone-agent, sphinx, harness2, agenticbench, doc2harness, hy-memory, yana-ai, costura, agent-harness-engineering, deepinfer, coding-to-release-attenuation, explicit-agent-facing-interfaces, effective-agency-controls, regression-hunt, cyberarena, continuous-behavioral-verification, openshell, policy-enforced-agent-execution, agent-compute-engine, nvidia-sentry, solitary, eagle-4, deltadb, human-supervision-infrastructure, portable-inspectable-agent-state, enterprise-shaped-outcome-grounded-coding-evaluation, multi-harness-control-plane, lunar-airlock, governed-agent-fleet-authority, zthr, co-design-bench, executable-trace-failure-analysis, freehand, progressive-programmatic-tool-execution, gpt-6-3-astra, amd-moat, relai-agent-eval-loop, elephant-goldfish-model, adherebench, rewind, neptunememory, ampup-memory, pandra, agent-system-evaluation-beyond-final-test-passing, superpowers-benchmark, open-factory-spec, isolated-observable-parallel-agent-work, programmatic-inference
 
 ### Changelog entries checked / 確認済み変更履歴
-- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21, radar-daily-2026-12-22, radar-daily-2026-12-23
+- v0, radar-loop-1, radar-loop-2, radar-loop-3, radar-health-1, radar-daily-2026-10-09, radar-daily-2026-10-10, radar-daily-2026-10-11, radar-daily-2026-10-12, radar-daily-2026-10-13, radar-daily-2026-10-14, radar-daily-2026-10-15, radar-daily-2026-10-16, radar-daily-2026-10-17, radar-daily-2026-10-19, radar-daily-2026-10-20, radar-daily-2026-10-21, radar-daily-2026-10-22, radar-daily-2026-10-23, radar-daily-2026-10-24, radar-daily-2026-10-25, radar-daily-2026-10-26, radar-daily-2026-10-27, radar-daily-2026-10-28, radar-daily-2026-10-29, radar-daily-2026-10-30, radar-daily-2026-10-31, radar-daily-2026-11-03, radar-daily-2026-11-04, radar-daily-2026-11-05, radar-daily-2026-11-06, radar-daily-2026-11-07, radar-daily-2026-11-08, radar-daily-2026-11-09, radar-daily-2026-11-10, radar-daily-2026-11-11, radar-daily-2026-11-14, radar-daily-2026-11-15, radar-daily-2026-11-16, radar-daily-2026-11-17, radar-daily-2026-11-18, radar-daily-2026-11-21, radar-daily-2026-11-22, radar-daily-2026-11-27, radar-daily-2026-11-28, radar-daily-2026-11-29, radar-daily-2026-11-30, radar-daily-2026-12-01, radar-daily-2026-12-02, radar-daily-2026-12-03, radar-daily-2026-12-04, radar-daily-2026-12-05, radar-daily-2026-12-06, radar-daily-2026-12-07, radar-daily-2026-12-08, radar-daily-2026-12-11, radar-daily-2026-12-12, radar-daily-2026-12-13, radar-daily-2026-12-14, radar-daily-2026-12-15, radar-daily-2026-12-16, radar-daily-2026-12-18, radar-daily-2026-12-19, radar-daily-2026-12-20, radar-daily-2026-12-21, radar-daily-2026-12-22, radar-daily-2026-12-23, radar-daily-2026-12-28
 
 ### Explicitly stale sources / 明示的に古い情報源
 - a2a-spec; last checked 2026-09-24: This seed-era source has not been re-verified into the Radar record. / このシード時点の情報源はレーダー記録へ再検証されていない。
@@ -1742,7 +1756,7 @@ Public observation input only. Living candidates live in discovery-candidates.js
 
 Provider / プロバイダー: github; mode / モード: public-api; live fetch / ライブ取得: yes
 
-- typed-decision-models: typed probabilistic decision model System One (collected)
+- typed-decision-models: typed probabilistic decision model System One (failed)
 - agent-skills: topic:agent-skills (collected)
 - mcp-apps: topic:mcp-apps (collected)
 - a2a: topic:agent-to-agent (collected)
@@ -1750,6 +1764,6 @@ Provider / プロバイダー: github; mode / モード: public-api; live fetch 
 - ponytail: ponytail (collected)
 - caveman: caveman (collected)
 
-Collected signals / 収集済みシグナル: 35
+Collected signals / 収集済みシグナル: 0
 
 Generated by atlas/scripts/render-frontier-briefing.mjs; deterministic for the checked-in inputs.

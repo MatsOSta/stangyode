@@ -9,32 +9,32 @@
       "en": "A bounded evidence inventory for deciding what to watch, test, or defer.",
       "ja": "何を観測し、試し、保留するかを決めるための、範囲を限定した証拠インベントリ。"
     },
-    "snapshot": "2026-12-23",
+    "snapshot": "2026-12-28",
     "evidencePolicy": {
       "en": "Seed items remain seed-era judgments until re-verified. New Radar items must keep provenance, history, and evidence state visible. Sensors are not proof.",
       "ja": "シード項目は再検証までシード判断のまま。新規レーダー項目は来歴、履歴、証拠状態を明示する。センサーは証明ではない。"
     }
   },
   "audit": {
-    "asOf": "2026-12-23T07:01:47.982Z",
+    "asOf": "2026-12-28T03:05:25Z",
     "cadence": "daily",
     "staleAfterHours": 48,
     "dataStatus": "current",
     "runs": {
       "scout": {
         "status": "success",
-        "lastAttemptAt": "2026-12-23T07:01:32.709Z",
-        "lastSuccessfulRunAt": "2026-12-23T07:01:32.709Z",
+        "lastAttemptAt": "2026-12-28T03:05:25Z",
+        "lastSuccessfulRunAt": "2026-12-28T03:05:25Z",
         "failureStreak": 0,
         "lastFailure": null
       },
       "editor": {
         "status": "partial",
-        "lastAttemptAt": "2026-12-23T07:01:47.982Z",
+        "lastAttemptAt": "2026-12-28T03:05:25Z",
         "lastSuccessfulRunAt": "2026-11-08T07:02:36.160Z",
-        "failureStreak": 35,
+        "failureStreak": 36,
         "lastFailure": {
-          "at": "2026-12-23T07:01:47.982Z",
+          "at": "2026-12-28T03:05:25Z",
           "class": "validation",
           "resolved": false
         }
@@ -984,6 +984,21 @@
       {
         "sourceId": "openai-sandbox-agents",
         "checkedAt": "2026-12-23",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "rsibench-paper",
+        "checkedAt": "2026-12-28",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "rsibench-repo",
+        "checkedAt": "2026-12-28",
+        "outcome": "relevant"
+      },
+      {
+        "sourceId": "boxbox-paper",
+        "checkedAt": "2026-12-28",
         "outcome": "relevant"
       }
     ],
@@ -2118,6 +2133,32 @@
           "agent sandbox independent execution boundary official sibling implementation",
           "OpenAI Sandbox Agents harness control plane execution plane credential injection limitations"
         ]
+      },
+      {
+        "id": "frontier-health-2026-12-28",
+        "label": {
+          "en": "RSIBench recursive-harness challenge and pipeline validation",
+          "ja": "RSIBench再帰harnessの反証確認とpipeline validation"
+        },
+        "runRole": "scout",
+        "targetIds": [
+          "agent-harness-engineering"
+        ],
+        "sourceIds": [
+          "rsibench-paper",
+          "rsibench-repo",
+          "boxbox-paper",
+          "harnessdev-paper"
+        ],
+        "resultSummary": {
+          "en": "RSIBench provides an executable frozen-weight benchmark in which inherited harness edits are evaluated on held-out tasks, with author-run gains ranging from +0.55 to +8.33 percentage points. The result remains single-search, uses only 8–15 held-out tasks per domain, shows substantial Terminal baseline variance, and does not isolate recursion from repeated search. BOXBOX independently demonstrates executable harness hot-revision, while HarnessDev reports unstable and model-dependent transfer. This supports WATCH and a pinned-manifest local benchmark design, not a claim of reliable recursive self-improvement. No substantive Radar finding is published because the canonical and available upstream attention ledgers diverge by 37 added and 54 absent mention IDs; fixed-query GitHub also failed after six of seven queries and cleared current results. No software, model, or benchmark was run.",
+          "ja": "RSIBenchは固定weightで継承harness editをheld-out task評価する実行可能benchmarkを提供し、作者実施で+0.55〜+8.33 percentage pointのgainを報告する。ただし結果は単一searchで、domainごとのheld-out taskは8〜15件に限られ、Terminal baseline varianceが大きく、recursionを反復searchから分離していない。BOXBOXは実行harnessのhot revisionを独立に示し、HarnessDevはtransferが不安定かつmodel依存と報告する。従って信頼できる再帰的自己改善の主張ではなく、WATCHとmanifest固定のlocal benchmark設計を支持する。canonicalと利用可能なupstream attention ledgerはmention IDが37件追加・54件欠落して分岐し、固定query GitHubも7件中6件後に失敗してcurrent resultを消去したため、実質的Radar findingは公開しない。software、model、benchmarkは実行していない。"
+        },
+        "queries": [
+          "RSIBench first-party paper repository protocol held-out variance recursive harness limitations",
+          "recursive agent harness self-improvement sibling implementation BOXBOX HarnessDev",
+          "AI agent harness revision held-out transfer independent benchmark"
+        ]
       }
     ],
     "trackedEntityIds": [
@@ -2268,7 +2309,8 @@
       "radar-daily-2026-12-20",
       "radar-daily-2026-12-21",
       "radar-daily-2026-12-22",
-      "radar-daily-2026-12-23"
+      "radar-daily-2026-12-23",
+      "radar-daily-2026-12-28"
     ],
     "sensors": [
       {
@@ -2281,7 +2323,11 @@
       },
       {
         "id": "github-public",
-        "state": "checked"
+        "state": "failed",
+        "reason": {
+          "en": "The fixed-query public GitHub fetch hit rate limiting after completing six of seven queries; current results were cleared, typed-decision was not collected, and no prior signals are presented as current.",
+          "ja": "固定queryの公開GitHub取得は7件中6件完了後にrate limitへ到達。current resultを消去し、typed-decisionは未収集、過去signalをcurrentとして提示しない。"
+        }
       },
       {
         "id": "preprint",
@@ -3125,31 +3171,31 @@
         "feedsExpected": 3,
         "broadGithubQueriesSucceeded": 3,
         "broadGithubQueriesExpected": 3,
-        "freshMentions": 70,
-        "retainedMentions": 1590,
-        "rolling72Mentions": 72,
-        "repositories": 241,
-        "activeRepositories": 17,
+        "freshMentions": 69,
+        "retainedMentions": 1625,
+        "rolling72Mentions": 28,
+        "repositories": 253,
+        "activeRepositories": 20,
         "failures": []
       },
       "fixedGithub": {
-        "status": "success",
-        "queriesSucceeded": 7,
+        "status": "failed",
+        "queriesSucceeded": 6,
         "queriesExpected": 7,
-        "failure": null,
-        "failedQueryId": null,
-        "currentResultsCleared": false
+        "failure": "rate_limit",
+        "failedQueryId": "typed-decision-query",
+        "currentResultsCleared": true
       },
       "coverageNote": {
-        "en": "The canonical publication scrape succeeded across all three feeds and broad GitHub queries, and fixed-query GitHub completed all seven bounded queries with 35 explicitly unverified signals. Stage 2 exactly dispositioned 35 grouped phrases from the material injected Stage 1 inbox, but the canonical and injected attention ledgers diverge by 37 added and 34 absent mention IDs. Mention-level continuity is therefore not clean, so substantive findings are withheld and pipeline health remains partial.",
-        "ja": "canonical公開scrapeは3 feed・3 broad GitHub queryをすべて成功し、固定GitHubも範囲限定query 7件を完了して明示的に未検証のsignal 35件を保持。Stage 2は注入済みStage 1の重要inboxをgrouped phrase 35件としてexact dispositionしたが、canonicalと注入済みattention ledgerはmention IDが37件追加・34件欠落して分岐した。mention levelのcontinuityはcleanでないため、実質的findingを保留しpipeline healthはpartialを維持する。"
+        "en": "The canonical publication scrape succeeded across all three feeds and broad GitHub queries. Fixed-query GitHub hit public rate limiting after six of seven bounded queries, cleared current results, and presents no prior signals as current. Stage 2 exactly dispositioned 27 grouped phrases from the material injected Stage 1 inbox, but the canonical and available upstream attention ledgers diverge by 37 added and 54 absent mention IDs. Mention-level continuity is not clean, so substantive findings are withheld and pipeline health remains partial.",
+        "ja": "canonical公開scrapeは3 feed・3 broad GitHub queryをすべて成功。固定GitHubは範囲限定query 7件中6件後に公開rate limitへ到達し、current resultを消去して過去signalをcurrentとして提示しない。Stage 2は注入済みStage 1の重要inboxをgrouped phrase 27件としてexact dispositionしたが、canonicalと利用可能なupstream attention ledgerはmention IDが37件追加・54件欠落して分岐した。mention levelのcontinuityはcleanでないため、実質的findingを保留しpipeline healthはpartialを維持する。"
       }
     },
     "stage2Accounting": {
       "status": "valid",
-      "total": 35,
-      "investigate": 5,
-      "monitor": 18,
+      "total": 27,
+      "investigate": 6,
+      "monitor": 9,
       "outside": 10,
       "inaccessible": 1,
       "duplicates": 1,
@@ -3157,8 +3203,8 @@
       "omittedStage1NamedObjects": [],
       "unsupportedClaims": [],
       "groupingNote": {
-        "en": "The counts describe 35 grouped disposition phrases in Stage 2: five investigate-now, 18 continue-monitoring, ten outside-practical-AI, one duplicate, and one inaccessible phrase. Several phrases contain multiple objects, so these are not entity-level totals.",
-        "ja": "countはStage 2のgrouped disposition phrase 35件（investigate-now 5、continue-monitoring 18、outside-practical-AI 10、duplicate 1、inaccessible 1）を表す。複数objectを含むphraseがあるためentity単位のtotalではない。"
+        "en": "The counts describe 27 grouped disposition phrases in Stage 2: six investigate-now, nine continue-monitoring, ten outside-practical-AI, one duplicate, and one inaccessible phrase. Several phrases contain multiple objects, so these are not entity-level totals.",
+        "ja": "countはStage 2のgrouped disposition phrase 27件（investigate-now 6、continue-monitoring 9、outside-practical-AI 10、duplicate 1、inaccessible 1）を表す。複数objectを含むphraseがあるためentity単位のtotalではない。"
       }
     }
   },
